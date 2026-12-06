@@ -1,0 +1,710 @@
+{
+  "id": "computer-practice-02",
+  "title": "Computer Awareness — Practice Paper 02 (Govt. Jobs Pattern)",
+  "subject": "Computer Awareness (Govt. Jobs Pattern)",
+  "marksPerCorrect": 1,
+  "negativePerWrong": 0.25,
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "section": "Computer — Fundamentals & History",
+      "en": "UNIVAC is known as the first:",
+      "hi": "UNIVAC को किस रूप में जाना जाता है?",
+      "options": {
+        "A": "Laptop / लैपटॉप",
+        "B": "Supercomputer / सुपरकम्प्यूटर",
+        "C": "Commercially produced computer / वाणिज्यिक रूप से निर्मित कम्प्यूटर",
+        "D": "Mechanical computer / यांत्रिक कम्प्यूटर"
+      },
+      "answer": "C",
+      "explanation": "UNIVAC I (1951) was the first commercial computer."
+    },
+    {
+      "id": 2,
+      "section": "Computer — Fundamentals & History",
+      "en": "The stored-program concept was proposed by:",
+      "hi": "संग्रहीत-प्रोग्राम (stored-program) अवधारणा किसने दी?",
+      "options": {
+        "A": "Alan Turing",
+        "B": "Charles Babbage",
+        "C": "Herman Hollerith",
+        "D": "John von Neumann"
+      },
+      "answer": "D",
+      "explanation": "Von Neumann architecture stores program and data in memory."
+    },
+    {
+      "id": 3,
+      "section": "Computer — Fundamentals & History",
+      "en": "Fifth-generation computers are based on:",
+      "hi": "पाँचवीं पीढ़ी के कम्प्यूटर किस पर आधारित हैं?",
+      "options": {
+        "A": "Artificial intelligence / कृत्रिम बुद्धिमत्ता",
+        "B": "Vacuum tubes",
+        "C": "Punch cards",
+        "D": "Transistors"
+      },
+      "answer": "A",
+      "explanation": "Fifth generation uses AI and parallel processing."
+    },
+    {
+      "id": 4,
+      "section": "Computer — Fundamentals & History",
+      "en": "The speed of a supercomputer is measured in:",
+      "hi": "सुपरकम्प्यूटर की गति किसमें मापी जाती है?",
+      "options": {
+        "A": "BPS",
+        "B": "FLOPS",
+        "C": "DPI",
+        "D": "RPM"
+      },
+      "answer": "B",
+      "explanation": "Floating-point operations per second measure supercomputer speed."
+    },
+    {
+      "id": 5,
+      "section": "Computer — Fundamentals & History",
+      "en": "An analog computer works on:",
+      "hi": "एनालॉग कम्प्यूटर किस पर कार्य करता है?",
+      "options": {
+        "A": "Only text / केवल पाठ",
+        "B": "Continuous data like voltage / वोल्टेज जैसे सतत डेटा",
+        "C": "Only binary digits / केवल बाइनरी अंक",
+        "D": "Images only / केवल चित्र"
+      },
+      "answer": "B",
+      "explanation": "Analog computers process continuous physical quantities."
+    },
+    {
+      "id": 6,
+      "section": "Computer — Fundamentals & History",
+      "en": "A laptop computer belongs to the category of:",
+      "hi": "लैपटॉप कम्प्यूटर किस श्रेणी का है?",
+      "options": {
+        "A": "Supercomputer",
+        "B": "Microcomputer / माइक्रोकम्प्यूटर",
+        "C": "Analog computer",
+        "D": "Mainframe"
+      },
+      "answer": "B",
+      "explanation": "Personal/portable computers are microcomputers."
+    },
+    {
+      "id": 7,
+      "section": "Computer — Hardware & Devices",
+      "en": "A touch screen works as:",
+      "hi": "टच स्क्रीन किस रूप में कार्य करती है?",
+      "options": {
+        "A": "Both input and output device / इनपुट और आउटपुट दोनों युक्ति",
+        "B": "A storage device",
+        "C": "Only output",
+        "D": "Only input"
+      },
+      "answer": "A",
+      "explanation": "It displays output and accepts touch input."
+    },
+    {
+      "id": 8,
+      "section": "Computer — Hardware & Devices",
+      "en": "A laser printer is an example of:",
+      "hi": "लेज़र प्रिंटर किसका उदाहरण है?",
+      "options": {
+        "A": "A plotter",
+        "B": "A non-impact printer / नॉन-इम्पैक्ट प्रिंटर",
+        "C": "An impact printer",
+        "D": "A scanner"
+      },
+      "answer": "B",
+      "explanation": "Laser printers print without striking the paper."
+    },
+    {
+      "id": 9,
+      "section": "Computer — Hardware & Devices",
+      "en": "A dot matrix printer is an example of:",
+      "hi": "डॉट मैट्रिक्स प्रिंटर किसका उदाहरण है?",
+      "options": {
+        "A": "A non-impact printer",
+        "B": "An impact printer / इम्पैक्ट प्रिंटर",
+        "C": "A plotter",
+        "D": "A thermal fax"
+      },
+      "answer": "B",
+      "explanation": "Dot matrix printers strike an inked ribbon."
+    },
+    {
+      "id": 10,
+      "section": "Computer — Hardware & Devices",
+      "en": "A barcode reader is:",
+      "hi": "बारकोड रीडर क्या है?",
+      "options": {
+        "A": "An input device / इनपुट युक्ति",
+        "B": "A printer",
+        "C": "A storage device",
+        "D": "An output device"
+      },
+      "answer": "A",
+      "explanation": "It scans barcode data into the computer."
+    },
+    {
+      "id": 11,
+      "section": "Computer — Hardware & Devices",
+      "en": "OMR is used mainly for reading:",
+      "hi": "OMR का प्रयोग मुख्यतः किसे पढ़ने के लिए होता है?",
+      "options": {
+        "A": "Shaded bubbles on answer sheets / उत्तर-पत्रक के भरे गए बुलबुले",
+        "B": "Barcodes",
+        "C": "CDs",
+        "D": "Bank cheques"
+      },
+      "answer": "A",
+      "explanation": "Optical Mark Recognition reads shaded responses in MCQ exams."
+    },
+    {
+      "id": 12,
+      "section": "Computer — Hardware & Devices",
+      "en": "The sharpness of a monitor screen is expressed in:",
+      "hi": "मॉनीटर स्क्रीन की स्पष्टता किसमें व्यक्त होती है?",
+      "options": {
+        "A": "Volts",
+        "B": "Hertz",
+        "C": "Bytes",
+        "D": "Pixels / पिक्सेल"
+      },
+      "answer": "D",
+      "explanation": "Resolution is measured in pixels (e.g., 1920×1080)."
+    },
+    {
+      "id": 13,
+      "section": "Computer — Hardware & Devices",
+      "en": "A webcam is which type of device?",
+      "hi": "वेबकैम किस प्रकार की युक्ति है?",
+      "options": {
+        "A": "Output device",
+        "B": "Processing device",
+        "C": "Input device / इनपुट युक्ति",
+        "D": "Storage device"
+      },
+      "answer": "C",
+      "explanation": "A webcam captures video input."
+    },
+    {
+      "id": 14,
+      "section": "Computer — Hardware & Devices",
+      "en": "A speaker is which type of device?",
+      "hi": "स्पीकर किस प्रकार की युक्ति है?",
+      "options": {
+        "A": "Input device",
+        "B": "Storage device",
+        "C": "Output device / आउटपुट युक्ति",
+        "D": "Input-output device"
+      },
+      "answer": "C",
+      "explanation": "Speakers produce audio output."
+    },
+    {
+      "id": 15,
+      "section": "Computer — Memory & Storage",
+      "en": "1 MB (megabyte) is equal to:",
+      "hi": "1 MB (मेगाबाइट) किसके बराबर होता है?",
+      "options": {
+        "A": "1000 KB",
+        "B": "512 KB",
+        "C": "1024 bytes",
+        "D": "1024 KB"
+      },
+      "answer": "D",
+      "explanation": "1 MB = 1024 KB."
+    },
+    {
+      "id": 16,
+      "section": "Computer — Memory & Storage",
+      "en": "1 GB (gigabyte) is equal to:",
+      "hi": "1 GB (गिगाबाइट) किसके बराबर होता है?",
+      "options": {
+        "A": "1000 MB",
+        "B": "1024 MB",
+        "C": "1024 KB",
+        "D": "1,000,000 bytes"
+      },
+      "answer": "B",
+      "explanation": "1 GB = 1024 MB."
+    },
+    {
+      "id": 17,
+      "section": "Computer — Memory & Storage",
+      "en": "Cache memory is placed between:",
+      "hi": "कैश मेमोरी किसके बीच स्थित होती है?",
+      "options": {
+        "A": "RAM and hard disk",
+        "B": "CPU and main memory (RAM) / CPU और मुख्य मेमोरी (RAM)",
+        "C": "Keyboard and CPU",
+        "D": "Monitor and CPU"
+      },
+      "answer": "B",
+      "explanation": "Cache is fast memory between the CPU and RAM."
+    },
+    {
+      "id": 18,
+      "section": "Computer — Memory & Storage",
+      "en": "Which of the following is secondary storage?",
+      "hi": "निम्नलिखित में से द्वितीयक भण्डारण कौन-सा है?",
+      "options": {
+        "A": "Register",
+        "B": "Hard disk / हार्ड डिस्क",
+        "C": "RAM",
+        "D": "Cache"
+      },
+      "answer": "B",
+      "explanation": "Hard disks are non-volatile secondary storage."
+    },
+    {
+      "id": 19,
+      "section": "Computer — Memory & Storage",
+      "en": "A standard single-layer DVD stores approximately:",
+      "hi": "एक सामान्य सिंगल-लेयर DVD में लगभग कितना डेटा होता है?",
+      "options": {
+        "A": "1.44 MB",
+        "B": "700 MB",
+        "C": "4.7 GB",
+        "D": "25 GB"
+      },
+      "answer": "C",
+      "explanation": "A single-layer DVD holds about 4.7 GB."
+    },
+    {
+      "id": 20,
+      "section": "Computer — Memory & Storage",
+      "en": "A pen drive stores data using:",
+      "hi": "पेन ड्राइव डेटा किसमें संग्रहीत करती है?",
+      "options": {
+        "A": "Optical layers",
+        "B": "Magnetic tape",
+        "C": "Flash memory / फ़्लैश मेमोरी",
+        "D": "Paper tape"
+      },
+      "answer": "C",
+      "explanation": "Pen drives use flash memory."
+    },
+    {
+      "id": 21,
+      "section": "Computer — Memory & Storage",
+      "en": "Virtual memory is:",
+      "hi": "वर्चुअल मेमोरी क्या है?",
+      "options": {
+        "A": "ROM storage",
+        "B": "Cache memory",
+        "C": "Extra RAM chips",
+        "D": "Hard-disk space used as an extension of RAM / RAM के विस्तार के रूप में प्रयुक्त हार्ड डिस्क स्थान"
+      },
+      "answer": "D",
+      "explanation": "The OS uses disk space to extend physical memory."
+    },
+    {
+      "id": 22,
+      "section": "Computer — Memory & Storage",
+      "en": "EPROM can be erased by:",
+      "hi": "EPROM को किससे मिटाया जा सकता है?",
+      "options": {
+        "A": "Ultraviolet light / पराबैंगनी प्रकाश",
+        "B": "It cannot be erased",
+        "C": "Electric signals only",
+        "D": "Magnetic fields"
+      },
+      "answer": "A",
+      "explanation": "Erasable Programmable ROM is cleared by UV light."
+    },
+    {
+      "id": 23,
+      "section": "Computer — Software & OS",
+      "en": "An interpreter translates a program:",
+      "hi": "इंटरप्रेटर प्रोग्राम का अनुवाद कैसे करता है?",
+      "options": {
+        "A": "Whole program at once",
+        "B": "Only once ever",
+        "C": "Only into assembly",
+        "D": "Line by line / पंक्ति-दर-पंक्ति"
+      },
+      "answer": "D",
+      "explanation": "An interpreter executes one statement at a time."
+    },
+    {
+      "id": 24,
+      "section": "Computer — Software & OS",
+      "en": "Which of the following is a high-level programming language?",
+      "hi": "निम्नलिखित में से उच्च-स्तरीय प्रोग्रामिंग भाषा कौन-सी है?",
+      "options": {
+        "A": "Binary code",
+        "B": "Assembly language",
+        "C": "Python",
+        "D": "Machine language"
+      },
+      "answer": "C",
+      "explanation": "Python is a high-level language."
+    },
+    {
+      "id": 25,
+      "section": "Computer — Software & OS",
+      "en": "Machine language consists of:",
+      "hi": "मशीन भाषा किसकी बनी होती है?",
+      "options": {
+        "A": "Binary digits 0 and 1 / बाइनरी अंक 0 और 1",
+        "B": "Mnemonics",
+        "C": "Hexadecimal letters only",
+        "D": "English words"
+      },
+      "answer": "A",
+      "explanation": "Computers directly execute binary machine code."
+    },
+    {
+      "id": 26,
+      "section": "Computer — Software & OS",
+      "en": "The first widely used high-level programming language was:",
+      "hi": "प्रथम व्यापक रूप से प्रयुक्त उच्च-स्तरीय भाषा थी:",
+      "options": {
+        "A": "COBOL",
+        "B": "C",
+        "C": "BASIC",
+        "D": "FORTRAN"
+      },
+      "answer": "D",
+      "explanation": "FORTRAN (1957) was the first popular high-level language."
+    },
+    {
+      "id": 27,
+      "section": "Computer — Software & OS",
+      "en": "Which of the following is NOT an operating system?",
+      "hi": "निम्नलिखित में से कौन-सा ऑपरेटिंग सिस्टम नहीं है?",
+      "options": {
+        "A": "macOS",
+        "B": "Linux",
+        "C": "Windows",
+        "D": "Oracle"
+      },
+      "answer": "D",
+      "explanation": "Oracle is a DBMS, not an operating system."
+    },
+    {
+      "id": 28,
+      "section": "Computer — Software & OS",
+      "en": "A disk defragmenter is an example of:",
+      "hi": "डिस्क डीफ़्रैगमेंटर किसका उदाहरण है?",
+      "options": {
+        "A": "Utility software / यूटिलिटी सॉफ्टवेयर",
+        "B": "Application software",
+        "C": "Firmware",
+        "D": "Operating system"
+      },
+      "answer": "A",
+      "explanation": "Disk utilities perform system maintenance tasks."
+    },
+    {
+      "id": 29,
+      "section": "Computer — Number System & Logic",
+      "en": "The binary equivalent of decimal 25 is:",
+      "hi": "दशमलव 25 का बाइनरी समतुल्य है:",
+      "options": {
+        "A": "11010",
+        "B": "11001",
+        "C": "10011",
+        "D": "10101"
+      },
+      "answer": "B",
+      "explanation": "25 = 16 + 8 + 1 = 11001₂."
+    },
+    {
+      "id": 30,
+      "section": "Computer — Number System & Logic",
+      "en": "The decimal value of binary 101010 is:",
+      "hi": "बाइनरी 101010 का दशमलव मान है:",
+      "options": {
+        "A": "52",
+        "B": "44",
+        "C": "42",
+        "D": "40"
+      },
+      "answer": "C",
+      "explanation": "32 + 8 + 2 = 42."
+    },
+    {
+      "id": 31,
+      "section": "Computer — Number System & Logic",
+      "en": "In hexadecimal, the symbol F represents:",
+      "hi": "हेक्साडेसिमल में F का मान है:",
+      "options": {
+        "A": "10",
+        "B": "16",
+        "C": "15",
+        "D": "14"
+      },
+      "answer": "C",
+      "explanation": "A=10, B=11, C=12, D=13, E=14, F=15."
+    },
+    {
+      "id": 32,
+      "section": "Computer — Number System & Logic",
+      "en": "Which logic gate gives output 1 only when all its inputs are 1?",
+      "hi": "कौन-सा लॉजिक गेट तभी 1 देता है जब सभी इनपुट 1 हों?",
+      "options": {
+        "A": "NOT gate",
+        "B": "XOR gate",
+        "C": "AND gate",
+        "D": "OR gate"
+      },
+      "answer": "C",
+      "explanation": "AND outputs 1 only when every input is 1."
+    },
+    {
+      "id": 33,
+      "section": "Computer — Internet & Email",
+      "en": "The World Wide Web (WWW) was invented by:",
+      "hi": "वर्ल्ड वाइड वेब (WWW) का आविष्कार किसने किया?",
+      "options": {
+        "A": "Charles Babbage",
+        "B": "Bill Gates",
+        "C": "Vint Cerf",
+        "D": "Tim Berners-Lee"
+      },
+      "answer": "D",
+      "explanation": "Tim Berners-Lee created the Web at CERN in 1989–91."
+    },
+    {
+      "id": 34,
+      "section": "Computer — Internet & Email",
+      "en": "The @ symbol in email addresses was introduced by:",
+      "hi": "ईमेल पते में @ चिह्न किसने प्रयोग किया?",
+      "options": {
+        "A": "Ray Tomlinson",
+        "B": "Vint Cerf",
+        "C": "Tim Berners-Lee",
+        "D": "Bill Gates"
+      },
+      "answer": "A",
+      "explanation": "Ray Tomlinson sent the first networked email in 1971."
+    },
+    {
+      "id": 35,
+      "section": "Computer — Internet & Email",
+      "en": "Which protocol is used to transfer web pages?",
+      "hi": "वेब पृष्ठों के स्थानान्तरण हेतु कौन-सा प्रोटोकॉल है?",
+      "options": {
+        "A": "FTP",
+        "B": "POP3",
+        "C": "SMTP",
+        "D": "HTTP"
+      },
+      "answer": "D",
+      "explanation": "HyperText Transfer Protocol carries web pages."
+    },
+    {
+      "id": 36,
+      "section": "Computer — Internet & Email",
+      "en": "The secure version of HTTP is:",
+      "hi": "HTTP का सुरक्षित संस्करण है:",
+      "options": {
+        "A": "HTML",
+        "B": "FTP",
+        "C": "HTTPS",
+        "D": "SMTP"
+      },
+      "answer": "C",
+      "explanation": "HTTPS encrypts traffic with SSL/TLS."
+    },
+    {
+      "id": 37,
+      "section": "Computer — Internet & Email",
+      "en": "SMTP is used for:",
+      "hi": "SMTP का प्रयोग किसके लिए होता है?",
+      "options": {
+        "A": "Sending email / ईमेल भेजने के लिए",
+        "B": "File transfer",
+        "C": "Web browsing",
+        "D": "Receiving email"
+      },
+      "answer": "A",
+      "explanation": "Simple Mail Transfer Protocol sends mail."
+    },
+    {
+      "id": 38,
+      "section": "Computer — Internet & Email",
+      "en": "POP3 and IMAP are protocols for:",
+      "hi": "POP3 तथा IMAP किसके प्रोटोकॉल हैं?",
+      "options": {
+        "A": "Browsing websites",
+        "B": "Sending email",
+        "C": "Receiving/reading email / ईमेल प्राप्त करने के",
+        "D": "Video calling"
+      },
+      "answer": "C",
+      "explanation": "POP3 and IMAP retrieve mail from the server."
+    },
+    {
+      "id": 39,
+      "section": "Computer — Internet & Email",
+      "en": "DNS translates:",
+      "hi": "DNS किसका अनुवाद करता है?",
+      "options": {
+        "A": "Files into folders",
+        "B": "Domain names into IP addresses / डोमेन नामों को IP पतों में",
+        "C": "IP into MAC",
+        "D": "Emails into text"
+      },
+      "answer": "B",
+      "explanation": "Domain Name System resolves names like google.com to IPs."
+    },
+    {
+      "id": 40,
+      "section": "Computer — Internet & Email",
+      "en": "An IPv4 address is how many bits long?",
+      "hi": "IPv4 पता कितने बिट का होता है?",
+      "options": {
+        "A": "32 bits / 32 बिट",
+        "B": "64 bits",
+        "C": "128 bits",
+        "D": "16 bits"
+      },
+      "answer": "A",
+      "explanation": "IPv4 addresses are 32-bit numbers."
+    },
+    {
+      "id": 41,
+      "section": "Computer — Networking",
+      "en": "A LAN typically covers:",
+      "hi": "LAN सामान्यतः किस क्षेत्र को कवर करता है?",
+      "options": {
+        "A": "A whole country",
+        "B": "Several continents",
+        "C": "A small area like an office or building / कार्यालय या भवन जैसा छोटा क्षेत्र",
+        "D": "Outer space"
+      },
+      "answer": "C",
+      "explanation": "Local Area Networks span buildings or campuses."
+    },
+    {
+      "id": 42,
+      "section": "Computer — Networking",
+      "en": "The device that forwards data packets between different networks is:",
+      "hi": "विभिन्न नेटवर्कों के बीच डेटा पैकेट अग्रेषित करने वाली युक्ति है:",
+      "options": {
+        "A": "Router / राउटर",
+        "B": "Monitor",
+        "C": "Scanner",
+        "D": "Printer"
+      },
+      "answer": "A",
+      "explanation": "A router routes traffic between networks."
+    },
+    {
+      "id": 43,
+      "section": "Computer — Networking",
+      "en": "A modem is used to:",
+      "hi": "मॉडेम का प्रयोग किसके लिए होता है?",
+      "options": {
+        "A": "Store files",
+        "B": "Increase RAM",
+        "C": "Print documents",
+        "D": "Convert between digital and analog signals / डिजिटल और एनालॉग संकेतों का रूपान्तरण करने के लिए"
+      },
+      "answer": "D",
+      "explanation": "Modem = modulator-demodulator; it links computers to telephone/cable lines."
+    },
+    {
+      "id": 44,
+      "section": "Computer — Networking",
+      "en": "A Bluetooth connection is an example of a:",
+      "hi": "ब्लूटूथ कनेक्शन किसका उदाहरण है?",
+      "options": {
+        "A": "PAN (Personal Area Network)",
+        "B": "Internet backbone",
+        "C": "WAN",
+        "D": "MAN"
+      },
+      "answer": "A",
+      "explanation": "Bluetooth creates a short-range personal network."
+    },
+    {
+      "id": 45,
+      "section": "Computer — Security",
+      "en": "A computer worm is a program that:",
+      "hi": "कम्प्यूटर वर्म ऐसा प्रोग्राम है जो:",
+      "options": {
+        "A": "Only deletes hard disks",
+        "B": "Only prints files",
+        "C": "Runs only when a human opens hardware",
+        "D": "Self-replicates across networks without a host file / बिना मेज़बान फ़ाइल के नेटवर्क पर स्वयं की प्रतियाँ बनाता है"
+      },
+      "answer": "D",
+      "explanation": "Worms spread by themselves over networks."
+    },
+    {
+      "id": 46,
+      "section": "Computer — Security",
+      "en": "A Trojan horse is malware that:",
+      "hi": "ट्रोजन हॉर्स ऐसा मैलवेयर है जो:",
+      "options": {
+        "A": "Is always harmless",
+        "B": "Disguises itself as legitimate software / वैध सॉफ्टवेयर का वेश धारण करता है",
+        "C": "Spreads only through printers",
+        "D": "Only speeds up the PC"
+      },
+      "answer": "B",
+      "explanation": "Trojans hide malicious code inside seemingly useful programs."
+    },
+    {
+      "id": 47,
+      "section": "Computer — Security",
+      "en": "A firewall is used to:",
+      "hi": "फ़ायरवॉल का प्रयोग किसके लिए होता है?",
+      "options": {
+        "A": "Monitor and control network traffic / नेटवर्क ट्रैफ़िक की निगरानी और नियंत्रण के लिए",
+        "B": "Speed up the CPU",
+        "C": "Compress files",
+        "D": "Increase monitor brightness"
+      },
+      "answer": "A",
+      "explanation": "Firewalls filter incoming and outgoing traffic."
+    },
+    {
+      "id": 48,
+      "section": "Computer — Security",
+      "en": "Phishing is:",
+      "hi": "फ़िशिंग क्या है?",
+      "options": {
+        "A": "A search engine",
+        "B": "Fraudulent emails/websites to steal credentials / साख चुराने हेतु धोखाधड़ी ईमेल/वेबसाइट",
+        "C": "A printer type",
+        "D": "A backup method"
+      },
+      "answer": "B",
+      "explanation": "Phishing tricks users into revealing passwords and data."
+    },
+    {
+      "id": 49,
+      "section": "Computer — Security",
+      "en": "Software designed to detect and remove malware is called:",
+      "hi": "मैलवेयर खोजने और हटाने वाला सॉफ्टवेयर कहलाता है:",
+      "options": {
+        "A": "Compiler",
+        "B": "Firmware",
+        "C": "Browser",
+        "D": "Antivirus / एंटीवायरस"
+      },
+      "answer": "D",
+      "explanation": "Antivirus programs scan for and remove malware."
+    },
+    {
+      "id": 50,
+      "section": "Computer — Security",
+      "en": "A strong password should contain:",
+      "hi": "एक मज़बूत पासवर्ड में क्या होना चाहिए?",
+      "options": {
+        "A": "Only birth date",
+        "B": "A mix of letters, numbers and symbols / अक्षर, अंक और प्रतीकों का मिश्रण",
+        "C": "Only the user’s name",
+        "D": "Only 1234"
+      },
+      "answer": "B",
+      "explanation": "Length plus mixed character types makes passwords harder to crack."
+    }
+  ]
+}

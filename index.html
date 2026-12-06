@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP TGT Practice Papers</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand" id="brand">UP TGT Practice</div>
+  <div class="topbar-right">
+    <span id="timer" class="timer hidden"></span>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- HOME: paper list -->
+  <section id="view-home" class="view">
+    <h1>Question Papers</h1>
+    <p class="muted">Select a paper to start practising. Answers are revealed after you finish.</p>
+    <div id="paper-list" class="paper-list"></div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="view-quiz" class="view hidden">
+    <div class="quiz-head">
+      <div>
+        <h2 id="quiz-title"></h2>
+        <div class="muted" id="quiz-progress"></div>
+      </div>
+      <button id="btn-submit" class="btn btn-danger">Submit Paper</button>
+    </div>
+
+    <div class="quiz-body">
+      <div class="qcard">
+        <div class="qmeta" id="q-section"></div>
+        <div class="qtext" id="q-text"></div>
+        <div class="qtext-hi" id="q-text-hi"></div>
+        <div class="options" id="q-options"></div>
+        <div class="qnav">
+          <button id="btn-prev" class="btn">← Previous</button>
+          <button id="btn-clear" class="btn btn-ghost">Clear choice</button>
+          <button id="btn-skip" class="btn btn-ghost">Skip →</button>
+          <button id="btn-next" class="btn">Next →</button>
+        </div>
+      </div>
+      <aside class="palette">
+        <div class="palette-title">Questions</div>
+        <div id="palette-grid" class="palette-grid"></div>
+        <div class="legend">
+          <span><i class="dot answered"></i> Answered</span>
+          <span><i class="dot current"></i> Current</span>
+          <span><i class="dot"></i> Unanswered</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="view-result" class="view hidden">
+    <h2 id="result-title"></h2>
+    <div class="score-cards" id="score-cards"></div>
+    <div class="filter-row">
+      <button class="btn filter active" data-f="all">All</button>
+      <button class="btn filter" data-f="correct">Correct</button>
+      <button class="btn filter" data-f="wrong">Wrong</button>
+      <button class="btn filter" data-f="skipped">Skipped</button>
+      <button id="btn-retry" class="btn btn-primary">Retake</button>
+      <button id="btn-home" class="btn">All papers</button>
+    </div>
+    <div id="review-list"></div>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

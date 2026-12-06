@@ -1,0 +1,1690 @@
+{
+  "id": "tgt-maths-full-07",
+  "title": "UP TGT Maths — Complete Model Paper 07 (Advt. 07/2026 — TGT Pattern)",
+  "subject": "General Studies + Mathematics (Subject Code 07)",
+  "marksPerCorrect": 3,
+  "negativePerWrong": 1,
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "At the 2026 Asian Games in Aichi-Nagoya, India finished with a total of:",
+      "hi": "आइची-नागोया में आयोजित 2026 एशियन खेलों में भारत ने कुल कितने पदक जीते?",
+      "options": {
+        "C": "85 medals",
+        "A": "114 medals",
+        "B": "101 medals",
+        "D": "70 medals"
+      },
+      "answer": "C",
+      "explanation": "India finished with 85 medals, including 21 gold."
+    },
+    {
+      "id": 2,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Partition of Bengal?",
+      "hi": "ऐतिहासिक घटना/संस्था “Partition of Bengal” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1901",
+        "B": "1908",
+        "C": "1911",
+        "D": "1905"
+      },
+      "answer": "D",
+      "explanation": "Partition of Bengal is dated 1905 in standard Indian history chronology."
+    },
+    {
+      "id": 3,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with launch of the Swadeshi Movement?",
+      "hi": "ऐतिहासिक घटना/संस्था “launch of the Swadeshi Movement” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1911",
+        "B": "1905",
+        "C": "1908",
+        "D": "1901"
+      },
+      "answer": "B",
+      "explanation": "launch of the Swadeshi Movement is dated 1905 in standard Indian history chronology."
+    },
+    {
+      "id": 4,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with foundation of the Muslim League?",
+      "hi": "ऐतिहासिक घटना/संस्था “foundation of the Muslim League” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1906",
+        "B": "1909",
+        "C": "1912",
+        "D": "1902"
+      },
+      "answer": "A",
+      "explanation": "foundation of the Muslim League is dated 1906 in standard Indian history chronology."
+    },
+    {
+      "id": 5,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Surat split of the Congress?",
+      "hi": "ऐतिहासिक घटना/संस्था “Surat split of the Congress” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1903",
+        "B": "1913",
+        "C": "1910",
+        "D": "1907"
+      },
+      "answer": "D",
+      "explanation": "Surat split of the Congress is dated 1907 in standard Indian history chronology."
+    },
+    {
+      "id": 6,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Morley–Minto Reforms?",
+      "hi": "ऐतिहासिक घटना/संस्था “Morley–Minto Reforms” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1912",
+        "B": "1905",
+        "C": "1915",
+        "D": "1909"
+      },
+      "answer": "D",
+      "explanation": "Morley–Minto Reforms is dated 1909 in standard Indian history chronology."
+    },
+    {
+      "id": 7,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "At the 2026 Asian Para Games, India’s medal tally was:",
+      "hi": "2026 एशियाई पैरा खेलों में भारत का पदक योग कितना रहा?",
+      "options": {
+        "C": "114 medals",
+        "A": "85 medals",
+        "B": "47 medals",
+        "D": "96 medals"
+      },
+      "answer": "C",
+      "explanation": "India won 114 medals: 30 gold, 35 silver and 49 bronze."
+    },
+    {
+      "id": 8,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with equal justice and free legal aid?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘equal justice and free legal aid’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 39A",
+        "B": "Article 368",
+        "C": "Article 14",
+        "D": "Article 19"
+      },
+      "answer": "A",
+      "explanation": "equal justice and free legal aid is placed under Article 39A."
+    },
+    {
+      "id": 9,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with organisation of village panchayats?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘organisation of village panchayats’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 19",
+        "B": "Article 21",
+        "C": "Article 40",
+        "D": "Article 14"
+      },
+      "answer": "C",
+      "explanation": "organisation of village panchayats is placed under Article 40."
+    },
+    {
+      "id": 10,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with a Uniform Civil Code?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘a Uniform Civil Code’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 32",
+        "B": "Article 19",
+        "C": "Article 44",
+        "D": "Article 21"
+      },
+      "answer": "C",
+      "explanation": "a Uniform Civil Code is placed under Article 44."
+    },
+    {
+      "id": 11,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with provision for early childhood care and education?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘provision for early childhood care and education’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 32",
+        "B": "Article 45",
+        "C": "Article 44",
+        "D": "Article 21"
+      },
+      "answer": "B",
+      "explanation": "provision for early childhood care and education is placed under Article 45."
+    },
+    {
+      "id": 12,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the Fundamental Duties?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the Fundamental Duties’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 110",
+        "B": "Article 51A",
+        "C": "Article 32",
+        "D": "Article 44"
+      },
+      "answer": "B",
+      "explanation": "the Fundamental Duties is placed under Article 51A."
+    },
+    {
+      "id": 13,
+      "section": "General Knowledge — Economy",
+      "en": "Fiscal deficit is best described as:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Fiscal deficit is best described as:",
+      "options": {
+        "A": "tax revenue minus expenditure",
+        "B": "revenue deficit minus capital expenditure",
+        "C": "total receipts minus total expenditure",
+        "D": "total expenditure minus total receipts excluding borrowings / कुल व्यय घटा उधार को छोड़कर कुल प्राप्तियाँ"
+      },
+      "answer": "D",
+      "explanation": "Fiscal deficit = expenditure − non-debt receipts."
+    },
+    {
+      "id": 14,
+      "section": "General Knowledge — Economy",
+      "en": "A sustained rise in the general price level is called:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — A sustained rise in the general price level is called:",
+      "options": {
+        "A": "stagflation",
+        "B": "devaluation",
+        "C": "deflation",
+        "D": "inflation / मुद्रास्फीति"
+      },
+      "answer": "D",
+      "explanation": "Inflation is a sustained rise in the general price level."
+    },
+    {
+      "id": 15,
+      "section": "General Knowledge — Economy",
+      "en": "GDP measures output produced:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — GDP measures output produced:",
+      "options": {
+        "A": "only by citizens abroad",
+        "B": "within a country’s territory / किसी देश की सीमा के भीतर",
+        "C": "only in agriculture",
+        "D": "only by public firms"
+      },
+      "answer": "B",
+      "explanation": "GDP is territorial production; GNP is nationality-based."
+    },
+    {
+      "id": 16,
+      "section": "General Knowledge — Economy",
+      "en": "A reduction in the repo rate generally tends to:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — A reduction in the repo rate generally tends to:",
+      "options": {
+        "A": "reduce money supply immediately",
+        "B": "increase banks’ cost of borrowing",
+        "C": "abolish CRR",
+        "D": "make bank borrowing cheaper / बैंकों के लिए ऋण सस्ता करना"
+      },
+      "answer": "D",
+      "explanation": "A lower repo lowers RBI’s lending rate and generally eases credit conditions."
+    },
+    {
+      "id": 17,
+      "section": "General Knowledge — Economy",
+      "en": "The reverse repo rate applies when:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The reverse repo rate applies when:",
+      "options": {
+        "A": "banks issue shares",
+        "B": "RBI borrows abroad",
+        "C": "banks park funds with the RBI / बैंक RBI में निधि रखते हैं",
+        "D": "consumers take loans"
+      },
+      "answer": "C",
+      "explanation": "Reverse repo absorbs liquidity from banks."
+    },
+    {
+      "id": 18,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Indian Standard Meridian is at:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Indian Standard Meridian is at:",
+      "options": {
+        "A": "85° E",
+        "B": "82°30′ E",
+        "C": "90° E",
+        "D": "80° E"
+      },
+      "answer": "B",
+      "explanation": "IST is based on 82°30′ E longitude."
+    },
+    {
+      "id": 19,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The southernmost point of Indian territory is:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The southernmost point of Indian territory is:",
+      "options": {
+        "A": "Rameswaram",
+        "B": "Cape Comorin",
+        "C": "Indira Point",
+        "D": "Kanyakumari"
+      },
+      "answer": "C",
+      "explanation": "Indira Point is in the Nicobar Islands."
+    },
+    {
+      "id": 20,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The northernmost point administered by India is:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The northernmost point administered by India is:",
+      "options": {
+        "A": "Leh",
+        "B": "Karakoram Pass",
+        "C": "Siachen Base Camp",
+        "D": "Indira Col"
+      },
+      "answer": "D",
+      "explanation": "Indira Col is India’s northernmost point."
+    },
+    {
+      "id": 21,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The westernmost point of India is:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The westernmost point of India is:",
+      "options": {
+        "A": "Diu",
+        "B": "Kandla",
+        "C": "Guhar Moti",
+        "D": "Dwarka"
+      },
+      "answer": "C",
+      "explanation": "Guhar Moti is in Kutch, Gujarat."
+    },
+    {
+      "id": 22,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The easternmost point of India is:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The easternmost point of India is:",
+      "options": {
+        "A": "Kibithu",
+        "B": "Dibrugarh",
+        "C": "Pasighat",
+        "D": "Itanagar"
+      },
+      "answer": "A",
+      "explanation": "Kibithu is in Arunachal Pradesh."
+    },
+    {
+      "id": 23,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Loktak Lake is located in:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Loktak Lake is located in:",
+      "options": {
+        "A": "Mizoram",
+        "B": "Assam",
+        "C": "Manipur",
+        "D": "Tripura"
+      },
+      "answer": "C",
+      "explanation": "Loktak is the largest freshwater lake in Manipur."
+    },
+    {
+      "id": 24,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "India won the inaugural BIMSTEC Under-23 athletics meet 2026 with how many total medals?",
+      "hi": "भारत ने BIMSTEC अंडर-23 एथलेटिक्स मीट 2026 के उद्घाटन संस्करण में कुल कितने पदक जीते?",
+      "options": {
+        "D": "47",
+        "A": "38",
+        "B": "22",
+        "C": "32"
+      },
+      "answer": "D",
+      "explanation": "India topped the meet with 47 medals, including 22 gold."
+    },
+    {
+      "id": 25,
+      "section": "General Knowledge — Science & Health",
+      "en": "The chemical symbol of gold is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The chemical symbol of gold is:",
+      "options": {
+        "A": "Ag",
+        "B": "Go",
+        "C": "Au",
+        "D": "Gd"
+      },
+      "answer": "C",
+      "explanation": "Gold’s symbol comes from aurum."
+    },
+    {
+      "id": 26,
+      "section": "General Knowledge — Science & Health",
+      "en": "Which SI unit is equivalent to kg·m/s²?",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Which SI unit is equivalent to kg·m/s²?",
+      "options": {
+        "A": "newton",
+        "B": "watt",
+        "C": "joule",
+        "D": "pascal"
+      },
+      "answer": "A",
+      "explanation": "1 newton = 1 kg·m/s²."
+    },
+    {
+      "id": 27,
+      "section": "General Knowledge — Science & Health",
+      "en": "The SI unit of work and energy is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The SI unit of work and energy is:",
+      "options": {
+        "A": "joule",
+        "B": "watt",
+        "C": "volt",
+        "D": "newton"
+      },
+      "answer": "A",
+      "explanation": "Work and energy are measured in joules."
+    },
+    {
+      "id": 28,
+      "section": "General Knowledge — Science & Health",
+      "en": "The SI unit of power is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The SI unit of power is:",
+      "options": {
+        "A": "newton",
+        "B": "watt",
+        "C": "ampere",
+        "D": "joule"
+      },
+      "answer": "B",
+      "explanation": "Power is measured in watts."
+    },
+    {
+      "id": 29,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, HTTP stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में HTTP का पूर्ण रूप है:",
+      "options": {
+        "A": "High Transfer Text Protocol",
+        "B": "HyperText Transfer Protocol",
+        "C": "Hyperlink Text Transfer Protocol",
+        "D": "HyperText Transmission Program"
+      },
+      "answer": "B",
+      "explanation": "HTTP is the standard abbreviation for HyperText Transfer Protocol."
+    },
+    {
+      "id": 30,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, URL stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में URL का पूर्ण रूप है:",
+      "options": {
+        "A": "Unified Resource Locator",
+        "B": "Universal Resource Link",
+        "C": "Uniform Resource Locator",
+        "D": "Uniform Reference Locator"
+      },
+      "answer": "C",
+      "explanation": "URL is the standard abbreviation for Uniform Resource Locator."
+    },
+    {
+      "id": 31,
+      "section": "Geometry",
+      "en": "In a cyclic quadrilateral ABCD, ∠A=82°. Then ∠C equals:",
+      "hi": "चक्रीय चतुर्भुज ABCD में ∠A=82° है। तो ∠C बराबर है:",
+      "options": {
+        "A": "98° / 98°",
+        "B": "82° / 82°",
+        "C": "90° / 90°",
+        "D": "100° / 100°"
+      },
+      "answer": "A",
+      "explanation": "Opposite angles of a cyclic quadrilateral are supplementary."
+    },
+    {
+      "id": 32,
+      "section": "Co-ordinate Geometry",
+      "en": "The circle (x − 3)² + (y − 4)² = 25 has centre:",
+      "hi": "वृत्त (x − 3)² + (y − 4)² = 25 का केन्द्र है:",
+      "options": {
+        "A": "(-3, -4)",
+        "B": "(3, 4)",
+        "C": "(5, 5)",
+        "D": "(3, -4)"
+      },
+      "answer": "B",
+      "explanation": "Standard form (x−h)²+(y−k)²=r² has centre (h,k)."
+    },
+    {
+      "id": 33,
+      "section": "Co-ordinate Geometry",
+      "en": "The slope of a line perpendicular to y = 4x + 3 is:",
+      "hi": "रेखा y = 4x + 3 के लम्बवत रेखा की ढाल है:",
+      "options": {
+        "A": "−1/4",
+        "B": "1/4",
+        "C": "−4",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "Perpendicular slopes multiply to −1."
+    },
+    {
+      "id": 34,
+      "section": "Geometry",
+      "en": "The angles of a triangle are in the ratio 4:5:9. The largest angle is:",
+      "hi": "एक त्रिभुज के कोण 4:5:9 के अनुपात में हैं। सबसे बड़ा कोण है:",
+      "options": {
+        "A": "40° / 40°",
+        "B": "90° / 90°",
+        "C": "50° / 50°",
+        "D": "100° / 100°"
+      },
+      "answer": "B",
+      "explanation": "Largest share 9/18 of 180° = 90°."
+    },
+    {
+      "id": 35,
+      "section": "Trigonometry",
+      "en": "If sec θ + tan θ = 4, then sec θ − tan θ equals:",
+      "hi": "यदि sec θ + tan θ = 4, तो sec θ − tan θ बराबर है:",
+      "options": {
+        "A": "-4",
+        "B": "4",
+        "C": "0",
+        "D": "1/4"
+      },
+      "answer": "D",
+      "explanation": "(secθ+tanθ)(secθ−tanθ)=1 ⇒ answer=1/4."
+    },
+    {
+      "id": 36,
+      "section": "Algebra",
+      "en": "The 6th term of the GP 4, 16, 64, … is:",
+      "hi": "गुणोत्तर श्रेणी 4, 16, 64, … का 6वाँ पद है:",
+      "options": {
+        "A": "1024",
+        "B": "4096",
+        "C": "4100",
+        "D": "16384"
+      },
+      "answer": "B",
+      "explanation": "Tₙ = ar^(n−1) = 4×4^5 = 4096."
+    },
+    {
+      "id": 37,
+      "section": "Complex Numbers",
+      "en": "The argument of the positive real number 4 is:",
+      "hi": "धनात्मक वास्तविक संख्या 4 का कोणांक (argument) है:",
+      "options": {
+        "A": "π/2 / π/2",
+        "B": "−π/2 / −π/2",
+        "C": "π / π",
+        "D": "0 / 0"
+      },
+      "answer": "D",
+      "explanation": "A positive real number lies on the positive real axis, so arg z=0."
+    },
+    {
+      "id": 38,
+      "section": "Algebra",
+      "en": "₹90 is divided between A and B in the ratio 4:5. B receives:",
+      "hi": "₹90 को A और B में 4:5 के अनुपात में बाँटा जाता है। B को मिलता है:",
+      "options": {
+        "A": "40",
+        "B": "49",
+        "C": "45",
+        "D": "50"
+      },
+      "answer": "D",
+      "explanation": "B gets 5/9 × 90 = 50."
+    },
+    {
+      "id": 39,
+      "section": "Calculus & Differential Equations",
+      "en": "The derivative of x^5 is:",
+      "hi": "x^5 का अवकलज है:",
+      "options": {
+        "A": "x^5/5",
+        "B": "5x^4",
+        "C": "4x^5",
+        "D": "x^4"
+      },
+      "answer": "B",
+      "explanation": "d(xⁿ)/dx = n x^(n−1)."
+    },
+    {
+      "id": 40,
+      "section": "Statics",
+      "en": "A uniform rod AB of length 2 m and weight 6 N is supported at its midpoint. The reaction at the support is:",
+      "hi": "2 मीटर लम्बी और 6 N भार की एक समरूप छड़ AB उसके मध्यबिन्दु पर टिकी है। आधार पर प्रतिक्रिया है:",
+      "options": {
+        "A": "3.0 N / 3.0 न्यूटन",
+        "B": "0 N / 0 न्यूटन",
+        "C": "6 N / 6 न्यूटन",
+        "D": "26 N / 26 न्यूटन"
+      },
+      "answer": "C",
+      "explanation": "At equilibrium, upward reaction equals total weight 6 N."
+    },
+    {
+      "id": 41,
+      "section": "Algebra",
+      "en": "If A = [[4, 3], [5, 6]], then det(A⁻¹) equals:",
+      "hi": "यदि A = [[4, 3], [5, 6]], तो det(A⁻¹) बराबर है:",
+      "options": {
+        "A": "1/9",
+        "B": "-1/9",
+        "C": "9",
+        "D": "10"
+      },
+      "answer": "A",
+      "explanation": "det(A⁻¹)=1/det(A)=1/9."
+    },
+    {
+      "id": 42,
+      "section": "Algebra",
+      "en": "The sum of the first 6 terms of the GP 3, 12, 48, … is:",
+      "hi": "गुणोत्तर श्रेणी 3, 12, 48, … के प्रथम 6 पदों का योग है:",
+      "options": {
+        "A": "4095",
+        "B": "4097",
+        "C": "4094",
+        "D": "4100"
+      },
+      "answer": "A",
+      "explanation": "Sₙ = a(rⁿ−1)/(r−1) = 4095."
+    },
+    {
+      "id": 43,
+      "section": "Real Analysis",
+      "en": "For f(x)=x² on [0,4], the value c guaranteed by the Mean Value Theorem is:",
+      "hi": "[0,4] पर f(x)=x² के लिए माध्यमान प्रमेय द्वारा प्राप्त c का मान है:",
+      "options": {
+        "A": "4/3",
+        "B": "0",
+        "C": "2/1",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "f'(c)=(4²−0)/4=4; 2c=4 ⇒ c=4/2."
+    },
+    {
+      "id": 44,
+      "section": "Algebra",
+      "en": "The determinant |4 2 3; 0 5 4; 0 0 6| equals:",
+      "hi": "सारणिक |4 2 3; 0 5 4; 0 0 6| का मान है:",
+      "options": {
+        "A": "15",
+        "B": "26",
+        "C": "121",
+        "D": "120"
+      },
+      "answer": "D",
+      "explanation": "Upper-triangular determinant = product of diagonal entries = 120."
+    },
+    {
+      "id": 45,
+      "section": "Algebra",
+      "en": "The 14th term of the arithmetic progression 5, 9, 13, … is:",
+      "hi": "समान्तर श्रेणी 5, 9, 13, … का 14वाँ पद है:",
+      "options": {
+        "A": "53",
+        "B": "57",
+        "C": "61",
+        "D": "65"
+      },
+      "answer": "B",
+      "explanation": "Tₙ = a + (n−1)d = 5 + 13×4 = 57."
+    },
+    {
+      "id": 46,
+      "section": "Real Analysis",
+      "en": "For a = 4, which of the following intervals is closed and bounded?",
+      "hi": "a = 4 के लिए निम्नलिखित में से कौन-सा अन्तराल बन्द और परिबद्ध है?",
+      "options": {
+        "A": "(0, 4)",
+        "B": "[0, ∞)",
+        "C": "(−∞, 4]",
+        "D": "[0, 4]"
+      },
+      "answer": "D",
+      "explanation": "[0,4] includes both endpoints and is bounded."
+    },
+    {
+      "id": 47,
+      "section": "Calculus & Differential Equations",
+      "en": "∫₀^5 (4x + 5) dx equals:",
+      "hi": "∫₀^5 (4x + 5) dx बराबर है:",
+      "options": {
+        "A": "50/1",
+        "B": "75/1",
+        "C": "125/2",
+        "D": "45"
+      },
+      "answer": "B",
+      "explanation": "Integral = 4x²/2+5x |₀^5 = 75/1."
+    },
+    {
+      "id": 48,
+      "section": "Set Theory & Groups",
+      "en": "If G is a group of order 6, a possible order of a subgroup of G is:",
+      "hi": "यदि G कोटि 6 का समूह है, तो G के उपसमूह की सम्भावित कोटि है:",
+      "options": {
+        "A": "1",
+        "B": "8",
+        "C": "7",
+        "D": "12"
+      },
+      "answer": "A",
+      "explanation": "By Lagrange's theorem a subgroup's order divides 6; the listed divisor is valid."
+    },
+    {
+      "id": 49,
+      "section": "Co-ordinate Geometry",
+      "en": "A right circular cone with vertex at the origin, axis along the z-axis and semi-vertical angle 45° has equation:",
+      "hi": "शीर्ष मूलबिन्दु, अक्ष z-अक्ष और अर्ध-शीर्ष कोण 45° वाले लम्बवृत्तीय शंकु का समीकरण है:",
+      "options": {
+        "D": "x² + y² = z²",
+        "A": "x² + y² = 2z²",
+        "B": "x² + z² = y²",
+        "C": "x² + y² + z² = 1"
+      },
+      "answer": "D",
+      "explanation": "For α=45°, x²+y²=z²tan²α=z²."
+    },
+    {
+      "id": 50,
+      "section": "Calculus & Differential Equations",
+      "en": "The area under y = 4 from x = 0 to x = 4 is:",
+      "hi": "x = 0 से x = 4 तक y = 4 के नीचे का क्षेत्रफल है:",
+      "options": {
+        "A": "16",
+        "B": "9",
+        "C": "5",
+        "D": "3"
+      },
+      "answer": "A",
+      "explanation": "Area = 4×4=16."
+    },
+    {
+      "id": 51,
+      "section": "Co-ordinate Geometry",
+      "en": "The distance between (3, 4) and (6, 4) is:",
+      "hi": "बिन्दुओं (3, 4) और (6, 4) के बीच की दूरी है:",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "4",
+        "D": "3"
+      },
+      "answer": "D",
+      "explanation": "Same y-coordinate ⇒ distance = |6−3|=3."
+    },
+    {
+      "id": 52,
+      "section": "Real Analysis",
+      "en": "The limit of (4n + 3)/(5n + 4) as n → ∞ is:",
+      "hi": "n → ∞ पर (4n + 3)/(5n + 4) का सीमा मान है:",
+      "options": {
+        "A": "9",
+        "B": "3/4",
+        "C": "4/5",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "Divide numerator and denominator by n: limit = 4/5=4/5."
+    },
+    {
+      "id": 53,
+      "section": "Vector Analysis",
+      "en": "The area of the parallelogram with adjacent sides (4,0,0) and (0,5,0) is:",
+      "hi": "आसन्न भुजाएँ (4,0,0) तथा (0,5,0) वाले समान्तर चतुर्भुज का क्षेत्रफल है:",
+      "options": {
+        "A": "20",
+        "B": "10",
+        "C": "40",
+        "D": "9"
+      },
+      "answer": "A",
+      "explanation": "Area = |a×b| = 4×5=20."
+    },
+    {
+      "id": 54,
+      "section": "Co-ordinate Geometry",
+      "en": "The eccentricity of the ellipse x²/169 + y²/25 = 1 is:",
+      "hi": "दीर्घवृत्त x²/169 + y²/25 = 1 की उत्केन्द्रता है:",
+      "options": {
+        "A": "5/13",
+        "B": "12/5",
+        "C": "12/13",
+        "D": "13/5"
+      },
+      "answer": "C",
+      "explanation": "c=√(a²−b²)=12; e=c/a=12/13."
+    },
+    {
+      "id": 55,
+      "section": "Algebra",
+      "en": "If 4x + 3y = 25 and x − y = 1, then x equals:",
+      "hi": "यदि 4x + 3y = 25 तथा x − y = 1, तो x बराबर है:",
+      "options": {
+        "A": "-4",
+        "B": "4",
+        "C": "5",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "From x=y+1: 4(y+1)+3y=25 ⇒ y=3, x=4."
+    },
+    {
+      "id": 56,
+      "section": "Co-ordinate Geometry",
+      "en": "The focus of the parabola y² = 16x is:",
+      "hi": "परवलय y² = 16x का नाभि है:",
+      "options": {
+        "A": "(16, 0)",
+        "B": "(4, 0)",
+        "C": "(4, 4)",
+        "D": "(0, 4)"
+      },
+      "answer": "B",
+      "explanation": "For y²=4ax, focus=(a,0)."
+    },
+    {
+      "id": 57,
+      "section": "Probability",
+      "en": "A box contains 5 white balls and 7 black balls. Two balls are drawn without replacement. The probability that the first is white and the second is black is:",
+      "hi": "एक बक्से में 5 सफेद गेंदें और 7 काली गेंदें हैं। बिना प्रतिस्थापन दो गेंदें निकाली जाती हैं। पहली सफेद और दूसरी काली होने की प्रायिकता है:",
+      "options": {
+        "A": "5/12",
+        "B": "1/2",
+        "C": "35/132",
+        "D": "7/11"
+      },
+      "answer": "C",
+      "explanation": "P(first white, second black)=5/12×7/11=35/132."
+    },
+    {
+      "id": 58,
+      "section": "Trigonometry",
+      "en": "If tan θ = 4, then sin²θ equals:",
+      "hi": "यदि tan θ = 4, तो sin²θ बराबर है:",
+      "options": {
+        "A": "1/17",
+        "B": "16/17",
+        "C": "1",
+        "D": "17/16"
+      },
+      "answer": "B",
+      "explanation": "sin²θ=tan²θ/(1+tan²θ)=16/17."
+    },
+    {
+      "id": 59,
+      "section": "Set Theory & Groups",
+      "en": "If A and B are disjoint finite sets with |A|=22 and |B|=17, then |A∪B| equals:",
+      "hi": "यदि A और B परस्पर विसंयुक्त परिमित समुच्चय हैं जहाँ |A|=22 तथा |B|=17, तो |A∪B| बराबर है:",
+      "options": {
+        "A": "39",
+        "B": "38",
+        "C": "17",
+        "D": "22"
+      },
+      "answer": "A",
+      "explanation": "For disjoint sets |A∪B|=|A|+|B|=39."
+    },
+    {
+      "id": 60,
+      "section": "Statics",
+      "en": "The coefficient of friction is 3/10 and the normal reaction is 40 N. The limiting friction is:",
+      "hi": "घर्षण गुणांक 3/10 तथा अभिलम्ब प्रतिक्रिया 40 N है। सीमान्त घर्षण है:",
+      "options": {
+        "A": "24 N / 24 न्यूटन",
+        "B": "3/10 N / 3/10 न्यूटन",
+        "C": "12 N / 12 न्यूटन",
+        "D": "6 N / 6 न्यूटन"
+      },
+      "answer": "C",
+      "explanation": "Fmax=μN=3/10×40=12 N."
+    },
+    {
+      "id": 61,
+      "section": "Real Analysis",
+      "en": "If f(x)=x² for x&lt;4 and f(x)=kx−1 for x≥4, f is continuous at x=4 when k equals:",
+      "hi": "यदि x&lt;4 के लिए f(x)=x² तथा x≥4 के लिए f(x)=kx−1 है, तो x=4 पर f सतत होगा जब k बराबर है:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "3",
+        "D": "17/4"
+      },
+      "answer": "D",
+      "explanation": "Need 16=k·4−1 ⇒ k=(16+1)/4."
+    },
+    {
+      "id": 62,
+      "section": "Real Analysis",
+      "en": "The sequence aₙ = 1/n^4 converges to:",
+      "hi": "अनुक्रम aₙ = 1/n^4 अभिसरित होता है:",
+      "options": {
+        "A": "∞",
+        "B": "1",
+        "C": "4",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "For p&gt;0, 1/n^p → 0."
+    },
+    {
+      "id": 63,
+      "section": "Dynamics",
+      "en": "A projectile launched at 45° with speed 40 m/s has horizontal range (g = 10 m/s²):",
+      "hi": "40 मी/से की चाल से 45° पर प्रक्षेपित कण की क्षैतिज परास (g = 10 मी/से²) है:",
+      "options": {
+        "A": "80 m / 80 मीटर",
+        "B": "45 m / 45 मीटर",
+        "C": "160 m / 160 मीटर",
+        "D": "170 m / 170 मीटर"
+      },
+      "answer": "C",
+      "explanation": "R=u²sin90°/g=40²/10=160 m."
+    },
+    {
+      "id": 64,
+      "section": "Set Theory & Groups",
+      "en": "The order of the cyclic group Z_7 is:",
+      "hi": "चक्रीय समूह Z_7 की कोटि है:",
+      "options": {
+        "A": "6",
+        "B": "14",
+        "C": "1",
+        "D": "7"
+      },
+      "answer": "D",
+      "explanation": "Z_7 has 7 elements: 0,1,…,6."
+    },
+    {
+      "id": 65,
+      "section": "Algebra",
+      "en": "The value of √(52 + 30√3) is:",
+      "hi": "√(52 + 30√3) का मान है:",
+      "options": {
+        "A": "√52 + √30",
+        "B": "6 + √3",
+        "C": "5 − √3",
+        "D": "5 + 3√3"
+      },
+      "answer": "D",
+      "explanation": "(5+3√3)² = 25+27+30√3 = 52+30√3."
+    },
+    {
+      "id": 66,
+      "section": "Algebra",
+      "en": "If f(x) = 4x² − 3x + 6, then f(3) equals:",
+      "hi": "यदि f(x) = 4x² − 3x + 6, तो f(3) बराबर है:",
+      "options": {
+        "A": "51",
+        "B": "33",
+        "C": "32",
+        "D": "36"
+      },
+      "answer": "B",
+      "explanation": "f(3)=4·3²−3·3+6=33."
+    },
+    {
+      "id": 67,
+      "section": "Complex Numbers",
+      "en": "(4 + 5i)² equals:",
+      "hi": "(4 + 5i)² बराबर है:",
+      "options": {
+        "A": "16+25i",
+        "B": "-9",
+        "C": "16+40i",
+        "D": "-9 + 40i"
+      },
+      "answer": "D",
+      "explanation": "(a+bi)²=(a²−b²)+2abi=-9 + 40i."
+    },
+    {
+      "id": 68,
+      "section": "Calculus & Differential Equations",
+      "en": "The order of the differential equation d²y/dx² + 4 dy/dx + y = 0 is:",
+      "hi": "अवकल समीकरण d²y/dx² + 4 dy/dx + y = 0 की कोटि है:",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "The highest derivative is d²y/dx², so order = 2."
+    },
+    {
+      "id": 69,
+      "section": "Algebra",
+      "en": "When 4x² + 3x + 5 is divided by x − 3, the remainder is:",
+      "hi": "जब 4x² + 3x + 5 को x − 3 से भाग दिया जाता है, तो शेषफल है:",
+      "options": {
+        "A": "50",
+        "B": "51",
+        "C": "46",
+        "D": "47"
+      },
+      "answer": "A",
+      "explanation": "Remainder = f(3) = 4·3²+3·3+5=50."
+    },
+    {
+      "id": 70,
+      "section": "Set Theory & Groups",
+      "en": "In a group G, if a has order 4, then a^4 equals:",
+      "hi": "समूह G में यदि a की कोटि 4 है, तो a^4 बराबर है:",
+      "options": {
+        "A": "e (identity) / तत्समक",
+        "B": "0 / 0",
+        "C": "a / a",
+        "D": "a² / a²"
+      },
+      "answer": "A",
+      "explanation": "By definition of order, a^4=e."
+    },
+    {
+      "id": 71,
+      "section": "Algebra",
+      "en": "The value of ^9P_3 is:",
+      "hi": "^9P_3 का मान है:",
+      "options": {
+        "A": "84",
+        "B": "504",
+        "C": "252",
+        "D": "336"
+      },
+      "answer": "B",
+      "explanation": "^nP_r = n!/(n−r)! = 9×8×7=504."
+    },
+    {
+      "id": 72,
+      "section": "Statics",
+      "en": "A particle is in equilibrium under two perpendicular forces 7 N and 7 N. The resultant force needed to balance them is:",
+      "hi": "एक कण पर 7 N और 7 N के दो लम्बवत बल कार्य कर रहे हैं। सन्तुलन हेतु आवश्यक परिणामी बल है:",
+      "options": {
+        "A": "7√2 N / 7√2 न्यूटन",
+        "B": "7√3 N / 7√3 न्यूटन",
+        "C": "7 N / 7 न्यूटन",
+        "D": "14 N / 14 न्यूटन"
+      },
+      "answer": "A",
+      "explanation": "Resultant=√(P²+Q²)=7√2 N."
+    },
+    {
+      "id": 73,
+      "section": "Calculus & Differential Equations",
+      "en": "The minimum value of f(x) = (x − 4)² + 16 is:",
+      "hi": "f(x) = (x − 4)² + 16 का न्यूनतम मान है:",
+      "options": {
+        "A": "0",
+        "B": "16",
+        "C": "3",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "(x−4)²≥0, so minimum=16 at x=4."
+    },
+    {
+      "id": 74,
+      "section": "Real Analysis",
+      "en": "Which of the following is a Cauchy sequence of real numbers?",
+      "hi": "निम्नलिखित में से कौन-सा वास्तविक संख्याओं का कोशी अनुक्रम है?",
+      "options": {
+        "C": "1/n",
+        "A": "(−1)ⁿ",
+        "B": "n",
+        "D": "2ⁿ"
+      },
+      "answer": "C",
+      "explanation": "1/n converges to 0 and is therefore Cauchy."
+    },
+    {
+      "id": 75,
+      "section": "Calculus & Differential Equations",
+      "en": "If y = 4x² + 5x, then dy/dx at x = 3 is:",
+      "hi": "यदि y = 4x² + 5x, तो x = 3 पर dy/dx है:",
+      "options": {
+        "A": "24",
+        "B": "34",
+        "C": "29",
+        "D": "25"
+      },
+      "answer": "C",
+      "explanation": "dy/dx=8x+5; at x=3, value=29."
+    },
+    {
+      "id": 76,
+      "section": "Vector Analysis",
+      "en": "A unit vector in the direction of (5, 0, 0) is:",
+      "hi": "(5, 0, 0) की दिशा में इकाई सदिश है:",
+      "options": {
+        "A": "(1, 0, 0)",
+        "B": "(0, 5, 0)",
+        "C": "(5, 0, 0)",
+        "D": "(1/5, 0, 0)"
+      },
+      "answer": "A",
+      "explanation": "Positive x-direction gives î=(1,0,0)."
+    },
+    {
+      "id": 77,
+      "section": "Trigonometry",
+      "en": "The value of sin²40° + cos²40° is:",
+      "hi": "sin²40° + cos²40° का मान है:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "2",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "sin²θ + cos²θ = 1 for every θ."
+    },
+    {
+      "id": 78,
+      "section": "Commercial Mathematics",
+      "en": "An article marked ₹1400 is sold at 12% discount. If GST is 12% on the discounted price, the final price is:",
+      "hi": "₹1400 अंकित वस्तु 12% बट्टे पर बेची जाती है। यदि बट्टे के बाद मूल्य पर 12% GST लगे, तो अन्तिम मूल्य है:",
+      "options": {
+        "A": "₹1568",
+        "B": "₹1379.84",
+        "C": "₹1232",
+        "D": "₹1526"
+      },
+      "answer": "B",
+      "explanation": "Net price = ₹1232; GST = ₹147.84; final = ₹1379.84."
+    },
+    {
+      "id": 79,
+      "section": "Statistics",
+      "en": "The median of 12, 17, 22, 27, 32 is:",
+      "hi": "12, 17, 22, 27, 32 की माध्यिका है:",
+      "options": {
+        "A": "17",
+        "B": "12",
+        "C": "27",
+        "D": "22"
+      },
+      "answer": "D",
+      "explanation": "Ordered middle (third) value is 22."
+    },
+    {
+      "id": 80,
+      "section": "Co-ordinate Geometry",
+      "en": "The distance of the point (4, 5) from the x-axis is:",
+      "hi": "बिन्दु (4, 5) की x-अक्ष से दूरी है:",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "4",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "Distance from x-axis is |y|=5."
+    },
+    {
+      "id": 81,
+      "section": "Co-ordinate Geometry",
+      "en": "The angle between the x-axis and the line y = 4x + 5 is θ. Then tan θ equals:",
+      "hi": "x-अक्ष तथा रेखा y = 4x + 5 के बीच कोण θ है। तो tan θ बराबर है:",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "-4",
+        "D": "1/4"
+      },
+      "answer": "A",
+      "explanation": "For y=mx+c, tan θ=m."
+    },
+    {
+      "id": 82,
+      "section": "Algebra",
+      "en": "The sum of the first 12 terms of the AP 4, 9, 14, … is:",
+      "hi": "समान्तर श्रेणी 4, 9, 14, … के प्रथम 12 पदों का योग है:",
+      "options": {
+        "A": "383",
+        "B": "378",
+        "C": "373",
+        "D": "390"
+      },
+      "answer": "B",
+      "explanation": "S = n/2[2a+(n−1)d] = 12/2[8+11×5] = 378."
+    },
+    {
+      "id": 83,
+      "section": "Commercial Mathematics",
+      "en": "A car travels a route at 42 km/h and returns at 62 km/h. Its average speed is:",
+      "hi": "एक कार किसी मार्ग को 42 km/h से तय कर 62 km/h से लौटती है। उसकी औसत चाल है:",
+      "options": {
+        "A": "52 km/h",
+        "B": "62 km/h",
+        "C": "651/13 km/h",
+        "D": "42 km/h"
+      },
+      "answer": "C",
+      "explanation": "Average speed for equal distances = 2v₁v₂/(v₁+v₂)=651/13 km/h."
+    },
+    {
+      "id": 84,
+      "section": "Algebra",
+      "en": "If α and β are roots of x² − 9x + 20 = 0, then α² + β² equals:",
+      "hi": "यदि α और β समीकरण x² − 9x + 20 = 0 के मूल हैं, तो α² + β² बराबर है:",
+      "options": {
+        "A": "81",
+        "B": "121",
+        "C": "41",
+        "D": "40"
+      },
+      "answer": "C",
+      "explanation": "α²+β²=(α+β)²−2αβ=9²−2×20=41."
+    },
+    {
+      "id": 85,
+      "section": "Algebra",
+      "en": "The coefficient of x^3 in (1 + x)^9 is:",
+      "hi": "(1 + x)^9 में x^3 का गुणांक है:",
+      "options": {
+        "A": "9",
+        "B": "56",
+        "C": "36",
+        "D": "84"
+      },
+      "answer": "D",
+      "explanation": "Coefficient = ^nC_r = ^9C_3 = 84."
+    },
+    {
+      "id": 86,
+      "section": "Trigonometry",
+      "en": "The maximum value of 4 sin θ + 4 cos θ is:",
+      "hi": "4 sin θ + 4 cos θ का अधिकतम मान है:",
+      "options": {
+        "A": "5",
+        "B": "8",
+        "C": "4",
+        "D": "4√2"
+      },
+      "answer": "D",
+      "explanation": "a sinθ+b cosθ has amplitude √(a²+b²)=4√2."
+    },
+    {
+      "id": 87,
+      "section": "Calculus & Differential Equations",
+      "en": "The general solution of dy/dx = 4 is:",
+      "hi": "अवकल समीकरण dy/dx = 4 का व्यापक हल है:",
+      "options": {
+        "A": "y = 4x + C",
+        "B": "y = x^4 + C",
+        "C": "y = 4 + Cx",
+        "D": "x = 4y + C"
+      },
+      "answer": "A",
+      "explanation": "Integrating dy/dx=4 gives y=4x+C."
+    },
+    {
+      "id": 88,
+      "section": "Algebra",
+      "en": "If x − 3 is a factor of x³ + 4x² + 5x + c, then c equals:",
+      "hi": "यदि x − 3, बहुपद x³ + 4x² + 5x + c का गुणनखण्ड है, तो c बराबर है:",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "-78",
+        "D": "78"
+      },
+      "answer": "C",
+      "explanation": "Put x=3: 3³+4·3²+5·3+c=0 ⇒ c=-78."
+    },
+    {
+      "id": 89,
+      "section": "Set Theory & Groups",
+      "en": "In the group (Z_5, +), the identity element is:",
+      "hi": "समूह (Z_5, +) में तत्समक अवयव है:",
+      "options": {
+        "A": "5",
+        "B": "0",
+        "C": "-1",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "For addition modulo 5, 0 is the identity."
+    },
+    {
+      "id": 90,
+      "section": "Trigonometry",
+      "en": "The period of sin(4x) is:",
+      "hi": "sin(4x) का आवर्तकाल है:",
+      "options": {
+        "A": "2π/4",
+        "B": "2π",
+        "C": "π/4",
+        "D": "2π·4"
+      },
+      "answer": "A",
+      "explanation": "Period = 2π/|4|."
+    },
+    {
+      "id": 91,
+      "section": "Statics",
+      "en": "A force of 6 N acts perpendicular to a lever at a distance 4 m from the pivot. Its moment about the pivot is:",
+      "hi": "4 मीटर दूरी पर एक हिंज से लम्बवत 6 N बल कार्य करता है। हिंज के सापेक्ष आघूर्ण है:",
+      "options": {
+        "A": "12 N·m / 12 न्यूटन·मीटर",
+        "B": "10 N·m / 10 न्यूटन·मीटर",
+        "C": "24 N·m / 24 न्यूटन·मीटर",
+        "D": "6 N·m"
+      },
+      "answer": "C",
+      "explanation": "Moment = F×d = 6×4=24 N·m."
+    },
+    {
+      "id": 92,
+      "section": "Real Analysis",
+      "en": "The supremum of the set {x ∈ R : x &lt; 4} is:",
+      "hi": "समुच्चय {x ∈ R : x &lt; 4} का सुप्रीमम है:",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "does not exist / अस्तित्व में नहीं"
+      },
+      "answer": "A",
+      "explanation": "The least upper bound of (−∞,4) is 4, though it is not in the set."
+    },
+    {
+      "id": 93,
+      "section": "Trigonometry",
+      "en": "In triangle ABC, if A = 22° and B = 42°, then C equals:",
+      "hi": "त्रिभुज ABC में यदि A = 22° और B = 42°, तो C बराबर है:",
+      "options": {
+        "A": "92° / 92°",
+        "B": "116° / 116°",
+        "C": "136° / 136°",
+        "D": "62° / 62°"
+      },
+      "answer": "B",
+      "explanation": "A+B+C=180° ⇒ C=180°−22°−42°=116°."
+    },
+    {
+      "id": 94,
+      "section": "Trigonometry",
+      "en": "From a point 120 m from the foot of a tower, the angle of elevation of its top is 45°. The height of the tower is:",
+      "hi": "एक मीनार के पाद से 120 मीटर दूर स्थित बिन्दु पर शिखर का उन्नयन कोण 45° है। मीनार की ऊँचाई है:",
+      "options": {
+        "A": "120/√3 m / 120/√3 मीटर",
+        "B": "2120 m / 2120 मीटर",
+        "C": "120√3 m / 120√3 मीटर",
+        "D": "120 m / 120 मीटर"
+      },
+      "answer": "D",
+      "explanation": "tan45°=height/120=1 ⇒ height=120 m."
+    },
+    {
+      "id": 95,
+      "section": "Calculus & Differential Equations",
+      "en": "∫₀¹ x^4 dx equals:",
+      "hi": "∫₀¹ x^4 dx बराबर है:",
+      "options": {
+        "A": "1/5",
+        "B": "1",
+        "C": "5",
+        "D": "1/4"
+      },
+      "answer": "A",
+      "explanation": "∫₀¹ x^4 dx = 1/(5)."
+    },
+    {
+      "id": 96,
+      "section": "Calculus & Differential Equations",
+      "en": "The slope of the tangent to y = x² + 4x + 5 at x = 0 is:",
+      "hi": "x = 0 पर वक्र y = x² + 4x + 5 की स्पर्शरेखा की ढाल है:",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "0",
+        "D": "5"
+      },
+      "answer": "A",
+      "explanation": "y'=2x+4; at x=0 slope=4."
+    },
+    {
+      "id": 97,
+      "section": "Complex Numbers",
+      "en": "The modulus of 4 + 5i is:",
+      "hi": "4 + 5i का मापांक है:",
+      "options": {
+        "A": "√41",
+        "B": "41",
+        "C": "20",
+        "D": "9"
+      },
+      "answer": "A",
+      "explanation": "|a+bi|=√(4²+5²)=√41=√41."
+    },
+    {
+      "id": 98,
+      "section": "Trigonometry",
+      "en": "The principal value of sin⁻¹(sin(π/4)) is:",
+      "hi": "sin⁻¹(sin(π/4)) का मुख्य मान है:",
+      "options": {
+        "A": "π − π/4",
+        "B": "π/5",
+        "C": "π/4",
+        "D": "π"
+      },
+      "answer": "C",
+      "explanation": "π/4 lies in [−π/2, π/2] for n≥2."
+    },
+    {
+      "id": 99,
+      "section": "Co-ordinate Geometry",
+      "en": "The latus rectum of y² = 16x is:",
+      "hi": "परवलय y² = 16x का लंब-नाभि (latus rectum) है:",
+      "options": {
+        "A": "16",
+        "B": "4",
+        "C": "32",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Length of latus rectum = 4a."
+    },
+    {
+      "id": 100,
+      "section": "Set Theory & Groups",
+      "en": "How many subsets does a set containing 7 elements have?",
+      "hi": "7 अवयवों वाले समुच्चय के कितने उपसमुच्चय होते हैं?",
+      "options": {
+        "A": "127",
+        "B": "128",
+        "C": "49",
+        "D": "14"
+      },
+      "answer": "B",
+      "explanation": "A set with 7 elements has 2^7=128 subsets."
+    },
+    {
+      "id": 101,
+      "section": "Dynamics",
+      "en": "A particle starts from rest and acquires velocity 5 m/s in 4 s under uniform acceleration. The acceleration is:",
+      "hi": "एक कण विराम से प्रारम्भ होकर 4 सेकण्ड में 5 मी/से की चाल प्राप्त करता है। त्वरण है:",
+      "options": {
+        "A": "4/5",
+        "B": "20",
+        "C": "1",
+        "D": "5/4"
+      },
+      "answer": "D",
+      "explanation": "v=u+at with u=0 ⇒ a=5/4=5/4 m/s²."
+    },
+    {
+      "id": 102,
+      "section": "Complex Numbers",
+      "en": "The value of i^12 is:",
+      "hi": "i^12 का मान है:",
+      "options": {
+        "A": "−i",
+        "B": "-1",
+        "C": "i",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "i^12=(i²)^n=(−1)^n=1."
+    },
+    {
+      "id": 103,
+      "section": "Set Theory & Groups",
+      "en": "In (Z_6, +), the inverse of the element 1 is:",
+      "hi": "समूह (Z_6, +) में अवयव 1 का प्रतिलोम है:",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "1 + (5) ≡ 0 (mod 6), so the inverse of 1 is 5."
+    },
+    {
+      "id": 104,
+      "section": "Algebra",
+      "en": "The matrix [[x, 10], [4, 5]] is singular when x equals:",
+      "hi": "आव्यूह [[x, 10], [4, 5]] अव्युत्क्रमणीय है जब x बराबर है:",
+      "options": {
+        "A": "4",
+        "B": "9",
+        "C": "5",
+        "D": "8"
+      },
+      "answer": "D",
+      "explanation": "det = x·5 − 10·4=0 ⇒ x=40/5=8."
+    },
+    {
+      "id": 105,
+      "section": "Statistics",
+      "en": "If a price rises from ₹600 in the base year to ₹720 now, its price index number is:",
+      "hi": "यदि किसी वस्तु का मूल्य आधार वर्ष में ₹600 से अब ₹720 हो गया, तो मूल्य सूचकांक है:",
+      "options": {
+        "A": "120",
+        "B": "720",
+        "C": "110",
+        "D": "130"
+      },
+      "answer": "A",
+      "explanation": "Index=(current/base)×100=720/600×100=120."
+    },
+    {
+      "id": 106,
+      "section": "Geometry",
+      "en": "A chord is at a distance 6 cm from the centre of a circle of radius 10 cm. Its length is:",
+      "hi": "10 सेमी त्रिज्या वाले वृत्त के केन्द्र से 6 सेमी दूरी पर स्थित जीवा की लम्बाई है:",
+      "options": {
+        "A": "8 cm / 8 सेमी",
+        "B": "16 cm / 16 सेमी",
+        "C": "18 cm / 18 सेमी",
+        "D": "15 cm / 15 सेमी"
+      },
+      "answer": "B",
+      "explanation": "Half chord=√(10²−6²); chord=16 cm."
+    },
+    {
+      "id": 107,
+      "section": "Complex Numbers",
+      "en": "The conjugate of 4 − 5i is:",
+      "hi": "4 − 5i का संयुग्मी है:",
+      "options": {
+        "A": "5 + 4i",
+        "B": "4 + 5i",
+        "C": "−4 − 5i",
+        "D": "4 − 5i"
+      },
+      "answer": "B",
+      "explanation": "Conjugate changes the sign of the imaginary part."
+    },
+    {
+      "id": 108,
+      "section": "Algebra",
+      "en": "The value of log_4 256 is:",
+      "hi": "log_4 256 का मान है:",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "5",
+        "D": "4"
+      },
+      "answer": "D",
+      "explanation": "4^4=256 ⇒ log_4256=4."
+    },
+    {
+      "id": 109,
+      "section": "Algebra",
+      "en": "The value of ^10C_3 is:",
+      "hi": "^10C_3 का मान है:",
+      "options": {
+        "A": "45",
+        "B": "720",
+        "C": "120",
+        "D": "84"
+      },
+      "answer": "C",
+      "explanation": "^nC_r = n!/(r!(n−r)!)=120."
+    },
+    {
+      "id": 110,
+      "section": "Set Theory & Groups",
+      "en": "In a survey of 46 students, 22 like cricket, 17 like football and 7 like both. How many like at least one game?",
+      "hi": "46 छात्रों के सर्वेक्षण में 22 क्रिकेट, 17 फुटबॉल तथा 7 दोनों खेल पसंद करते हैं। कम से कम एक खेल पसंद करने वालों की संख्या है:",
+      "options": {
+        "A": "32",
+        "B": "31",
+        "C": "39",
+        "D": "14"
+      },
+      "answer": "A",
+      "explanation": "|A∪B|=22+17−7=32."
+    },
+    {
+      "id": 111,
+      "section": "Set Theory & Groups",
+      "en": "In a survey of 46 students (22 cricket, 17 football, 7 both), how many like neither game?",
+      "hi": "एक 46 छात्रों के सर्वेक्षण (22 क्रिकेट, 17 फुटबॉल, 7 दोनों) में कितने छात्र कोई खेल पसंद नहीं करते?",
+      "options": {
+        "A": "15",
+        "B": "14",
+        "C": "7",
+        "D": "13"
+      },
+      "answer": "B",
+      "explanation": "Neither = U−|A∪B| = 46−32=14."
+    },
+    {
+      "id": 112,
+      "section": "Statistics",
+      "en": "The variance of the data 12, 17, 22, 27, 32 is:",
+      "hi": "आँकड़ों 12, 17, 22, 27, 32 का प्रसरण है:",
+      "options": {
+        "A": "500",
+        "B": "25",
+        "C": "50",
+        "D": "250"
+      },
+      "answer": "C",
+      "explanation": "Mean=22; variance=Σ(x−mean)²/5=50."
+    },
+    {
+      "id": 113,
+      "section": "Dynamics",
+      "en": "A particle is projected vertically upward at 40 m/s (g = 10 m/s²). Its time of flight is:",
+      "hi": "एक कण को 40 मी/से की चाल से ऊध्र्वाधर ऊपर प्रक्षेपित किया जाता है (g = 10 मी/से²)। उड़ान काल है:",
+      "options": {
+        "A": "9 s / 9 सेकण्ड",
+        "B": "4 s / 4 सेकण्ड",
+        "C": "40 s / 40 सेकण्ड",
+        "D": "8 s / 8 सेकण्ड"
+      },
+      "answer": "D",
+      "explanation": "T=2u/g=2×40/10=8 s."
+    },
+    {
+      "id": 114,
+      "section": "Probability",
+      "en": "A bag contains 5 red and 6 blue balls. One ball is drawn at random. The probability of a red ball is:",
+      "hi": "एक थैले में 5 लाल और 6 नीली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। लाल गेंद की प्रायिकता है:",
+      "options": {
+        "A": "6/11",
+        "B": "5/6",
+        "C": "5/11",
+        "D": "1/11"
+      },
+      "answer": "C",
+      "explanation": "P(red)=5/(5+6)=5/11."
+    },
+    {
+      "id": 115,
+      "section": "Real Analysis",
+      "en": "lim(n→∞) (4n² + n)/(5n² + 1) equals:",
+      "hi": "lim(n→∞) (4n² + n)/(5n² + 1) बराबर है:",
+      "options": {
+        "A": "1/1",
+        "B": "0",
+        "C": "∞",
+        "D": "4/5"
+      },
+      "answer": "D",
+      "explanation": "Leading terms dominate, so the limit is 4/5."
+    },
+    {
+      "id": 116,
+      "section": "Vector Analysis",
+      "en": "If a = (4, 5, 0) and b = (1, 0, 0), then a·b equals:",
+      "hi": "यदि a = (4, 5, 0) तथा b = (1, 0, 0), तो a·b बराबर है:",
+      "options": {
+        "A": "6",
+        "B": "9",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "Dot product = 4×1+5×0+0=4."
+    },
+    {
+      "id": 117,
+      "section": "Vector Analysis",
+      "en": "If |a| = 4, |b| = 1 and a·b = 0, the angle between a and b is:",
+      "hi": "यदि |a| = 4, |b| = 1 तथा a·b = 0, तो a और b के बीच कोण है:",
+      "options": {
+        "A": "45° / 45°",
+        "B": "60° / 60°",
+        "C": "90° / 90°",
+        "D": "0° / 0°"
+      },
+      "answer": "C",
+      "explanation": "a·b=0 for nonzero vectors ⇒ perpendicular."
+    },
+    {
+      "id": 118,
+      "section": "Algebra",
+      "en": "The sum of the roots of x² − 10x + 24 = 0 is:",
+      "hi": "समीकरण x² − 10x + 24 = 0 के मूलों का योग है:",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "24",
+        "D": "-10"
+      },
+      "answer": "B",
+      "explanation": "For ax²+bx+c=0, sum = −b/a = 10."
+    },
+    {
+      "id": 119,
+      "section": "Commercial Mathematics",
+      "en": "The simple interest on ₹4000 at 7% per annum for 4 years is:",
+      "hi": "₹4000 पर 7% वार्षिक दर से 4 वर्ष का साधारण ब्याज है:",
+      "options": {
+        "A": "₹560",
+        "B": "₹1120",
+        "C": "₹5120",
+        "D": "₹112"
+      },
+      "answer": "B",
+      "explanation": "SI = Prt/100 = 4000×7×4/100 = ₹1120."
+    },
+    {
+      "id": 120,
+      "section": "Probability",
+      "en": "Two fair dice are rolled. The probability that the sum is 9 is:",
+      "hi": "दो निष्पक्ष पासे फेंके जाते हैं। योग 9 आने की प्रायिकता है:",
+      "options": {
+        "A": "1/6",
+        "B": "1/9",
+        "C": "7/36",
+        "D": "5/36"
+      },
+      "answer": "B",
+      "explanation": "4 outcomes give sum 9, so probability=4/36=1/9."
+    }
+  ]
+}

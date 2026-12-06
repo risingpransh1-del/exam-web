@@ -1,0 +1,1690 @@
+{
+  "id": "tgt-maths-full-10",
+  "title": "UP TGT Maths — Complete Model Paper 10 (Advt. 07/2026 — STET Pattern)",
+  "subject": "General Studies + Mathematics (Subject Code 07)",
+  "marksPerCorrect": 3,
+  "negativePerWrong": 1,
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "India won how many gold medals in kabaddi at the 2026 Asian Games?",
+      "hi": "2026 एशियाई खेलों में भारत ने कबड्डी में कितने स्वर्ण पदक जीते?",
+      "options": {
+        "A": "two",
+        "B": "one",
+        "C": "three",
+        "D": "four"
+      },
+      "answer": "A",
+      "explanation": "India won both the men’s and women’s kabaddi gold medals."
+    },
+    {
+      "id": 2,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with provincial elections under the 1935 Act?",
+      "hi": "ऐतिहासिक घटना/संस्था “provincial elections under the 1935 Act” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1940",
+        "B": "1937",
+        "C": "1943",
+        "D": "1933"
+      },
+      "answer": "B",
+      "explanation": "provincial elections under the 1935 Act is dated 1937 in standard Indian history chronology."
+    },
+    {
+      "id": 3,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Lahore Resolution of the Muslim League?",
+      "hi": "ऐतिहासिक घटना/संस्था “Lahore Resolution of the Muslim League” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1943",
+        "B": "1946",
+        "C": "1940",
+        "D": "1936"
+      },
+      "answer": "C",
+      "explanation": "Lahore Resolution of the Muslim League is dated 1940 in standard Indian history chronology."
+    },
+    {
+      "id": 4,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with August Offer?",
+      "hi": "ऐतिहासिक घटना/संस्था “August Offer” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1940",
+        "B": "1943",
+        "C": "1936",
+        "D": "1946"
+      },
+      "answer": "A",
+      "explanation": "August Offer is dated 1940 in standard Indian history chronology."
+    },
+    {
+      "id": 5,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Cripps Mission?",
+      "hi": "ऐतिहासिक घटना/संस्था “Cripps Mission” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1942",
+        "B": "1948",
+        "C": "1945",
+        "D": "1938"
+      },
+      "answer": "A",
+      "explanation": "Cripps Mission is dated 1942 in standard Indian history chronology."
+    },
+    {
+      "id": 6,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Provisional Government of Azad Hind?",
+      "hi": "ऐतिहासिक घटना/संस्था “Provisional Government of Azad Hind” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1946",
+        "B": "1943",
+        "C": "1939",
+        "D": "1949"
+      },
+      "answer": "B",
+      "explanation": "Provisional Government of Azad Hind is dated 1943 in standard Indian history chronology."
+    },
+    {
+      "id": 7,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "Which sport contributed the most Indian gold medals at the 2026 Asian Games?",
+      "hi": "2026 एशियाई खेलों में किस खेल ने भारत को सर्वाधिक स्वर्ण पदक दिलाए?",
+      "options": {
+        "B": "archery",
+        "A": "athletics",
+        "C": "boxing",
+        "D": "shooting"
+      },
+      "answer": "B",
+      "explanation": "Archery led India’s tally with five gold medals."
+    },
+    {
+      "id": 8,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with superintendence of elections by the Election Commission?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘superintendence of elections by the Election Commission’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 32",
+        "B": "Article 324",
+        "C": "Article 44",
+        "D": "Article 51A"
+      },
+      "answer": "B",
+      "explanation": "superintendence of elections by the Election Commission is placed under Article 324."
+    },
+    {
+      "id": 9,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with Hindi as the official language of the Union?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘Hindi as the official language of the Union’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 44",
+        "B": "Article 110",
+        "C": "Article 51A",
+        "D": "Article 343"
+      },
+      "answer": "D",
+      "explanation": "Hindi as the official language of the Union is placed under Article 343."
+    },
+    {
+      "id": 10,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the Special Officer for linguistic minorities?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the Special Officer for linguistic minorities’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 110",
+        "B": "Article 350B",
+        "C": "Article 123",
+        "D": "Article 51A"
+      },
+      "answer": "B",
+      "explanation": "the Special Officer for linguistic minorities is placed under Article 350B."
+    },
+    {
+      "id": 11,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with National Emergency?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘National Emergency’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 110",
+        "B": "Article 123",
+        "C": "Article 352",
+        "D": "Article 226"
+      },
+      "answer": "C",
+      "explanation": "National Emergency is placed under Article 352."
+    },
+    {
+      "id": 12,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with President’s Rule in a State?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘President’s Rule in a State’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 226",
+        "B": "Article 123",
+        "C": "Article 280",
+        "D": "Article 356"
+      },
+      "answer": "D",
+      "explanation": "President’s Rule in a State is placed under Article 356."
+    },
+    {
+      "id": 13,
+      "section": "General Knowledge — Economy",
+      "en": "The New Development Bank is headquartered in:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The New Development Bank is headquartered in:",
+      "options": {
+        "A": "Shanghai",
+        "B": "New Delhi",
+        "C": "Johannesburg",
+        "D": "Moscow"
+      },
+      "answer": "A",
+      "explanation": "The BRICS NDB headquarters are in Shanghai."
+    },
+    {
+      "id": 14,
+      "section": "General Knowledge — Economy",
+      "en": "SEBI became a statutory body in:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — SEBI became a statutory body in:",
+      "options": {
+        "A": "1995",
+        "B": "1990",
+        "C": "1988",
+        "D": "1992"
+      },
+      "answer": "D",
+      "explanation": "SEBI was given statutory status in 1992."
+    },
+    {
+      "id": 15,
+      "section": "General Knowledge — Economy",
+      "en": "IRDAI was established in:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — IRDAI was established in:",
+      "options": {
+        "A": "1995",
+        "B": "1999",
+        "C": "1991",
+        "D": "2002"
+      },
+      "answer": "B",
+      "explanation": "The insurance regulator was set up in 1999."
+    },
+    {
+      "id": 16,
+      "section": "General Knowledge — Economy",
+      "en": "The Life Insurance Corporation of India was established in:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Life Insurance Corporation of India was established in:",
+      "options": {
+        "A": "1961",
+        "B": "1947",
+        "C": "1956",
+        "D": "1950"
+      },
+      "answer": "C",
+      "explanation": "LIC was formed in 1956."
+    },
+    {
+      "id": 17,
+      "section": "General Knowledge — Economy",
+      "en": "The Unit Trust of India was established in:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Unit Trust of India was established in:",
+      "options": {
+        "A": "1964",
+        "B": "1972",
+        "C": "1956",
+        "D": "1969"
+      },
+      "answer": "A",
+      "explanation": "UTI was set up in 1964."
+    },
+    {
+      "id": 18,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Mettur Dam is built on the river:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Mettur Dam is built on the river:",
+      "options": {
+        "A": "Vaigai",
+        "B": "Krishna",
+        "C": "Kaveri",
+        "D": "Pennar"
+      },
+      "answer": "C",
+      "explanation": "Mettur is on the Kaveri in Tamil Nadu."
+    },
+    {
+      "id": 19,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Tungabhadra Dam is on the river:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Tungabhadra Dam is on the river:",
+      "options": {
+        "A": "Krishna",
+        "B": "Kaveri",
+        "C": "Bhima",
+        "D": "Tungabhadra"
+      },
+      "answer": "D",
+      "explanation": "It is on the Tungabhadra, a Krishna tributary."
+    },
+    {
+      "id": 20,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Govind Ballabh Pant Sagar is associated with the river:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Govind Ballabh Pant Sagar is associated with the river:",
+      "options": {
+        "A": "Betwa",
+        "B": "Rihand",
+        "C": "Son",
+        "D": "Ken"
+      },
+      "answer": "B",
+      "explanation": "The reservoir is formed by the Rihand Dam."
+    },
+    {
+      "id": 21,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The longest National Highway in India is:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The longest National Highway in India is:",
+      "options": {
+        "A": "NH 27",
+        "B": "NH 48",
+        "C": "NH 19",
+        "D": "NH 44"
+      },
+      "answer": "D",
+      "explanation": "NH 44 is generally listed as India’s longest highway."
+    },
+    {
+      "id": 22,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Golden Quadrilateral connects Delhi, Mumbai, Chennai and:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Golden Quadrilateral connects Delhi, Mumbai, Chennai and:",
+      "options": {
+        "A": "Bengaluru",
+        "B": "Ahmedabad",
+        "C": "Kolkata",
+        "D": "Hyderabad"
+      },
+      "answer": "C",
+      "explanation": "It connects the four metropolitan cities."
+    },
+    {
+      "id": 23,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Western Disturbances bring winter rain mainly to:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Western Disturbances bring winter rain mainly to:",
+      "options": {
+        "A": "northeastern India",
+        "B": "northwestern India / उत्तर-पश्चिमी भारत",
+        "C": "central India only",
+        "D": "the Andaman Islands"
+      },
+      "answer": "B",
+      "explanation": "They originate over the Mediterranean region and affect northwest India."
+    },
+    {
+      "id": 24,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "India’s women’s hockey gold at the 2026 Asian Games was its first since:",
+      "hi": "2026 एशियाई खेलों में भारत का महिला हॉकी स्वर्ण पदक किस वर्ष के बाद पहला था?",
+      "options": {
+        "A": "1982",
+        "B": "1974",
+        "C": "1998",
+        "D": "2010"
+      },
+      "answer": "A",
+      "explanation": "India beat China 1–0 for its first women’s hockey gold since 1982."
+    },
+    {
+      "id": 25,
+      "section": "General Knowledge — Science & Health",
+      "en": "Kala-azar is transmitted by:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Kala-azar is transmitted by:",
+      "options": {
+        "A": "mosquito",
+        "B": "housefly",
+        "C": "sandfly",
+        "D": "tick"
+      },
+      "answer": "C",
+      "explanation": "Leishmaniasis is transmitted by sandflies."
+    },
+    {
+      "id": 26,
+      "section": "General Knowledge — Science & Health",
+      "en": "The BCG vaccine is used against:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The BCG vaccine is used against:",
+      "options": {
+        "A": "measles",
+        "B": "polio",
+        "C": "tuberculosis",
+        "D": "cholera"
+      },
+      "answer": "C",
+      "explanation": "BCG is given against tuberculosis."
+    },
+    {
+      "id": 27,
+      "section": "General Knowledge — Science & Health",
+      "en": "The DPT vaccine protects against diphtheria, pertussis and:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The DPT vaccine protects against diphtheria, pertussis and:",
+      "options": {
+        "A": "tuberculosis",
+        "B": "measles",
+        "C": "typhoid",
+        "D": "tetanus"
+      },
+      "answer": "D",
+      "explanation": "DPT means diphtheria, pertussis and tetanus."
+    },
+    {
+      "id": 28,
+      "section": "General Knowledge — Science & Health",
+      "en": "The normal pH of human blood is approximately:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The normal pH of human blood is approximately:",
+      "options": {
+        "A": "6.4",
+        "B": "5.5",
+        "C": "8.4",
+        "D": "7.4"
+      },
+      "answer": "D",
+      "explanation": "Blood pH is normally about 7.35–7.45."
+    },
+    {
+      "id": 29,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, DNS stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में DNS का पूर्ण रूप है:",
+      "options": {
+        "A": "Data Network Service",
+        "B": "Digital Name Server",
+        "C": "Domain Network System",
+        "D": "Domain Name System"
+      },
+      "answer": "D",
+      "explanation": "DNS is the standard abbreviation for Domain Name System."
+    },
+    {
+      "id": 30,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, ISP stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में ISP का पूर्ण रूप है:",
+      "options": {
+        "A": "Internet System Provider",
+        "B": "International Service Program",
+        "C": "Internet Service Provider",
+        "D": "Internal System Protocol"
+      },
+      "answer": "C",
+      "explanation": "ISP is the standard abbreviation for Internet Service Provider."
+    },
+    {
+      "id": 31,
+      "section": "Statistics",
+      "en": "Consider the following statements concerning this problem: If a price rises from ₹750 in the base year to ₹900 now, its price index number is:\nI. The required value is 120.\nII. The required value is 110.\nIII. The required value is 130.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: यदि किसी वस्तु का मूल्य आधार वर्ष में ₹750 से अब ₹900 हो गया, तो मूल्य सूचकांक है:\nI. अभीष्ट मान 120 है।\nII. अभीष्ट मान 110 है।\nIII. अभीष्ट मान 130 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I only / केवल I",
+        "B": "I and II only / केवल I और II",
+        "C": "II only / केवल II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "A",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 32,
+      "section": "Calculus & Differential Equations",
+      "en": "A candidate preparing for the TGT examination solves the question: The area under y = 7 from x = 0 to x = 7 is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: x = 0 से x = 7 तक y = 7 के नीचे का क्षेत्रफल है:",
+      "options": {
+        "A": "49",
+        "B": "15",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Area = 7×7=49."
+    },
+    {
+      "id": 33,
+      "section": "Algebra",
+      "en": "In a mathematics worksheet, the following item appears: The 5th term of the GP 3, 12, 48, … is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: गुणोत्तर श्रेणी 3, 12, 48, … का 5वाँ पद है:",
+      "options": {
+        "A": "192",
+        "B": "3072",
+        "C": "768",
+        "D": "772"
+      },
+      "answer": "C",
+      "explanation": "Tₙ = ar^(n−1) = 3×4^4 = 768."
+    },
+    {
+      "id": 34,
+      "section": "Co-ordinate Geometry",
+      "en": "A candidate preparing for the TGT examination solves the question: The angle between the x-axis and the line y = 7x + 8 is θ. Then tan θ equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: x-अक्ष तथा रेखा y = 7x + 8 के बीच कोण θ है। तो tan θ बराबर है:",
+      "options": {
+        "A": "-7",
+        "B": "8",
+        "C": "7",
+        "D": "1/7"
+      },
+      "answer": "C",
+      "explanation": "For y=mx+c, tan θ=m."
+    },
+    {
+      "id": 35,
+      "section": "Calculus & Differential Equations",
+      "en": "In a mathematics worksheet, the following item appears: ∫₀¹ x^7 dx equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: ∫₀¹ x^7 dx बराबर है:",
+      "options": {
+        "A": "1/7",
+        "B": "8",
+        "C": "1",
+        "D": "1/8"
+      },
+      "answer": "D",
+      "explanation": "∫₀¹ x^7 dx = 1/(8)."
+    },
+    {
+      "id": 36,
+      "section": "Vector Analysis",
+      "en": "Consider the following statements concerning this problem: If |a| = 7, |b| = 1 and a·b = 0, the angle between a and b is:\nI. The required value is 90° / 90°.\nII. The required value is 0° / 0°.\nIII. The required value is 45° / 45°.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: यदि |a| = 7, |b| = 1 तथा a·b = 0, तो a और b के बीच कोण है:\nI. अभीष्ट मान 90° / 90° है।\nII. अभीष्ट मान 0° / 0° है।\nIII. अभीष्ट मान 45° / 45° है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "II only / केवल II",
+        "C": "I and II only / केवल I और II",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 37,
+      "section": "Algebra",
+      "en": "While solving a practice set, Ravi came across this problem: If x − 6 is a factor of x³ + 7x² + 8x + c, then c equals:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: यदि x − 6, बहुपद x³ + 7x² + 8x + c का गुणनखण्ड है, तो c बराबर है:",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "-516",
+        "D": "516"
+      },
+      "answer": "C",
+      "explanation": "Put x=6: 6³+7·6²+8·6+c=0 ⇒ c=-516."
+    },
+    {
+      "id": 38,
+      "section": "Co-ordinate Geometry",
+      "en": "While solving a practice set, Ravi came across this problem: The slope of a line perpendicular to y = 7x + 3 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: रेखा y = 7x + 3 के लम्बवत रेखा की ढाल है:",
+      "options": {
+        "A": "1/7",
+        "B": "7",
+        "C": "−1/7",
+        "D": "−7"
+      },
+      "answer": "C",
+      "explanation": "Perpendicular slopes multiply to −1."
+    },
+    {
+      "id": 39,
+      "section": "Commercial Mathematics",
+      "en": "A candidate preparing for the TGT examination solves the question: The simple interest on ₹7000 at 5% per annum for 7 years is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: ₹7000 पर 5% वार्षिक दर से 7 वर्ष का साधारण ब्याज है:",
+      "options": {
+        "A": "₹9450",
+        "B": "₹2450",
+        "C": "₹1225",
+        "D": "₹245"
+      },
+      "answer": "B",
+      "explanation": "SI = Prt/100 = 7000×5×7/100 = ₹2450."
+    },
+    {
+      "id": 40,
+      "section": "Geometry",
+      "en": "A sector of radius 14 cm has central angle 60°. Taking π=22/7, its area is:",
+      "hi": "14 सेमी त्रिज्या वाले वृत्तखण्ड का केन्द्रीय कोण 60° है। π=22/7 लेने पर उसका क्षेत्रफल है:",
+      "options": {
+        "D": "308/3 cm² / 308/3 सेमी²",
+        "A": "154/3 cm² / 154/3 सेमी²",
+        "B": "616/3 cm² / 616/3 सेमी²",
+        "C": "308 cm² / 308 सेमी²"
+      },
+      "answer": "D",
+      "explanation": "Area=(60/360)×(22/7)×14²=308/3 cm²."
+    },
+    {
+      "id": 41,
+      "section": "Co-ordinate Geometry",
+      "en": "A candidate preparing for the TGT examination solves the question: The circle (x − 6)² + (y − 7)² = 64 has centre:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: वृत्त (x − 6)² + (y − 7)² = 64 का केन्द्र है:",
+      "options": {
+        "A": "(-6, -7)",
+        "B": "(8, 8)",
+        "C": "(6, -7)",
+        "D": "(6, 7)"
+      },
+      "answer": "D",
+      "explanation": "Standard form (x−h)²+(y−k)²=r² has centre (h,k)."
+    },
+    {
+      "id": 42,
+      "section": "Dynamics",
+      "en": "While solving a practice set, Ravi came across this problem: A particle starts from rest and acquires velocity 8 m/s in 7 s under uniform acceleration. The acceleration is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: एक कण विराम से प्रारम्भ होकर 7 सेकण्ड में 8 मी/से की चाल प्राप्त करता है। त्वरण है:",
+      "options": {
+        "A": "8/7",
+        "B": "7/8",
+        "C": "1",
+        "D": "56"
+      },
+      "answer": "A",
+      "explanation": "v=u+at with u=0 ⇒ a=8/7=8/7 m/s²."
+    },
+    {
+      "id": 43,
+      "section": "Co-ordinate Geometry",
+      "en": "Relative to the sphere x²+y²+z²=9, the point (2,1,2):",
+      "hi": "गोले x²+y²+z²=9 के सापेक्ष बिन्दु (2,1,2):",
+      "options": {
+        "C": "lies on the sphere",
+        "A": "lies inside it",
+        "B": "lies outside it",
+        "D": "is its centre"
+      },
+      "answer": "C",
+      "explanation": "2²+1²+2²=9, so the point lies on the sphere."
+    },
+    {
+      "id": 44,
+      "section": "Co-ordinate Geometry",
+      "en": "Consider the following statements concerning this problem: The distance between (6, 7) and (9, 7) is:\nI. The required value is 3.\nII. The required value is 4.\nIII. The required value is 5.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: बिन्दुओं (6, 7) और (9, 7) के बीच की दूरी है:\nI. अभीष्ट मान 3 है।\nII. अभीष्ट मान 4 है।\nIII. अभीष्ट मान 5 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I, II and III / I, II और III",
+        "C": "I only / केवल I",
+        "D": "II only / केवल II"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 45,
+      "section": "Trigonometry",
+      "en": "While solving a practice set, Ravi came across this problem: The period of sin(7x) is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: sin(7x) का आवर्तकाल है:",
+      "options": {
+        "A": "π/7",
+        "B": "2π·7",
+        "C": "2π",
+        "D": "2π/7"
+      },
+      "answer": "D",
+      "explanation": "Period = 2π/|7|."
+    },
+    {
+      "id": 46,
+      "section": "Algebra",
+      "en": "A candidate preparing for the TGT examination solves the question: The sum of the first 6 terms of the GP 1, 4, 16, … is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: गुणोत्तर श्रेणी 1, 4, 16, … के प्रथम 6 पदों का योग है:",
+      "options": {
+        "A": "1364",
+        "B": "1370",
+        "C": "1365",
+        "D": "1367"
+      },
+      "answer": "C",
+      "explanation": "Sₙ = a(rⁿ−1)/(r−1) = 1365."
+    },
+    {
+      "id": 47,
+      "section": "Statics",
+      "en": "While solving a practice set, Ravi came across this problem: A uniform rod AB of length 2 m and weight 9 N is supported at its midpoint. The reaction at the support is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: 2 मीटर लम्बी और 9 N भार की एक समरूप छड़ AB उसके मध्यबिन्दु पर टिकी है। आधार पर प्रतिक्रिया है:",
+      "options": {
+        "A": "9 N / 9 न्यूटन",
+        "B": "4.5 N / 4.5 न्यूटन",
+        "C": "29 N / 29 न्यूटन",
+        "D": "0 N / 0 न्यूटन"
+      },
+      "answer": "A",
+      "explanation": "At equilibrium, upward reaction equals total weight 9 N."
+    },
+    {
+      "id": 48,
+      "section": "Algebra",
+      "en": "While solving a practice set, Ravi came across this problem: ₹117 is divided between A and B in the ratio 4:5. B receives:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: ₹117 को A और B में 4:5 के अनुपात में बाँटा जाता है। B को मिलता है:",
+      "options": {
+        "A": "65",
+        "B": "52",
+        "C": "58",
+        "D": "64"
+      },
+      "answer": "A",
+      "explanation": "B gets 5/9 × 117 = 65."
+    },
+    {
+      "id": 49,
+      "section": "Calculus & Differential Equations",
+      "en": "While solving a practice set, Ravi came across this problem: The general solution of dy/dx = 7 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: अवकल समीकरण dy/dx = 7 का व्यापक हल है:",
+      "options": {
+        "A": "y = x^7 + C",
+        "B": "y = 7x + C",
+        "C": "x = 7y + C",
+        "D": "y = 7 + Cx"
+      },
+      "answer": "B",
+      "explanation": "Integrating dy/dx=7 gives y=7x+C."
+    },
+    {
+      "id": 50,
+      "section": "Co-ordinate Geometry",
+      "en": "In a mathematics worksheet, the following item appears: The distance of the point (7, 8) from the x-axis is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: बिन्दु (7, 8) की x-अक्ष से दूरी है:",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "15",
+        "D": "0"
+      },
+      "answer": "A",
+      "explanation": "Distance from x-axis is |y|=8."
+    },
+    {
+      "id": 51,
+      "section": "Dynamics",
+      "en": "Consider the following statements concerning this problem: A projectile launched at 45° with speed 70 m/s has horizontal range (g = 10 m/s²):\nI. The required value is 490 m / 490 मीटर.\nII. The required value is 245 m / 245 मीटर.\nIII. The required value is 75 m / 75 मीटर.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: 70 मी/से की चाल से 45° पर प्रक्षेपित कण की क्षैतिज परास (g = 10 मी/से²) है:\nI. अभीष्ट मान 490 m / 490 मीटर है।\nII. अभीष्ट मान 245 m / 245 मीटर है।\nIII. अभीष्ट मान 75 m / 75 मीटर है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I only / केवल I",
+        "B": "I and II only / केवल I और II",
+        "C": "II only / केवल II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "A",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 52,
+      "section": "Algebra",
+      "en": "In a mathematics worksheet, the following item appears: The coefficient of x^3 in (1 + x)^12 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: (1 + x)^12 में x^3 का गुणांक है:",
+      "options": {
+        "A": "12",
+        "B": "165",
+        "C": "66",
+        "D": "220"
+      },
+      "answer": "D",
+      "explanation": "Coefficient = ^nC_r = ^12C_3 = 220."
+    },
+    {
+      "id": 53,
+      "section": "Probability",
+      "en": "In a mathematics worksheet, the following item appears: A box contains 8 white balls and 10 black balls. Two balls are drawn without replacement. The probability that the first is white and the second is black is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: एक बक्से में 8 सफेद गेंदें और 10 काली गेंदें हैं। बिना प्रतिस्थापन दो गेंदें निकाली जाती हैं। पहली सफेद और दूसरी काली होने की प्रायिकता है:",
+      "options": {
+        "A": "1/2",
+        "B": "10/17",
+        "C": "4/9",
+        "D": "40/153"
+      },
+      "answer": "D",
+      "explanation": "P(first white, second black)=8/18×10/17=40/153."
+    },
+    {
+      "id": 54,
+      "section": "Calculus & Differential Equations",
+      "en": "While solving a practice set, Ravi came across this problem: ∫₀^8 (7x + 8) dx equals:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: ∫₀^8 (7x + 8) dx बराबर है:",
+      "options": {
+        "A": "288/1",
+        "B": "256/1",
+        "C": "224/1",
+        "D": "120"
+      },
+      "answer": "A",
+      "explanation": "Integral = 7x²/2+8x |₀^8 = 288/1."
+    },
+    {
+      "id": 55,
+      "section": "Trigonometry",
+      "en": "Consider the following statements concerning this problem: The maximum value of 7 sin θ + 7 cos θ is:\nI. The required value is 7√2.\nII. The required value is 7.\nIII. The required value is 8.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: 7 sin θ + 7 cos θ का अधिकतम मान है:\nI. अभीष्ट मान 7√2 है।\nII. अभीष्ट मान 7 है।\nIII. अभीष्ट मान 8 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I only / केवल I",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 56,
+      "section": "Probability",
+      "en": "While solving a practice set, Ravi came across this problem: Two fair dice are rolled. The probability that the sum is 11 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: दो निष्पक्ष पासे फेंके जाते हैं। योग 11 आने की प्रायिकता है:",
+      "options": {
+        "A": "1/18",
+        "B": "1/12",
+        "C": "5/36",
+        "D": "1/9"
+      },
+      "answer": "A",
+      "explanation": "2 outcomes give sum 11, so probability=2/36=1/18."
+    },
+    {
+      "id": 57,
+      "section": "Trigonometry",
+      "en": "While solving a practice set, Ravi came across this problem: From a point 210 m from the foot of a tower, the angle of elevation of its top is 45°. The height of the tower is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: एक मीनार के पाद से 210 मीटर दूर स्थित बिन्दु पर शिखर का उन्नयन कोण 45° है। मीनार की ऊँचाई है:",
+      "options": {
+        "A": "2210 m / 2210 मीटर",
+        "B": "210/√3 m / 210/√3 मीटर",
+        "C": "210 m / 210 मीटर",
+        "D": "210√3 m / 210√3 मीटर"
+      },
+      "answer": "C",
+      "explanation": "tan45°=height/210=1 ⇒ height=210 m."
+    },
+    {
+      "id": 58,
+      "section": "Real Analysis",
+      "en": "Consider the following statements concerning this problem: The limit of (7n + 6)/(8n + 7) as n → ∞ is:\nI. The required value is 7/8.\nII. The required value is 6/7.\nIII. The required value is 15.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: n → ∞ पर (7n + 6)/(8n + 7) का सीमा मान है:\nI. अभीष्ट मान 7/8 है।\nII. अभीष्ट मान 6/7 है।\nIII. अभीष्ट मान 15 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I only / केवल I",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 59,
+      "section": "Real Analysis",
+      "en": "If a sequence converges to L, then every subsequence converges to:",
+      "hi": "यदि कोई अनुक्रम L की ओर अभिसरित होता है, तो उसका प्रत्येक उपअनुक्रम किसकी ओर अभिसरित होगा?",
+      "options": {
+        "D": "L",
+        "A": "0",
+        "B": "∞",
+        "C": "no limit"
+      },
+      "answer": "D",
+      "explanation": "Every subsequence of a convergent sequence has the same limit."
+    },
+    {
+      "id": 60,
+      "section": "Real Analysis",
+      "en": "A candidate preparing for the TGT examination solves the question: If f(x)=x² for x&lt;7 and f(x)=kx−1 for x≥7, f is continuous at x=7 when k equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: यदि x&lt;7 के लिए f(x)=x² तथा x≥7 के लिए f(x)=kx−1 है, तो x=7 पर f सतत होगा जब k बराबर है:",
+      "options": {
+        "A": "50/7",
+        "B": "8",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "A",
+      "explanation": "Need 49=k·7−1 ⇒ k=(49+1)/7."
+    },
+    {
+      "id": 61,
+      "section": "Algebra",
+      "en": "While solving a practice set, Ravi came across this problem: If 7x + 6y = 85 and x − y = 1, then x equals:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: यदि 7x + 6y = 85 तथा x − y = 1, तो x बराबर है:",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "-7",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "From x=y+1: 7(y+1)+6y=85 ⇒ y=6, x=7."
+    },
+    {
+      "id": 62,
+      "section": "Co-ordinate Geometry",
+      "en": "In a mathematics worksheet, the following item appears: The eccentricity of the ellipse x²/100 + y²/36 = 1 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: दीर्घवृत्त x²/100 + y²/36 = 1 की उत्केन्द्रता है:",
+      "options": {
+        "A": "4/3",
+        "B": "3/5",
+        "C": "4/5",
+        "D": "5/3"
+      },
+      "answer": "C",
+      "explanation": "c=√(a²−b²)=8; e=c/a=4/5."
+    },
+    {
+      "id": 63,
+      "section": "Statics",
+      "en": "In a mathematics worksheet, the following item appears: The coefficient of friction is 3/5 and the normal reaction is 70 N. The limiting friction is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: घर्षण गुणांक 3/5 तथा अभिलम्ब प्रतिक्रिया 70 N है। सीमान्त घर्षण है:",
+      "options": {
+        "A": "84 N / 84 न्यूटन",
+        "B": "3/5 N / 3/5 न्यूटन",
+        "C": "21 N / 21 न्यूटन",
+        "D": "42 N / 42 न्यूटन"
+      },
+      "answer": "D",
+      "explanation": "Fmax=μN=3/5×70=42 N."
+    },
+    {
+      "id": 64,
+      "section": "Complex Numbers",
+      "en": "Consider the following statements concerning this problem: (7 + 8i)² equals:\nI. The required value is -15 + 112i.\nII. The required value is 49+64i.\nIII. The required value is -15.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: (7 + 8i)² बराबर है:\nI. अभीष्ट मान -15 + 112i है।\nII. अभीष्ट मान 49+64i है।\nIII. अभीष्ट मान -15 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "II only / केवल II",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 65,
+      "section": "Vector Analysis",
+      "en": "In a mathematics worksheet, the following item appears: A unit vector in the direction of (8, 0, 0) is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: (8, 0, 0) की दिशा में इकाई सदिश है:",
+      "options": {
+        "A": "(1, 0, 0)",
+        "B": "(8, 0, 0)",
+        "C": "(1/8, 0, 0)",
+        "D": "(0, 8, 0)"
+      },
+      "answer": "A",
+      "explanation": "Positive x-direction gives î=(1,0,0)."
+    },
+    {
+      "id": 66,
+      "section": "Real Analysis",
+      "en": "Consider the following statements concerning this problem: The sequence aₙ = 1/n^7 converges to:\nI. The required value is 0.\nII. The required value is 1.\nIII. The required value is 7.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: अनुक्रम aₙ = 1/n^7 अभिसरित होता है:\nI. अभीष्ट मान 0 है।\nII. अभीष्ट मान 1 है।\nIII. अभीष्ट मान 7 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I only / केवल I",
+        "C": "II only / केवल II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 67,
+      "section": "Real Analysis",
+      "en": "In a mathematics worksheet, the following item appears: The supremum of the set {x ∈ R : x &lt; 7} is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: समुच्चय {x ∈ R : x &lt; 7} का सुप्रीमम है:",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "6",
+        "D": "does not exist / अस्तित्व में नहीं"
+      },
+      "answer": "A",
+      "explanation": "The least upper bound of (−∞,7) is 7, though it is not in the set."
+    },
+    {
+      "id": 68,
+      "section": "Commercial Mathematics",
+      "en": "Consider the following statements concerning this problem: An article marked ₹1700 is sold at 10% discount. If GST is 12% on the discounted price, the final price is:\nI. The required value is ₹1713.60\nII. The required value is ₹1713.60\nIII. The required value is ₹1713.60\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: ₹1700 अंकित वस्तु 10% बट्टे पर बेची जाती है। यदि बट्टे के बाद मूल्य पर 12% GST लगे, तो अन्तिम मूल्य है:\nI. अभीष्ट मान ₹1713.60 है।\nII. अभीष्ट मान ₹1713.60 है।\nIII. अभीष्ट मान ₹1713.60 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I only / केवल I",
+        "C": "II only / केवल II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 69,
+      "section": "Algebra",
+      "en": "In a mathematics worksheet, the following item appears: The matrix [[x, 16], [7, 8]] is singular when x equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: आव्यूह [[x, 16], [7, 8]] अव्युत्क्रमणीय है जब x बराबर है:",
+      "options": {
+        "A": "14",
+        "B": "15",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "det = x·8 − 16·7=0 ⇒ x=112/8=14."
+    },
+    {
+      "id": 70,
+      "section": "Dynamics",
+      "en": "A candidate preparing for the TGT examination solves the question: A particle is projected vertically upward at 70 m/s (g = 10 m/s²). Its time of flight is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: एक कण को 70 मी/से की चाल से ऊध्र्वाधर ऊपर प्रक्षेपित किया जाता है (g = 10 मी/से²)। उड़ान काल है:",
+      "options": {
+        "A": "70 s / 70 सेकण्ड",
+        "B": "15 s / 15 सेकण्ड",
+        "C": "7 s / 7 सेकण्ड",
+        "D": "14 s / 14 सेकण्ड"
+      },
+      "answer": "D",
+      "explanation": "T=2u/g=2×70/10=14 s."
+    },
+    {
+      "id": 71,
+      "section": "Set Theory & Groups",
+      "en": "While solving a practice set, Ravi came across this problem: The order of the cyclic group Z_10 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: चक्रीय समूह Z_10 की कोटि है:",
+      "options": {
+        "A": "9",
+        "B": "20",
+        "C": "10",
+        "D": "1"
+      },
+      "answer": "C",
+      "explanation": "Z_10 has 10 elements: 0,1,…,9."
+    },
+    {
+      "id": 72,
+      "section": "Real Analysis",
+      "en": "While solving a practice set, Ravi came across this problem: lim(n→∞) (7n² + n)/(8n² + 1) equals:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: lim(n→∞) (7n² + n)/(8n² + 1) बराबर है:",
+      "options": {
+        "A": "7/8",
+        "B": "0",
+        "C": "1/1",
+        "D": "∞"
+      },
+      "answer": "A",
+      "explanation": "Leading terms dominate, so the limit is 7/8."
+    },
+    {
+      "id": 73,
+      "section": "Statistics",
+      "en": "A candidate preparing for the TGT examination solves the question: The median of 15, 20, 25, 30, 35 is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: 15, 20, 25, 30, 35 की माध्यिका है:",
+      "options": {
+        "A": "25",
+        "B": "20",
+        "C": "30",
+        "D": "15"
+      },
+      "answer": "A",
+      "explanation": "Ordered middle (third) value is 25."
+    },
+    {
+      "id": 74,
+      "section": "Real Analysis",
+      "en": "A candidate preparing for the TGT examination solves the question: For a = 7, which of the following intervals is closed and bounded?",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: a = 7 के लिए निम्नलिखित में से कौन-सा अन्तराल बन्द और परिबद्ध है?",
+      "options": {
+        "A": "(0, 7)",
+        "B": "[0, ∞)",
+        "C": "(−∞, 7]",
+        "D": "[0, 7]"
+      },
+      "answer": "D",
+      "explanation": "[0,7] includes both endpoints and is bounded."
+    },
+    {
+      "id": 75,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements concerning this problem: In a survey of 56 students (25 cricket, 20 football, 6 both), how many like neither game?\nI. The required value is 17.\nII. The required value is 11.\nIII. The required value is 16.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: एक 56 छात्रों के सर्वेक्षण (25 क्रिकेट, 20 फुटबॉल, 6 दोनों) में कितने छात्र कोई खेल पसंद नहीं करते?\nI. अभीष्ट मान 17 है।\nII. अभीष्ट मान 11 है।\nIII. अभीष्ट मान 16 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I and II only / केवल I और II",
+        "C": "I, II and III / I, II और III",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 76,
+      "section": "Algebra",
+      "en": "Consider the following statements concerning this problem: When 7x² + 6x + 8 is divided by x − 6, the remainder is:\nI. The required value is 296.\nII. The required value is 289.\nIII. The required value is 290.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: जब 7x² + 6x + 8 को x − 6 से भाग दिया जाता है, तो शेषफल है:\nI. अभीष्ट मान 296 है।\nII. अभीष्ट मान 289 है।\nIII. अभीष्ट मान 290 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I only / केवल I",
+        "B": "I, II and III / I, II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "II only / केवल II"
+      },
+      "answer": "A",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 77,
+      "section": "Trigonometry",
+      "en": "Consider the following statements concerning this problem: The principal value of sin⁻¹(sin(π/7)) is:\nI. The required value is π/7.\nII. The required value is π − π/7.\nIII. The required value is π/8.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: sin⁻¹(sin(π/7)) का मुख्य मान है:\nI. अभीष्ट मान π/7 है।\nII. अभीष्ट मान π − π/7 है।\nIII. अभीष्ट मान π/8 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "II only / केवल II",
+        "C": "I and II only / केवल I और II",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 78,
+      "section": "Commercial Mathematics",
+      "en": "While solving a practice set, Ravi came across this problem: A car travels a route at 45 km/h and returns at 65 km/h. Its average speed is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: एक कार किसी मार्ग को 45 km/h से तय कर 65 km/h से लौटती है। उसकी औसत चाल है:",
+      "options": {
+        "A": "585/11 km/h",
+        "B": "55 km/h",
+        "C": "65 km/h",
+        "D": "45 km/h"
+      },
+      "answer": "A",
+      "explanation": "Average speed for equal distances = 2v₁v₂/(v₁+v₂)=585/11 km/h."
+    },
+    {
+      "id": 79,
+      "section": "Algebra",
+      "en": "While solving a practice set, Ravi came across this problem: The value of ^13C_3 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: ^13C_3 का मान है:",
+      "options": {
+        "A": "1716",
+        "B": "286",
+        "C": "78",
+        "D": "220"
+      },
+      "answer": "B",
+      "explanation": "^nC_r = n!/(r!(n−r)!)=286."
+    },
+    {
+      "id": 80,
+      "section": "Complex Numbers",
+      "en": "A candidate preparing for the TGT examination solves the question: The value of i^18 is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: i^18 का मान है:",
+      "options": {
+        "A": "−i",
+        "B": "-1",
+        "C": "i",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "i^18=(i²)^n=(−1)^n=-1."
+    },
+    {
+      "id": 81,
+      "section": "Algebra",
+      "en": "Consider the following statements concerning this problem: The sum of the roots of x² − 16x + 63 = 0 is:\nI. The required value is 16.\nII. The required value is 63.\nIII. The required value is -16.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: समीकरण x² − 16x + 63 = 0 के मूलों का योग है:\nI. अभीष्ट मान 16 है।\nII. अभीष्ट मान 63 है।\nIII. अभीष्ट मान -16 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I and II only / केवल I और II",
+        "C": "I only / केवल I",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 82,
+      "section": "Complex Numbers",
+      "en": "While solving a practice set, Ravi came across this problem: The conjugate of 7 − 8i is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: 7 − 8i का संयुग्मी है:",
+      "options": {
+        "A": "7 + 8i",
+        "B": "−7 − 8i",
+        "C": "7 − 8i",
+        "D": "8 + 7i"
+      },
+      "answer": "A",
+      "explanation": "Conjugate changes the sign of the imaginary part."
+    },
+    {
+      "id": 83,
+      "section": "Complex Numbers",
+      "en": "In a mathematics worksheet, the following item appears: The argument of the positive real number 7 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: धनात्मक वास्तविक संख्या 7 का कोणांक (argument) है:",
+      "options": {
+        "A": "π/2 / π/2",
+        "B": "π / π",
+        "C": "−π/2 / −π/2",
+        "D": "0 / 0"
+      },
+      "answer": "D",
+      "explanation": "A positive real number lies on the positive real axis, so arg z=0."
+    },
+    {
+      "id": 84,
+      "section": "Calculus & Differential Equations",
+      "en": "While solving a practice set, Ravi came across this problem: If y = 7x² + 8x, then dy/dx at x = 6 is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: यदि y = 7x² + 8x, तो x = 6 पर dy/dx है:",
+      "options": {
+        "A": "100",
+        "B": "92",
+        "C": "84",
+        "D": "85"
+      },
+      "answer": "B",
+      "explanation": "dy/dx=14x+8; at x=6, value=92."
+    },
+    {
+      "id": 85,
+      "section": "Algebra",
+      "en": "In a mathematics worksheet, the following item appears: If f(x) = 7x² − 6x + 9, then f(6) equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: यदि f(x) = 7x² − 6x + 9, तो f(6) बराबर है:",
+      "options": {
+        "A": "225",
+        "B": "224",
+        "C": "297",
+        "D": "231"
+      },
+      "answer": "A",
+      "explanation": "f(6)=7·6²−6·6+9=225."
+    },
+    {
+      "id": 86,
+      "section": "Calculus & Differential Equations",
+      "en": "In a mathematics worksheet, the following item appears: The derivative of x^8 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: x^8 का अवकलज है:",
+      "options": {
+        "A": "8x^7",
+        "B": "x^7",
+        "C": "7x^8",
+        "D": "x^8/8"
+      },
+      "answer": "A",
+      "explanation": "d(xⁿ)/dx = n x^(n−1)."
+    },
+    {
+      "id": 87,
+      "section": "Set Theory & Groups",
+      "en": "A candidate preparing for the TGT examination solves the question: In a survey of 56 students, 25 like cricket, 20 like football and 6 like both. How many like at least one game?",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: 56 छात्रों के सर्वेक्षण में 25 क्रिकेट, 20 फुटबॉल तथा 6 दोनों खेल पसंद करते हैं। कम से कम एक खेल पसंद करने वालों की संख्या है:",
+      "options": {
+        "A": "45",
+        "B": "39",
+        "C": "38",
+        "D": "17"
+      },
+      "answer": "B",
+      "explanation": "|A∪B|=25+20−6=39."
+    },
+    {
+      "id": 88,
+      "section": "Statics",
+      "en": "A candidate preparing for the TGT examination solves the question: A force of 9 N acts perpendicular to a lever at a distance 7 m from the pivot. Its moment about the pivot is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: 7 मीटर दूरी पर एक हिंज से लम्बवत 9 N बल कार्य करता है। हिंज के सापेक्ष आघूर्ण है:",
+      "options": {
+        "A": "16 N·m / 16 न्यूटन·मीटर",
+        "B": "9 N·m",
+        "C": "63 N·m / 63 न्यूटन·मीटर",
+        "D": "31 N·m / 31 न्यूटन·मीटर"
+      },
+      "answer": "C",
+      "explanation": "Moment = F×d = 9×7=63 N·m."
+    },
+    {
+      "id": 89,
+      "section": "Trigonometry",
+      "en": "A candidate preparing for the TGT examination solves the question: If sec θ + tan θ = 7, then sec θ − tan θ equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: यदि sec θ + tan θ = 7, तो sec θ − tan θ बराबर है:",
+      "options": {
+        "A": "7",
+        "B": "1/7",
+        "C": "-7",
+        "D": "0"
+      },
+      "answer": "B",
+      "explanation": "(secθ+tanθ)(secθ−tanθ)=1 ⇒ answer=1/7."
+    },
+    {
+      "id": 90,
+      "section": "Trigonometry",
+      "en": "In a mathematics worksheet, the following item appears: In triangle ABC, if A = 25° and B = 45°, then C equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: त्रिभुज ABC में यदि A = 25° और B = 45°, तो C बराबर है:",
+      "options": {
+        "A": "95° / 95°",
+        "B": "65° / 65°",
+        "C": "130° / 130°",
+        "D": "110° / 110°"
+      },
+      "answer": "D",
+      "explanation": "A+B+C=180° ⇒ C=180°−25°−45°=110°."
+    },
+    {
+      "id": 91,
+      "section": "Algebra",
+      "en": "Consider the following statements concerning this problem: The value of ^12P_3 is:\nI. The required value is 1320.\nII. The required value is 220.\nIII. The required value is 660.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: ^12P_3 का मान है:\nI. अभीष्ट मान 1320 है।\nII. अभीष्ट मान 220 है।\nIII. अभीष्ट मान 660 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I only / केवल I",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 92,
+      "section": "Trigonometry",
+      "en": "In a mathematics worksheet, the following item appears: If tan θ = 7, then sin²θ equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: यदि tan θ = 7, तो sin²θ बराबर है:",
+      "options": {
+        "A": "50/49",
+        "B": "1",
+        "C": "49/50",
+        "D": "1/50"
+      },
+      "answer": "C",
+      "explanation": "sin²θ=tan²θ/(1+tan²θ)=49/50."
+    },
+    {
+      "id": 93,
+      "section": "Algebra",
+      "en": "While solving a practice set, Ravi came across this problem: The sum of the first 15 terms of the AP 7, 11, 15, … is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: समान्तर श्रेणी 7, 11, 15, … के प्रथम 15 पदों का योग है:",
+      "options": {
+        "A": "529",
+        "B": "525",
+        "C": "521",
+        "D": "540"
+      },
+      "answer": "B",
+      "explanation": "S = n/2[2a+(n−1)d] = 15/2[14+14×4] = 525."
+    },
+    {
+      "id": 94,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements concerning this problem: In (Z_9, +), the inverse of the element 1 is:\nI. The required value is 8.\nII. The required value is 1.\nIII. The required value is 9.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: समूह (Z_9, +) में अवयव 1 का प्रतिलोम है:\nI. अभीष्ट मान 8 है।\nII. अभीष्ट मान 1 है।\nIII. अभीष्ट मान 9 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I only / केवल I",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 95,
+      "section": "Vector Analysis",
+      "en": "While solving a practice set, Ravi came across this problem: The area of the parallelogram with adjacent sides (7,0,0) and (0,8,0) is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: आसन्न भुजाएँ (7,0,0) तथा (0,8,0) वाले समान्तर चतुर्भुज का क्षेत्रफल है:",
+      "options": {
+        "A": "28",
+        "B": "112",
+        "C": "15",
+        "D": "56"
+      },
+      "answer": "D",
+      "explanation": "Area = |a×b| = 7×8=56."
+    },
+    {
+      "id": 96,
+      "section": "Statistics",
+      "en": "In a mathematics worksheet, the following item appears: The variance of the data 15, 20, 25, 30, 35 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: आँकड़ों 15, 20, 25, 30, 35 का प्रसरण है:",
+      "options": {
+        "A": "50",
+        "B": "25",
+        "C": "500",
+        "D": "250"
+      },
+      "answer": "A",
+      "explanation": "Mean=25; variance=Σ(x−mean)²/5=50."
+    },
+    {
+      "id": 97,
+      "section": "Geometry",
+      "en": "Consider the following statements concerning this problem: The angles of a triangle are in the ratio 2:3:5. The largest angle is:\nI. The required value is 90° / 90°.\nII. The required value is 36° / 36°.\nIII. The required value is 54° / 54°.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: एक त्रिभुज के कोण 2:3:5 के अनुपात में हैं। सबसे बड़ा कोण है:\nI. अभीष्ट मान 90° / 90° है।\nII. अभीष्ट मान 36° / 36° है।\nIII. अभीष्ट मान 54° / 54° है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I, II and III / I, II और III",
+        "C": "I only / केवल I",
+        "D": "II only / केवल II"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 98,
+      "section": "Algebra",
+      "en": "A candidate preparing for the TGT examination solves the question: The value of √(136 + 96√2) is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: √(136 + 96√2) का मान है:",
+      "options": {
+        "A": "8 − √2",
+        "B": "√136 + √96",
+        "C": "8 + 6√2",
+        "D": "9 + √2"
+      },
+      "answer": "C",
+      "explanation": "(8+6√2)² = 64+72+96√2 = 136+96√2."
+    },
+    {
+      "id": 99,
+      "section": "Algebra",
+      "en": "A candidate preparing for the TGT examination solves the question: If α and β are roots of x² − 15x + 56 = 0, then α² + β² equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: यदि α और β समीकरण x² − 15x + 56 = 0 के मूल हैं, तो α² + β² बराबर है:",
+      "options": {
+        "A": "112",
+        "B": "113",
+        "C": "337",
+        "D": "225"
+      },
+      "answer": "B",
+      "explanation": "α²+β²=(α+β)²−2αβ=15²−2×56=113."
+    },
+    {
+      "id": 100,
+      "section": "Complex Numbers",
+      "en": "In a mathematics worksheet, the following item appears: The modulus of 7 + 8i is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: 7 + 8i का मापांक है:",
+      "options": {
+        "A": "√113",
+        "B": "15",
+        "C": "56",
+        "D": "113"
+      },
+      "answer": "A",
+      "explanation": "|a+bi|=√(7²+8²)=√113=√113."
+    },
+    {
+      "id": 101,
+      "section": "Co-ordinate Geometry",
+      "en": "While solving a practice set, Ravi came across this problem: The latus rectum of y² = 28x is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: परवलय y² = 28x का लंब-नाभि (latus rectum) है:",
+      "options": {
+        "A": "7",
+        "B": "56",
+        "C": "14",
+        "D": "28"
+      },
+      "answer": "D",
+      "explanation": "Length of latus rectum = 4a."
+    },
+    {
+      "id": 102,
+      "section": "Algebra",
+      "en": "Consider the following statements concerning this problem: If A = [[7, 6], [8, 9]], then det(A⁻¹) equals:\nI. The required value is 1/15.\nII. The required value is 15.\nIII. The required value is -1/15.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: यदि A = [[7, 6], [8, 9]], तो det(A⁻¹) बराबर है:\nI. अभीष्ट मान 1/15 है।\nII. अभीष्ट मान 15 है।\nIII. अभीष्ट मान -1/15 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I only / केवल I",
+        "B": "I, II and III / I, II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "II only / केवल II"
+      },
+      "answer": "A",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 103,
+      "section": "Statics",
+      "en": "Consider the following statements concerning this problem: A particle is in equilibrium under two perpendicular forces 10 N and 10 N. The resultant force needed to balance them is:\nI. The required value is 10√2 N / 10√2 न्यूटन.\nII. The required value is 20 N / 20 न्यूटन.\nIII. The required value is 10 N / 10 न्यूटन.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: एक कण पर 10 N और 10 N के दो लम्बवत बल कार्य कर रहे हैं। सन्तुलन हेतु आवश्यक परिणामी बल है:\nI. अभीष्ट मान 10√2 N / 10√2 न्यूटन है।\nII. अभीष्ट मान 20 N / 20 न्यूटन है।\nIII. अभीष्ट मान 10 N / 10 न्यूटन है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II only / केवल II",
+        "B": "I and II only / केवल I और II",
+        "C": "I only / केवल I",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 104,
+      "section": "Set Theory & Groups",
+      "en": "While solving a practice set, Ravi came across this problem: How many subsets does a set containing 10 elements have?",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: 10 अवयवों वाले समुच्चय के कितने उपसमुच्चय होते हैं?",
+      "options": {
+        "A": "100",
+        "B": "1024",
+        "C": "20",
+        "D": "1023"
+      },
+      "answer": "B",
+      "explanation": "A set with 10 elements has 2^10=1024 subsets."
+    },
+    {
+      "id": 105,
+      "section": "Algebra",
+      "en": "In a mathematics worksheet, the following item appears: The value of log_7 823543 is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: log_7 823543 का मान है:",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "9"
+      },
+      "answer": "B",
+      "explanation": "7^7=823543 ⇒ log_7823543=7."
+    },
+    {
+      "id": 106,
+      "section": "Probability",
+      "en": "A candidate preparing for the TGT examination solves the question: A bag contains 8 red and 9 blue balls. One ball is drawn at random. The probability of a red ball is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: एक थैले में 8 लाल और 9 नीली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। लाल गेंद की प्रायिकता है:",
+      "options": {
+        "A": "9/17",
+        "B": "1/17",
+        "C": "8/9",
+        "D": "8/17"
+      },
+      "answer": "D",
+      "explanation": "P(red)=8/(8+9)=8/17."
+    },
+    {
+      "id": 107,
+      "section": "Algebra",
+      "en": "Consider the following statements concerning this problem: The 17th term of the arithmetic progression 8, 10, 12, … is:\nI. The required value is 40.\nII. The required value is 42.\nIII. The required value is 38.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: समान्तर श्रेणी 8, 10, 12, … का 17वाँ पद है:\nI. अभीष्ट मान 40 है।\nII. अभीष्ट मान 42 है।\nIII. अभीष्ट मान 38 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I, II and III / I, II और III",
+        "C": "I only / केवल I",
+        "D": "II only / केवल II"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 108,
+      "section": "Real Analysis",
+      "en": "While solving a practice set, Ravi came across this problem: For f(x)=x² on [0,7], the value c guaranteed by the Mean Value Theorem is:",
+      "hi": "अभ्यास-प्रश्नपत्र हल करते समय रवि को यह प्रश्न मिला: [0,7] पर f(x)=x² के लिए माध्यमान प्रमेय द्वारा प्राप्त c का मान है:",
+      "options": {
+        "A": "7",
+        "B": "7/3",
+        "C": "7/2",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "f'(c)=(7²−0)/7=7; 2c=7 ⇒ c=7/2."
+    },
+    {
+      "id": 109,
+      "section": "Calculus & Differential Equations",
+      "en": "A candidate preparing for the TGT examination solves the question: The slope of the tangent to y = x² + 7x + 8 at x = 0 is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: x = 0 पर वक्र y = x² + 7x + 8 की स्पर्शरेखा की ढाल है:",
+      "options": {
+        "A": "0",
+        "B": "14",
+        "C": "7",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "y'=2x+7; at x=0 slope=7."
+    },
+    {
+      "id": 110,
+      "section": "Set Theory & Groups",
+      "en": "In a mathematics worksheet, the following item appears: If A and B are disjoint finite sets with |A|=25 and |B|=20, then |A∪B| equals:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: यदि A और B परस्पर विसंयुक्त परिमित समुच्चय हैं जहाँ |A|=25 तथा |B|=20, तो |A∪B| बराबर है:",
+      "options": {
+        "A": "25",
+        "B": "45",
+        "C": "44",
+        "D": "20"
+      },
+      "answer": "B",
+      "explanation": "For disjoint sets |A∪B|=|A|+|B|=45."
+    },
+    {
+      "id": 111,
+      "section": "Set Theory & Groups",
+      "en": "A candidate preparing for the TGT examination solves the question: In a group G, if a has order 7, then a^7 equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: समूह G में यदि a की कोटि 7 है, तो a^7 बराबर है:",
+      "options": {
+        "A": "0 / 0",
+        "B": "e (identity) / तत्समक",
+        "C": "a / a",
+        "D": "a² / a²"
+      },
+      "answer": "B",
+      "explanation": "By definition of order, a^7=e."
+    },
+    {
+      "id": 112,
+      "section": "Calculus & Differential Equations",
+      "en": "Consider the following statements concerning this problem: The minimum value of f(x) = (x − 7)² + 49 is:\nI. The required value is 49.\nII. The required value is 0.\nIII. The required value is 6.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: f(x) = (x − 7)² + 49 का न्यूनतम मान है:\nI. अभीष्ट मान 49 है।\nII. अभीष्ट मान 0 है।\nIII. अभीष्ट मान 6 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I, II and III / I, II और III",
+        "C": "II only / केवल II",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 113,
+      "section": "Trigonometry",
+      "en": "A candidate preparing for the TGT examination solves the question: The value of sin²70° + cos²70° is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: sin²70° + cos²70° का मान है:",
+      "options": {
+        "A": "8",
+        "B": "0",
+        "C": "1",
+        "D": "2"
+      },
+      "answer": "C",
+      "explanation": "sin²θ + cos²θ = 1 for every θ."
+    },
+    {
+      "id": 114,
+      "section": "Calculus & Differential Equations",
+      "en": "Consider the following statements concerning this problem: The order of the differential equation d²y/dx² + 7 dy/dx + y = 0 is:\nI. The required value is 2.\nII. The required value is 1.\nIII. The required value is 3.\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: अवकल समीकरण d²y/dx² + 7 dy/dx + y = 0 की कोटि है:\nI. अभीष्ट मान 2 है।\nII. अभीष्ट मान 1 है।\nIII. अभीष्ट मान 3 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "II only / केवल II",
+        "C": "I only / केवल I",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 115,
+      "section": "Geometry",
+      "en": "In a mathematics worksheet, the following item appears: A chord is at a distance 9 cm from the centre of a circle of radius 15 cm. Its length is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: 15 सेमी त्रिज्या वाले वृत्त के केन्द्र से 9 सेमी दूरी पर स्थित जीवा की लम्बाई है:",
+      "options": {
+        "A": "26 cm / 26 सेमी",
+        "B": "24 cm / 24 सेमी",
+        "C": "12 cm / 12 सेमी",
+        "D": "23 cm / 23 सेमी"
+      },
+      "answer": "B",
+      "explanation": "Half chord=√(15²−9²); chord=24 cm."
+    },
+    {
+      "id": 116,
+      "section": "Vector Analysis",
+      "en": "A candidate preparing for the TGT examination solves the question: If a = (7, 8, 0) and b = (1, 0, 0), then a·b equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: यदि a = (7, 8, 0) तथा b = (1, 0, 0), तो a·b बराबर है:",
+      "options": {
+        "A": "9",
+        "B": "8",
+        "C": "7",
+        "D": "15"
+      },
+      "answer": "C",
+      "explanation": "Dot product = 7×1+8×0+0=7."
+    },
+    {
+      "id": 117,
+      "section": "Algebra",
+      "en": "A candidate preparing for the TGT examination solves the question: The determinant |7 2 3; 0 8 4; 0 0 9| equals:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: सारणिक |7 2 3; 0 8 4; 0 0 9| का मान है:",
+      "options": {
+        "A": "504",
+        "B": "65",
+        "C": "24",
+        "D": "505"
+      },
+      "answer": "A",
+      "explanation": "Upper-triangular determinant = product of diagonal entries = 504."
+    },
+    {
+      "id": 118,
+      "section": "Co-ordinate Geometry",
+      "en": "Consider the following statements concerning this problem: The focus of the parabola y² = 28x is:\nI. The required value is (7, 0).\nII. The required value is (0, 7).\nIII. The required value is (7, 7).\nWhich statement(s) is/are correct?",
+      "hi": "इस प्रश्न के सन्दर्भ में निम्नलिखित कथनों पर विचार कीजिए: परवलय y² = 28x का नाभि है:\nI. अभीष्ट मान (7, 0) है।\nII. अभीष्ट मान (0, 7) है।\nIII. अभीष्ट मान (7, 7) है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I, II and III / I, II और III",
+        "C": "II only / केवल II",
+        "D": "I only / केवल I"
+      },
+      "answer": "D",
+      "explanation": "Only statement I gives the verified value; II and III use listed distractors."
+    },
+    {
+      "id": 119,
+      "section": "Set Theory & Groups",
+      "en": "In a mathematics worksheet, the following item appears: If G is a group of order 9, a possible order of a subgroup of G is:",
+      "hi": "गणित की एक कार्यपत्रक में निम्न प्रश्न दिया गया है: यदि G कोटि 9 का समूह है, तो G के उपसमूह की सम्भावित कोटि है:",
+      "options": {
+        "A": "18",
+        "B": "10",
+        "C": "11",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "By Lagrange's theorem a subgroup's order divides 9; the listed divisor is valid."
+    },
+    {
+      "id": 120,
+      "section": "Set Theory & Groups",
+      "en": "A candidate preparing for the TGT examination solves the question: In the group (Z_8, +), the identity element is:",
+      "hi": "TGT परीक्षा की तैयारी करता एक परीक्षार्थी निम्न प्रश्न हल करता है: समूह (Z_8, +) में तत्समक अवयव है:",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "8",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "For addition modulo 8, 0 is the identity."
+    }
+  ]
+}

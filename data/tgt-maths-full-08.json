@@ -1,0 +1,1690 @@
+{
+  "id": "tgt-maths-full-08",
+  "title": "UP TGT Maths — Complete Model Paper 08 (Advt. 07/2026 — TGT Pattern)",
+  "subject": "General Studies + Mathematics (Subject Code 07)",
+  "marksPerCorrect": 3,
+  "negativePerWrong": 1,
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "The 20th Asian Games 2026 were hosted by:",
+      "hi": "20वें एशियाई खेल 2026 की मेज़बानी किसने की?",
+      "options": {
+        "A": "Aichi–Nagoya, Japan",
+        "B": "Tokyo, Japan",
+        "C": "Hiroshima, Japan",
+        "D": "Incheon, South Korea"
+      },
+      "answer": "A",
+      "explanation": "The 20th Asian Games were held in Aichi–Nagoya from 19 September to 4 October 2026."
+    },
+    {
+      "id": 2,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Lucknow Pact?",
+      "hi": "ऐतिहासिक घटना/संस्था “Lucknow Pact” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1919",
+        "B": "1916",
+        "C": "1912",
+        "D": "1922"
+      },
+      "answer": "B",
+      "explanation": "Lucknow Pact is dated 1916 in standard Indian history chronology."
+    },
+    {
+      "id": 3,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Montagu–Chelmsford Reforms?",
+      "hi": "ऐतिहासिक घटना/संस्था “Montagu–Chelmsford Reforms” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1919",
+        "B": "1922",
+        "C": "1925",
+        "D": "1915"
+      },
+      "answer": "A",
+      "explanation": "Montagu–Chelmsford Reforms is dated 1919 in standard Indian history chronology."
+    },
+    {
+      "id": 4,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with launch of the Non-Cooperation Movement?",
+      "hi": "ऐतिहासिक घटना/संस्था “launch of the Non-Cooperation Movement” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1923",
+        "B": "1920",
+        "C": "1926",
+        "D": "1916"
+      },
+      "answer": "B",
+      "explanation": "launch of the Non-Cooperation Movement is dated 1920 in standard Indian history chronology."
+    },
+    {
+      "id": 5,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with Chauri Chaura incident?",
+      "hi": "ऐतिहासिक घटना/संस्था “Chauri Chaura incident” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1922",
+        "B": "1918",
+        "C": "1928",
+        "D": "1925"
+      },
+      "answer": "A",
+      "explanation": "Chauri Chaura incident is dated 1922 in standard Indian history chronology."
+    },
+    {
+      "id": 6,
+      "section": "General Knowledge — History & National Movement",
+      "en": "What is the year associated with formation of the Swaraj Party?",
+      "hi": "ऐतिहासिक घटना/संस्था “formation of the Swaraj Party” से जुड़ा वर्ष कौन-सा है?",
+      "options": {
+        "A": "1929",
+        "B": "1919",
+        "C": "1923",
+        "D": "1926"
+      },
+      "answer": "C",
+      "explanation": "formation of the Swaraj Party is dated 1923 in standard Indian history chronology."
+    },
+    {
+      "id": 7,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "The official slogan of the 2026 Asian Games was:",
+      "hi": "2026 एशियाई खेलों का आधिकारिक आदर्श वाक्य क्या था?",
+      "options": {
+        "C": "Imagine One Asia",
+        "A": "One Asia, One Dream",
+        "B": "Spirit of Asia",
+        "D": "Together for Asia"
+      },
+      "answer": "C",
+      "explanation": "PIB gave the official slogan as “Imagine One Asia”."
+    },
+    {
+      "id": 8,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the Council of Ministers to aid the President?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the Council of Ministers to aid the President’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 110",
+        "B": "Article 74",
+        "C": "Article 123",
+        "D": "Article 51A"
+      },
+      "answer": "B",
+      "explanation": "the Council of Ministers to aid the President is placed under Article 74."
+    },
+    {
+      "id": 9,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with definition of a Money Bill?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘definition of a Money Bill’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 280",
+        "B": "Article 110",
+        "C": "Article 226",
+        "D": "Article 123"
+      },
+      "answer": "B",
+      "explanation": "definition of a Money Bill is placed under Article 110."
+    },
+    {
+      "id": 10,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the Annual Financial Statement?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the Annual Financial Statement’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 226",
+        "B": "Article 112",
+        "C": "Article 123",
+        "D": "Article 280"
+      },
+      "answer": "B",
+      "explanation": "the Annual Financial Statement is placed under Article 112."
+    },
+    {
+      "id": 11,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the President’s ordinance-making power?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the President’s ordinance-making power’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 226",
+        "B": "Article 123",
+        "C": "Article 280",
+        "D": "Article 324"
+      },
+      "answer": "B",
+      "explanation": "the President’s ordinance-making power is placed under Article 123."
+    },
+    {
+      "id": 12,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Which Article of the Constitution of India deals with the Comptroller and Auditor-General of India?",
+      "hi": "भारतीय संविधान का कौन-सा अनुच्छेद ‘the Comptroller and Auditor-General of India’ से सम्बन्धित है?",
+      "options": {
+        "A": "Article 352",
+        "B": "Article 280",
+        "C": "Article 324",
+        "D": "Article 148"
+      },
+      "answer": "D",
+      "explanation": "the Comptroller and Auditor-General of India is placed under Article 148."
+    },
+    {
+      "id": 13,
+      "section": "General Knowledge — Economy",
+      "en": "CRR is maintained by banks with:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — CRR is maintained by banks with:",
+      "options": {
+        "A": "NABARD",
+        "B": "the RBI / RBI के पास",
+        "C": "the Finance Ministry",
+        "D": "SEBI"
+      },
+      "answer": "B",
+      "explanation": "Cash Reserve Ratio is held with the central bank."
+    },
+    {
+      "id": 14,
+      "section": "General Knowledge — Economy",
+      "en": "SLR is maintained by banks in the form of:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — SLR is maintained by banks in the form of:",
+      "options": {
+        "A": "only land",
+        "B": "liquid assets such as cash, gold and approved securities / नकद, स्वर्ण और अनुमोदित प्रतिभूतियाँ जैसी तरल परिसम्पत्तियाँ",
+        "C": "only shares of RBI",
+        "D": "only foreign currency"
+      },
+      "answer": "B",
+      "explanation": "Statutory Liquidity Ratio is held in liquid assets."
+    },
+    {
+      "id": 15,
+      "section": "General Knowledge — Economy",
+      "en": "GST Council is provided for under Article:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — GST Council is provided for under Article:",
+      "options": {
+        "A": "300A",
+        "B": "112",
+        "C": "279A",
+        "D": "280"
+      },
+      "answer": "C",
+      "explanation": "Article 279A created the GST Council."
+    },
+    {
+      "id": 16,
+      "section": "General Knowledge — Economy",
+      "en": "The Finance Commission is provided for under Article:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Finance Commission is provided for under Article:",
+      "options": {
+        "A": "280",
+        "B": "279A",
+        "C": "281",
+        "D": "300A"
+      },
+      "answer": "A",
+      "explanation": "Article 280 requires a Finance Commission every fifth year."
+    },
+    {
+      "id": 17,
+      "section": "General Knowledge — Economy",
+      "en": "The Annual Financial Statement is presented under Article:",
+      "hi": "निम्नलिखित अर्थव्यवस्था-सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Annual Financial Statement is presented under Article:",
+      "options": {
+        "A": "110",
+        "B": "112",
+        "C": "265",
+        "D": "114"
+      },
+      "answer": "B",
+      "explanation": "Article 112 is the constitutional basis of the Union Budget."
+    },
+    {
+      "id": 18,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Chilika Lake is located in:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Chilika Lake is located in:",
+      "options": {
+        "A": "Odisha",
+        "B": "Andhra Pradesh",
+        "C": "West Bengal",
+        "D": "Tamil Nadu"
+      },
+      "answer": "A",
+      "explanation": "Chilika is a brackish-water lagoon in Odisha."
+    },
+    {
+      "id": 19,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Vembanad Lake is located in:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Vembanad Lake is located in:",
+      "options": {
+        "A": "Kerala",
+        "B": "Tamil Nadu",
+        "C": "Goa",
+        "D": "Karnataka"
+      },
+      "answer": "A",
+      "explanation": "Vembanad is Kerala’s largest lake."
+    },
+    {
+      "id": 20,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Wular Lake is located in:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Wular Lake is located in:",
+      "options": {
+        "A": "Punjab",
+        "B": "Uttarakhand",
+        "C": "Jammu and Kashmir",
+        "D": "Himachal Pradesh"
+      },
+      "answer": "C",
+      "explanation": "Wular is in Jammu and Kashmir."
+    },
+    {
+      "id": 21,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Sambhar Lake in Rajasthan is famous for being a:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — Sambhar Lake in Rajasthan is famous for being a:",
+      "options": {
+        "A": "freshwater lake",
+        "B": "artificial canal",
+        "C": "saltwater lake / खारे पानी की झील",
+        "D": "glacial lake"
+      },
+      "answer": "C",
+      "explanation": "Sambhar is India’s largest inland salt lake."
+    },
+    {
+      "id": 22,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Sundarbans delta is formed mainly by:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Sundarbans delta is formed mainly by:",
+      "options": {
+        "A": "the Narmada and Tapi",
+        "B": "the Ganga and Brahmaputra / गंगा और ब्रह्मपुत्र",
+        "C": "the Indus and Jhelum",
+        "D": "the Krishna and Godavari"
+      },
+      "answer": "B",
+      "explanation": "The delta is formed by the Ganga–Brahmaputra system."
+    },
+    {
+      "id": 23,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Damodar Valley Corporation was set up in:",
+      "hi": "निम्नलिखित भूगोल/जनसंख्या सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The Damodar Valley Corporation was set up in:",
+      "options": {
+        "A": "1948",
+        "B": "1960",
+        "C": "1950",
+        "D": "1956"
+      },
+      "answer": "A",
+      "explanation": "DVC was established in 1948."
+    },
+    {
+      "id": 24,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "India finished in which position on the 2026 Asian Games medal table?",
+      "hi": "2026 एशियाई खेलों की पदक तालिका में भारत किस स्थान पर रहा?",
+      "options": {
+        "A": "fourth",
+        "B": "third",
+        "C": "fifth",
+        "D": "sixth"
+      },
+      "answer": "A",
+      "explanation": "India finished fourth with 85 medals."
+    },
+    {
+      "id": 25,
+      "section": "General Knowledge — Science & Health",
+      "en": "The SI unit of electrical resistance is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The SI unit of electrical resistance is:",
+      "options": {
+        "A": "ampere",
+        "B": "volt",
+        "C": "ohm",
+        "D": "farad"
+      },
+      "answer": "C",
+      "explanation": "Resistance is measured in ohms."
+    },
+    {
+      "id": 26,
+      "section": "General Knowledge — Science & Health",
+      "en": "The SI unit of electric current is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The SI unit of electric current is:",
+      "options": {
+        "A": "ohm",
+        "B": "volt",
+        "C": "ampere",
+        "D": "coulomb"
+      },
+      "answer": "C",
+      "explanation": "Current is measured in amperes."
+    },
+    {
+      "id": 27,
+      "section": "General Knowledge — Science & Health",
+      "en": "The SI unit of potential difference is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The SI unit of potential difference is:",
+      "options": {
+        "A": "volt",
+        "B": "ohm",
+        "C": "watt",
+        "D": "ampere"
+      },
+      "answer": "A",
+      "explanation": "Potential difference is measured in volts."
+    },
+    {
+      "id": 28,
+      "section": "General Knowledge — Science & Health",
+      "en": "The instrument used to measure electric current is:",
+      "hi": "निम्नलिखित विज्ञान/स्वास्थ्य सम्बन्धी प्रश्न के लिए सही विकल्प चुनिए — The instrument used to measure electric current is:",
+      "options": {
+        "A": "barometer",
+        "B": "thermometer",
+        "C": "voltmeter",
+        "D": "ammeter"
+      },
+      "answer": "D",
+      "explanation": "An ammeter measures current."
+    },
+    {
+      "id": 29,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, WWW stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में WWW का पूर्ण रूप है:",
+      "options": {
+        "A": "World Web Window",
+        "B": "World Wide Web",
+        "C": "Web World Wide",
+        "D": "Wide World Web"
+      },
+      "answer": "B",
+      "explanation": "WWW is the standard abbreviation for World Wide Web."
+    },
+    {
+      "id": 30,
+      "section": "General Knowledge — ICT",
+      "en": "In computer terminology, LAN stands for:",
+      "hi": "कम्प्यूटर पारिभाषिकी में LAN का पूर्ण रूप है:",
+      "options": {
+        "A": "Large Area Network",
+        "B": "Linked Area Network",
+        "C": "Local Access Node",
+        "D": "Local Area Network"
+      },
+      "answer": "D",
+      "explanation": "LAN is the standard abbreviation for Local Area Network."
+    },
+    {
+      "id": 31,
+      "section": "Set Theory & Groups",
+      "en": "If A and B are disjoint finite sets with |A|=23 and |B|=18, then |A∪B| equals:",
+      "hi": "यदि A और B परस्पर विसंयुक्त परिमित समुच्चय हैं जहाँ |A|=23 तथा |B|=18, तो |A∪B| बराबर है:",
+      "options": {
+        "A": "18",
+        "B": "40",
+        "C": "41",
+        "D": "23"
+      },
+      "answer": "C",
+      "explanation": "For disjoint sets |A∪B|=|A|+|B|=41."
+    },
+    {
+      "id": 32,
+      "section": "Commercial Mathematics",
+      "en": "A car travels a route at 43 km/h and returns at 63 km/h. Its average speed is:",
+      "hi": "एक कार किसी मार्ग को 43 km/h से तय कर 63 km/h से लौटती है। उसकी औसत चाल है:",
+      "options": {
+        "A": "2709/53 km/h",
+        "B": "53 km/h",
+        "C": "43 km/h",
+        "D": "63 km/h"
+      },
+      "answer": "A",
+      "explanation": "Average speed for equal distances = 2v₁v₂/(v₁+v₂)=2709/53 km/h."
+    },
+    {
+      "id": 33,
+      "section": "Trigonometry",
+      "en": "In triangle ABC, if A = 23° and B = 43°, then C equals:",
+      "hi": "त्रिभुज ABC में यदि A = 23° और B = 43°, तो C बराबर है:",
+      "options": {
+        "A": "63° / 63°",
+        "B": "134° / 134°",
+        "C": "114° / 114°",
+        "D": "93° / 93°"
+      },
+      "answer": "C",
+      "explanation": "A+B+C=180° ⇒ C=180°−23°−43°=114°."
+    },
+    {
+      "id": 34,
+      "section": "Algebra",
+      "en": "The 7th term of the GP 5, 10, 20, … is:",
+      "hi": "गुणोत्तर श्रेणी 5, 10, 20, … का 7वाँ पद है:",
+      "options": {
+        "A": "160",
+        "B": "322",
+        "C": "640",
+        "D": "320"
+      },
+      "answer": "D",
+      "explanation": "Tₙ = ar^(n−1) = 5×2^6 = 320."
+    },
+    {
+      "id": 35,
+      "section": "Set Theory & Groups",
+      "en": "The order of the cyclic group Z_8 is:",
+      "hi": "चक्रीय समूह Z_8 की कोटि है:",
+      "options": {
+        "A": "8",
+        "B": "16",
+        "C": "7",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "Z_8 has 8 elements: 0,1,…,7."
+    },
+    {
+      "id": 36,
+      "section": "Algebra",
+      "en": "₹99 is divided between A and B in the ratio 4:5. B receives:",
+      "hi": "₹99 को A और B में 4:5 के अनुपात में बाँटा जाता है। B को मिलता है:",
+      "options": {
+        "A": "55",
+        "B": "54",
+        "C": "49",
+        "D": "44"
+      },
+      "answer": "A",
+      "explanation": "B gets 5/9 × 99 = 55."
+    },
+    {
+      "id": 37,
+      "section": "Probability",
+      "en": "Two fair dice are rolled. The probability that the sum is 10 is:",
+      "hi": "दो निष्पक्ष पासे फेंके जाते हैं। योग 10 आने की प्रायिकता है:",
+      "options": {
+        "A": "1/6",
+        "B": "1/9",
+        "C": "5/36",
+        "D": "1/12"
+      },
+      "answer": "D",
+      "explanation": "3 outcomes give sum 10, so probability=3/36=1/12."
+    },
+    {
+      "id": 38,
+      "section": "Co-ordinate Geometry",
+      "en": "The circle (x − 4)² + (y − 5)² = 36 has centre:",
+      "hi": "वृत्त (x − 4)² + (y − 5)² = 36 का केन्द्र है:",
+      "options": {
+        "A": "(6, 6)",
+        "B": "(4, 5)",
+        "C": "(-4, -5)",
+        "D": "(4, -5)"
+      },
+      "answer": "B",
+      "explanation": "Standard form (x−h)²+(y−k)²=r² has centre (h,k)."
+    },
+    {
+      "id": 39,
+      "section": "Trigonometry",
+      "en": "The value of sin²50° + cos²50° is:",
+      "hi": "sin²50° + cos²50° का मान है:",
+      "options": {
+        "A": "6",
+        "B": "0",
+        "C": "2",
+        "D": "1"
+      },
+      "answer": "D",
+      "explanation": "sin²θ + cos²θ = 1 for every θ."
+    },
+    {
+      "id": 40,
+      "section": "Algebra",
+      "en": "The coefficient of x^3 in (1 + x)^10 is:",
+      "hi": "(1 + x)^10 में x^3 का गुणांक है:",
+      "options": {
+        "A": "10",
+        "B": "120",
+        "C": "45",
+        "D": "84"
+      },
+      "answer": "B",
+      "explanation": "Coefficient = ^nC_r = ^10C_3 = 120."
+    },
+    {
+      "id": 41,
+      "section": "Commercial Mathematics",
+      "en": "The simple interest on ₹5000 at 8% per annum for 5 years is:",
+      "hi": "₹5000 पर 8% वार्षिक दर से 5 वर्ष का साधारण ब्याज है:",
+      "options": {
+        "A": "₹1000",
+        "B": "₹7000",
+        "C": "₹200",
+        "D": "₹2000"
+      },
+      "answer": "D",
+      "explanation": "SI = Prt/100 = 5000×8×5/100 = ₹2000."
+    },
+    {
+      "id": 42,
+      "section": "Real Analysis",
+      "en": "For a = 5, which of the following intervals is closed and bounded?",
+      "hi": "a = 5 के लिए निम्नलिखित में से कौन-सा अन्तराल बन्द और परिबद्ध है?",
+      "options": {
+        "A": "(−∞, 5]",
+        "B": "(0, 5)",
+        "C": "[0, ∞)",
+        "D": "[0, 5]"
+      },
+      "answer": "D",
+      "explanation": "[0,5] includes both endpoints and is bounded."
+    },
+    {
+      "id": 43,
+      "section": "Algebra",
+      "en": "The value of log_5 3125 is:",
+      "hi": "log_5 3125 का मान है:",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "4",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "5^5=3125 ⇒ log_53125=5."
+    },
+    {
+      "id": 44,
+      "section": "Statistics",
+      "en": "The variance of the data 13, 16, 19, 22, 25 is:",
+      "hi": "आँकड़ों 13, 16, 19, 22, 25 का प्रसरण है:",
+      "options": {
+        "A": "90",
+        "B": "9",
+        "C": "180",
+        "D": "18"
+      },
+      "answer": "D",
+      "explanation": "Mean=19; variance=Σ(x−mean)²/5=18."
+    },
+    {
+      "id": 45,
+      "section": "Statistics",
+      "en": "If a price rises from ₹650 in the base year to ₹780 now, its price index number is:",
+      "hi": "यदि किसी वस्तु का मूल्य आधार वर्ष में ₹650 से अब ₹780 हो गया, तो मूल्य सूचकांक है:",
+      "options": {
+        "A": "780",
+        "B": "110",
+        "C": "130",
+        "D": "120"
+      },
+      "answer": "D",
+      "explanation": "Index=(current/base)×100=780/650×100=120."
+    },
+    {
+      "id": 46,
+      "section": "Complex Numbers",
+      "en": "The conjugate of 5 − 6i is:",
+      "hi": "5 − 6i का संयुग्मी है:",
+      "options": {
+        "A": "6 + 5i",
+        "B": "5 + 6i",
+        "C": "−5 − 6i",
+        "D": "5 − 6i"
+      },
+      "answer": "B",
+      "explanation": "Conjugate changes the sign of the imaginary part."
+    },
+    {
+      "id": 47,
+      "section": "Calculus & Differential Equations",
+      "en": "If y = 5x² + 6x, then dy/dx at x = 4 is:",
+      "hi": "यदि y = 5x² + 6x, तो x = 4 पर dy/dx है:",
+      "options": {
+        "A": "52",
+        "B": "40",
+        "C": "46",
+        "D": "41"
+      },
+      "answer": "C",
+      "explanation": "dy/dx=10x+6; at x=4, value=46."
+    },
+    {
+      "id": 48,
+      "section": "Algebra",
+      "en": "The 15th term of the arithmetic progression 6, 11, 16, … is:",
+      "hi": "समान्तर श्रेणी 6, 11, 16, … का 15वाँ पद है:",
+      "options": {
+        "A": "71",
+        "B": "81",
+        "C": "86",
+        "D": "76"
+      },
+      "answer": "D",
+      "explanation": "Tₙ = a + (n−1)d = 6 + 14×5 = 76."
+    },
+    {
+      "id": 49,
+      "section": "Geometry",
+      "en": "Two chords AB and CD intersect internally at P. If PA=3 cm, PB=8 cm and PC=4 cm, then PD is:",
+      "hi": "दो जीवाएँ AB और CD आंतरिक रूप से P पर प्रतिच्छेद करती हैं। यदि PA=3 सेमी, PB=8 सेमी और PC=4 सेमी है, तो PD है:",
+      "options": {
+        "B": "6 cm / 6 सेमी",
+        "A": "5 cm / 5 सेमी",
+        "C": "7 cm / 7 सेमी",
+        "D": "12 cm / 12 सेमी"
+      },
+      "answer": "B",
+      "explanation": "PA·PB=PC·PD ⇒ PD=3×8/4=6 cm."
+    },
+    {
+      "id": 50,
+      "section": "Co-ordinate Geometry",
+      "en": "The eccentricity of the ellipse x²/169 + y²/144 = 1 is:",
+      "hi": "दीर्घवृत्त x²/169 + y²/144 = 1 की उत्केन्द्रता है:",
+      "options": {
+        "A": "5/12",
+        "B": "13/12",
+        "C": "5/13",
+        "D": "12/13"
+      },
+      "answer": "C",
+      "explanation": "c=√(a²−b²)=5; e=c/a=5/13."
+    },
+    {
+      "id": 51,
+      "section": "Co-ordinate Geometry",
+      "en": "The slope of a line perpendicular to y = 5x + 3 is:",
+      "hi": "रेखा y = 5x + 3 के लम्बवत रेखा की ढाल है:",
+      "options": {
+        "A": "−1/5",
+        "B": "1/5",
+        "C": "5",
+        "D": "−5"
+      },
+      "answer": "A",
+      "explanation": "Perpendicular slopes multiply to −1."
+    },
+    {
+      "id": 52,
+      "section": "Algebra",
+      "en": "The sum of the first 4 terms of the GP 4, 8, 16, … is:",
+      "hi": "गुणोत्तर श्रेणी 4, 8, 16, … के प्रथम 4 पदों का योग है:",
+      "options": {
+        "A": "62",
+        "B": "59",
+        "C": "60",
+        "D": "65"
+      },
+      "answer": "C",
+      "explanation": "Sₙ = a(rⁿ−1)/(r−1) = 60."
+    },
+    {
+      "id": 53,
+      "section": "Geometry",
+      "en": "A chord is at a distance 8 cm from the centre of a circle of radius 17 cm. Its length is:",
+      "hi": "17 सेमी त्रिज्या वाले वृत्त के केन्द्र से 8 सेमी दूरी पर स्थित जीवा की लम्बाई है:",
+      "options": {
+        "A": "30 cm / 30 सेमी",
+        "B": "15 cm / 15 सेमी",
+        "C": "32 cm / 32 सेमी",
+        "D": "29 cm / 29 सेमी"
+      },
+      "answer": "A",
+      "explanation": "Half chord=√(17²−8²); chord=30 cm."
+    },
+    {
+      "id": 54,
+      "section": "Calculus & Differential Equations",
+      "en": "∫₀¹ x^5 dx equals:",
+      "hi": "∫₀¹ x^5 dx बराबर है:",
+      "options": {
+        "A": "1",
+        "B": "1/6",
+        "C": "6",
+        "D": "1/5"
+      },
+      "answer": "B",
+      "explanation": "∫₀¹ x^5 dx = 1/(6)."
+    },
+    {
+      "id": 55,
+      "section": "Algebra",
+      "en": "The value of ^11C_3 is:",
+      "hi": "^11C_3 का मान है:",
+      "options": {
+        "A": "990",
+        "B": "55",
+        "C": "165",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "^nC_r = n!/(r!(n−r)!)=165."
+    },
+    {
+      "id": 56,
+      "section": "Dynamics",
+      "en": "A particle starts from rest and acquires velocity 6 m/s in 5 s under uniform acceleration. The acceleration is:",
+      "hi": "एक कण विराम से प्रारम्भ होकर 5 सेकण्ड में 6 मी/से की चाल प्राप्त करता है। त्वरण है:",
+      "options": {
+        "A": "5/6",
+        "B": "6/5",
+        "C": "30",
+        "D": "1"
+      },
+      "answer": "B",
+      "explanation": "v=u+at with u=0 ⇒ a=6/5=6/5 m/s²."
+    },
+    {
+      "id": 57,
+      "section": "Algebra",
+      "en": "The sum of the first 13 terms of the AP 5, 11, 17, … is:",
+      "hi": "समान्तर श्रेणी 5, 11, 17, … के प्रथम 13 पदों का योग है:",
+      "options": {
+        "A": "539",
+        "B": "533",
+        "C": "527",
+        "D": "546"
+      },
+      "answer": "B",
+      "explanation": "S = n/2[2a+(n−1)d] = 13/2[10+12×6] = 533."
+    },
+    {
+      "id": 58,
+      "section": "Co-ordinate Geometry",
+      "en": "The distance between (4, 5) and (7, 5) is:",
+      "hi": "बिन्दुओं (4, 5) और (7, 5) के बीच की दूरी है:",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "Same y-coordinate ⇒ distance = |7−4|=3."
+    },
+    {
+      "id": 59,
+      "section": "Trigonometry",
+      "en": "If sec θ + tan θ = 5, then sec θ − tan θ equals:",
+      "hi": "यदि sec θ + tan θ = 5, तो sec θ − tan θ बराबर है:",
+      "options": {
+        "A": "1/5",
+        "B": "0",
+        "C": "5",
+        "D": "-5"
+      },
+      "answer": "A",
+      "explanation": "(secθ+tanθ)(secθ−tanθ)=1 ⇒ answer=1/5."
+    },
+    {
+      "id": 60,
+      "section": "Calculus & Differential Equations",
+      "en": "The slope of the tangent to y = x² + 5x + 6 at x = 0 is:",
+      "hi": "x = 0 पर वक्र y = x² + 5x + 6 की स्पर्शरेखा की ढाल है:",
+      "options": {
+        "A": "0",
+        "B": "6",
+        "C": "5",
+        "D": "10"
+      },
+      "answer": "C",
+      "explanation": "y'=2x+5; at x=0 slope=5."
+    },
+    {
+      "id": 61,
+      "section": "Algebra",
+      "en": "The value of √(68 + 48√2) is:",
+      "hi": "√(68 + 48√2) का मान है:",
+      "options": {
+        "A": "√68 + √48",
+        "B": "6 + 4√2",
+        "C": "6 − √2",
+        "D": "7 + √2"
+      },
+      "answer": "B",
+      "explanation": "(6+4√2)² = 36+32+48√2 = 68+48√2."
+    },
+    {
+      "id": 62,
+      "section": "Algebra",
+      "en": "The matrix [[x, 12], [5, 6]] is singular when x equals:",
+      "hi": "आव्यूह [[x, 12], [5, 6]] अव्युत्क्रमणीय है जब x बराबर है:",
+      "options": {
+        "A": "11",
+        "B": "6",
+        "C": "5",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "det = x·6 − 12·5=0 ⇒ x=60/6=10."
+    },
+    {
+      "id": 63,
+      "section": "Set Theory & Groups",
+      "en": "If G is a group of order 7, a possible order of a subgroup of G is:",
+      "hi": "यदि G कोटि 7 का समूह है, तो G के उपसमूह की सम्भावित कोटि है:",
+      "options": {
+        "A": "14",
+        "B": "9",
+        "C": "1",
+        "D": "8"
+      },
+      "answer": "C",
+      "explanation": "By Lagrange's theorem a subgroup's order divides 7; the listed divisor is valid."
+    },
+    {
+      "id": 64,
+      "section": "Statics",
+      "en": "A particle is in equilibrium under two perpendicular forces 8 N and 8 N. The resultant force needed to balance them is:",
+      "hi": "एक कण पर 8 N और 8 N के दो लम्बवत बल कार्य कर रहे हैं। सन्तुलन हेतु आवश्यक परिणामी बल है:",
+      "options": {
+        "A": "8√2 N / 8√2 न्यूटन",
+        "B": "16 N / 16 न्यूटन",
+        "C": "8 N / 8 न्यूटन",
+        "D": "8√3 N / 8√3 न्यूटन"
+      },
+      "answer": "A",
+      "explanation": "Resultant=√(P²+Q²)=8√2 N."
+    },
+    {
+      "id": 65,
+      "section": "Vector Analysis",
+      "en": "If |a| = 5, |b| = 1 and a·b = 0, the angle between a and b is:",
+      "hi": "यदि |a| = 5, |b| = 1 तथा a·b = 0, तो a और b के बीच कोण है:",
+      "options": {
+        "A": "90° / 90°",
+        "B": "0° / 0°",
+        "C": "45° / 45°",
+        "D": "60° / 60°"
+      },
+      "answer": "A",
+      "explanation": "a·b=0 for nonzero vectors ⇒ perpendicular."
+    },
+    {
+      "id": 66,
+      "section": "Calculus & Differential Equations",
+      "en": "The area under y = 5 from x = 0 to x = 5 is:",
+      "hi": "x = 0 से x = 5 तक y = 5 के नीचे का क्षेत्रफल है:",
+      "options": {
+        "A": "25",
+        "B": "11",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "A",
+      "explanation": "Area = 5×5=25."
+    },
+    {
+      "id": 67,
+      "section": "Real Analysis",
+      "en": "The limit of (5n + 4)/(6n + 5) as n → ∞ is:",
+      "hi": "n → ∞ पर (5n + 4)/(6n + 5) का सीमा मान है:",
+      "options": {
+        "A": "5/6",
+        "B": "11",
+        "C": "0",
+        "D": "4/5"
+      },
+      "answer": "A",
+      "explanation": "Divide numerator and denominator by n: limit = 5/6=5/6."
+    },
+    {
+      "id": 68,
+      "section": "Probability",
+      "en": "A box contains 6 white balls and 8 black balls. Two balls are drawn without replacement. The probability that the first is white and the second is black is:",
+      "hi": "एक बक्से में 6 सफेद गेंदें और 8 काली गेंदें हैं। बिना प्रतिस्थापन दो गेंदें निकाली जाती हैं। पहली सफेद और दूसरी काली होने की प्रायिकता है:",
+      "options": {
+        "A": "1/2",
+        "B": "8/13",
+        "C": "24/91",
+        "D": "3/7"
+      },
+      "answer": "C",
+      "explanation": "P(first white, second black)=6/14×8/13=24/91."
+    },
+    {
+      "id": 69,
+      "section": "Set Theory & Groups",
+      "en": "In a survey of 48 students, 23 like cricket, 18 like football and 8 like both. How many like at least one game?",
+      "hi": "48 छात्रों के सर्वेक्षण में 23 क्रिकेट, 18 फुटबॉल तथा 8 दोनों खेल पसंद करते हैं। कम से कम एक खेल पसंद करने वालों की संख्या है:",
+      "options": {
+        "A": "15",
+        "B": "32",
+        "C": "33",
+        "D": "41"
+      },
+      "answer": "C",
+      "explanation": "|A∪B|=23+18−8=33."
+    },
+    {
+      "id": 70,
+      "section": "Calculus & Differential Equations",
+      "en": "The general solution of dy/dx = 5 is:",
+      "hi": "अवकल समीकरण dy/dx = 5 का व्यापक हल है:",
+      "options": {
+        "A": "y = 5x + C",
+        "B": "x = 5y + C",
+        "C": "y = x^5 + C",
+        "D": "y = 5 + Cx"
+      },
+      "answer": "A",
+      "explanation": "Integrating dy/dx=5 gives y=5x+C."
+    },
+    {
+      "id": 71,
+      "section": "Trigonometry",
+      "en": "The maximum value of 5 sin θ + 5 cos θ is:",
+      "hi": "5 sin θ + 5 cos θ का अधिकतम मान है:",
+      "options": {
+        "A": "10",
+        "B": "6",
+        "C": "5",
+        "D": "5√2"
+      },
+      "answer": "D",
+      "explanation": "a sinθ+b cosθ has amplitude √(a²+b²)=5√2."
+    },
+    {
+      "id": 72,
+      "section": "Real Analysis",
+      "en": "At x = 0, the function f(x)=|x| is:",
+      "hi": "x = 0 पर फलन f(x)=|x| क्या है?",
+      "options": {
+        "D": "continuous but not differentiable",
+        "A": "discontinuous",
+        "B": "differentiable",
+        "C": "unbounded"
+      },
+      "answer": "D",
+      "explanation": "|x| is continuous at 0, but its left and right derivatives differ."
+    },
+    {
+      "id": 73,
+      "section": "Algebra",
+      "en": "If x − 4 is a factor of x³ + 5x² + 6x + c, then c equals:",
+      "hi": "यदि x − 4, बहुपद x³ + 5x² + 6x + c का गुणनखण्ड है, तो c बराबर है:",
+      "options": {
+        "A": "5",
+        "B": "-168",
+        "C": "168",
+        "D": "6"
+      },
+      "answer": "B",
+      "explanation": "Put x=4: 4³+5·4²+6·4+c=0 ⇒ c=-168."
+    },
+    {
+      "id": 74,
+      "section": "Complex Numbers",
+      "en": "The argument of the positive real number 5 is:",
+      "hi": "धनात्मक वास्तविक संख्या 5 का कोणांक (argument) है:",
+      "options": {
+        "A": "0 / 0",
+        "B": "−π/2 / −π/2",
+        "C": "π/2 / π/2",
+        "D": "π / π"
+      },
+      "answer": "A",
+      "explanation": "A positive real number lies on the positive real axis, so arg z=0."
+    },
+    {
+      "id": 75,
+      "section": "Complex Numbers",
+      "en": "(5 + 6i)² equals:",
+      "hi": "(5 + 6i)² बराबर है:",
+      "options": {
+        "A": "-11",
+        "B": "25+36i",
+        "C": "25+60i",
+        "D": "-11 + 60i"
+      },
+      "answer": "D",
+      "explanation": "(a+bi)²=(a²−b²)+2abi=-11 + 60i."
+    },
+    {
+      "id": 76,
+      "section": "Set Theory & Groups",
+      "en": "In (Z_7, +), the inverse of the element 1 is:",
+      "hi": "समूह (Z_7, +) में अवयव 1 का प्रतिलोम है:",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "6",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": "1 + (6) ≡ 0 (mod 7), so the inverse of 1 is 6."
+    },
+    {
+      "id": 77,
+      "section": "Algebra",
+      "en": "If α and β are roots of x² − 11x + 30 = 0, then α² + β² equals:",
+      "hi": "यदि α और β समीकरण x² − 11x + 30 = 0 के मूल हैं, तो α² + β² बराबर है:",
+      "options": {
+        "A": "121",
+        "B": "61",
+        "C": "60",
+        "D": "181"
+      },
+      "answer": "B",
+      "explanation": "α²+β²=(α+β)²−2αβ=11²−2×30=61."
+    },
+    {
+      "id": 78,
+      "section": "Algebra",
+      "en": "If f(x) = 5x² − 4x + 7, then f(4) equals:",
+      "hi": "यदि f(x) = 5x² − 4x + 7, तो f(4) बराबर है:",
+      "options": {
+        "A": "75",
+        "B": "103",
+        "C": "71",
+        "D": "70"
+      },
+      "answer": "C",
+      "explanation": "f(4)=5·4²−4·4+7=71."
+    },
+    {
+      "id": 79,
+      "section": "Complex Numbers",
+      "en": "The value of i^14 is:",
+      "hi": "i^14 का मान है:",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "−i",
+        "D": "i"
+      },
+      "answer": "B",
+      "explanation": "i^14=(i²)^n=(−1)^n=-1."
+    },
+    {
+      "id": 80,
+      "section": "Statics",
+      "en": "The coefficient of friction is 2/5 and the normal reaction is 50 N. The limiting friction is:",
+      "hi": "घर्षण गुणांक 2/5 तथा अभिलम्ब प्रतिक्रिया 50 N है। सीमान्त घर्षण है:",
+      "options": {
+        "A": "10 N / 10 न्यूटन",
+        "B": "20 N / 20 न्यूटन",
+        "C": "40 N / 40 न्यूटन",
+        "D": "2/5 N / 2/5 न्यूटन"
+      },
+      "answer": "B",
+      "explanation": "Fmax=μN=2/5×50=20 N."
+    },
+    {
+      "id": 81,
+      "section": "Commercial Mathematics",
+      "en": "An article marked ₹1500 is sold at 13% discount. If GST is 12% on the discounted price, the final price is:",
+      "hi": "₹1500 अंकित वस्तु 13% बट्टे पर बेची जाती है। यदि बट्टे के बाद मूल्य पर 12% GST लगे, तो अन्तिम मूल्य है:",
+      "options": {
+        "A": "₹1461.60",
+        "B": "₹1680",
+        "C": "₹1305",
+        "D": "₹1617"
+      },
+      "answer": "A",
+      "explanation": "Net price = ₹1305; GST = ₹156.60; final = ₹1461.60."
+    },
+    {
+      "id": 82,
+      "section": "Co-ordinate Geometry",
+      "en": "The angle between the x-axis and the line y = 5x + 6 is θ. Then tan θ equals:",
+      "hi": "x-अक्ष तथा रेखा y = 5x + 6 के बीच कोण θ है। तो tan θ बराबर है:",
+      "options": {
+        "A": "-5",
+        "B": "6",
+        "C": "1/5",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "For y=mx+c, tan θ=m."
+    },
+    {
+      "id": 83,
+      "section": "Geometry",
+      "en": "The angles of a triangle are in the ratio 5:6:7. The largest angle is:",
+      "hi": "एक त्रिभुज के कोण 5:6:7 के अनुपात में हैं। सबसे बड़ा कोण है:",
+      "options": {
+        "A": "50° / 50°",
+        "B": "70° / 70°",
+        "C": "60° / 60°",
+        "D": "80° / 80°"
+      },
+      "answer": "B",
+      "explanation": "Largest share 7/18 of 180° = 70°."
+    },
+    {
+      "id": 84,
+      "section": "Trigonometry",
+      "en": "From a point 150 m from the foot of a tower, the angle of elevation of its top is 45°. The height of the tower is:",
+      "hi": "एक मीनार के पाद से 150 मीटर दूर स्थित बिन्दु पर शिखर का उन्नयन कोण 45° है। मीनार की ऊँचाई है:",
+      "options": {
+        "A": "150/√3 m / 150/√3 मीटर",
+        "B": "150√3 m / 150√3 मीटर",
+        "C": "2150 m / 2150 मीटर",
+        "D": "150 m / 150 मीटर"
+      },
+      "answer": "D",
+      "explanation": "tan45°=height/150=1 ⇒ height=150 m."
+    },
+    {
+      "id": 85,
+      "section": "Calculus & Differential Equations",
+      "en": "The order of the differential equation d²y/dx² + 5 dy/dx + y = 0 is:",
+      "hi": "अवकल समीकरण d²y/dx² + 5 dy/dx + y = 0 की कोटि है:",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "1",
+        "D": "3"
+      },
+      "answer": "B",
+      "explanation": "The highest derivative is d²y/dx², so order = 2."
+    },
+    {
+      "id": 86,
+      "section": "Algebra",
+      "en": "The sum of the roots of x² − 12x + 35 = 0 is:",
+      "hi": "समीकरण x² − 12x + 35 = 0 के मूलों का योग है:",
+      "options": {
+        "A": "-12",
+        "B": "11",
+        "C": "12",
+        "D": "35"
+      },
+      "answer": "C",
+      "explanation": "For ax²+bx+c=0, sum = −b/a = 12."
+    },
+    {
+      "id": 87,
+      "section": "Probability",
+      "en": "A bag contains 6 red and 7 blue balls. One ball is drawn at random. The probability of a red ball is:",
+      "hi": "एक थैले में 6 लाल और 7 नीली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। लाल गेंद की प्रायिकता है:",
+      "options": {
+        "A": "6/7",
+        "B": "1/13",
+        "C": "7/13",
+        "D": "6/13"
+      },
+      "answer": "D",
+      "explanation": "P(red)=6/(6+7)=6/13."
+    },
+    {
+      "id": 88,
+      "section": "Trigonometry",
+      "en": "The principal value of sin⁻¹(sin(π/5)) is:",
+      "hi": "sin⁻¹(sin(π/5)) का मुख्य मान है:",
+      "options": {
+        "A": "π",
+        "B": "π/6",
+        "C": "π/5",
+        "D": "π − π/5"
+      },
+      "answer": "C",
+      "explanation": "π/5 lies in [−π/2, π/2] for n≥2."
+    },
+    {
+      "id": 89,
+      "section": "Calculus & Differential Equations",
+      "en": "The derivative of x^6 is:",
+      "hi": "x^6 का अवकलज है:",
+      "options": {
+        "A": "5x^6",
+        "B": "x^6/6",
+        "C": "x^5",
+        "D": "6x^5"
+      },
+      "answer": "D",
+      "explanation": "d(xⁿ)/dx = n x^(n−1)."
+    },
+    {
+      "id": 90,
+      "section": "Algebra",
+      "en": "The determinant |5 2 3; 0 6 4; 0 0 7| equals:",
+      "hi": "सारणिक |5 2 3; 0 6 4; 0 0 7| का मान है:",
+      "options": {
+        "A": "37",
+        "B": "18",
+        "C": "211",
+        "D": "210"
+      },
+      "answer": "D",
+      "explanation": "Upper-triangular determinant = product of diagonal entries = 210."
+    },
+    {
+      "id": 91,
+      "section": "Algebra",
+      "en": "The value of ^10P_3 is:",
+      "hi": "^10P_3 का मान है:",
+      "options": {
+        "A": "360",
+        "B": "504",
+        "C": "720",
+        "D": "120"
+      },
+      "answer": "C",
+      "explanation": "^nP_r = n!/(n−r)! = 10×9×8=720."
+    },
+    {
+      "id": 92,
+      "section": "Set Theory & Groups",
+      "en": "In the group (Z_6, +), the identity element is:",
+      "hi": "समूह (Z_6, +) में तत्समक अवयव है:",
+      "options": {
+        "A": "-1",
+        "B": "6",
+        "C": "1",
+        "D": "0"
+      },
+      "answer": "D",
+      "explanation": "For addition modulo 6, 0 is the identity."
+    },
+    {
+      "id": 93,
+      "section": "Trigonometry",
+      "en": "If tan θ = 5, then sin²θ equals:",
+      "hi": "यदि tan θ = 5, तो sin²θ बराबर है:",
+      "options": {
+        "A": "25/26",
+        "B": "26/25",
+        "C": "1/26",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "sin²θ=tan²θ/(1+tan²θ)=25/26."
+    },
+    {
+      "id": 94,
+      "section": "Vector Analysis",
+      "en": "The area of the parallelogram with adjacent sides (5,0,0) and (0,6,0) is:",
+      "hi": "आसन्न भुजाएँ (5,0,0) तथा (0,6,0) वाले समान्तर चतुर्भुज का क्षेत्रफल है:",
+      "options": {
+        "A": "60",
+        "B": "30",
+        "C": "15",
+        "D": "11"
+      },
+      "answer": "B",
+      "explanation": "Area = |a×b| = 5×6=30."
+    },
+    {
+      "id": 95,
+      "section": "Vector Analysis",
+      "en": "A unit vector in the direction of (6, 0, 0) is:",
+      "hi": "(6, 0, 0) की दिशा में इकाई सदिश है:",
+      "options": {
+        "A": "(0, 6, 0)",
+        "B": "(1, 0, 0)",
+        "C": "(6, 0, 0)",
+        "D": "(1/6, 0, 0)"
+      },
+      "answer": "B",
+      "explanation": "Positive x-direction gives î=(1,0,0)."
+    },
+    {
+      "id": 96,
+      "section": "Set Theory & Groups",
+      "en": "In a survey of 48 students (23 cricket, 18 football, 8 both), how many like neither game?",
+      "hi": "एक 48 छात्रों के सर्वेक्षण (23 क्रिकेट, 18 फुटबॉल, 8 दोनों) में कितने छात्र कोई खेल पसंद नहीं करते?",
+      "options": {
+        "A": "7",
+        "B": "16",
+        "C": "14",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "Neither = U−|A∪B| = 48−33=15."
+    },
+    {
+      "id": 97,
+      "section": "Real Analysis",
+      "en": "For f(x)=x² on [0,5], the value c guaranteed by the Mean Value Theorem is:",
+      "hi": "[0,5] पर f(x)=x² के लिए माध्यमान प्रमेय द्वारा प्राप्त c का मान है:",
+      "options": {
+        "A": "5/3",
+        "B": "0",
+        "C": "5",
+        "D": "5/2"
+      },
+      "answer": "D",
+      "explanation": "f'(c)=(5²−0)/5=5; 2c=5 ⇒ c=5/2."
+    },
+    {
+      "id": 98,
+      "section": "Vector Analysis",
+      "en": "If a = (5, 6, 0) and b = (1, 0, 0), then a·b equals:",
+      "hi": "यदि a = (5, 6, 0) तथा b = (1, 0, 0), तो a·b बराबर है:",
+      "options": {
+        "A": "6",
+        "B": "7",
+        "C": "11",
+        "D": "5"
+      },
+      "answer": "D",
+      "explanation": "Dot product = 5×1+6×0+0=5."
+    },
+    {
+      "id": 99,
+      "section": "Trigonometry",
+      "en": "The period of sin(5x) is:",
+      "hi": "sin(5x) का आवर्तकाल है:",
+      "options": {
+        "A": "2π",
+        "B": "2π·5",
+        "C": "π/5",
+        "D": "2π/5"
+      },
+      "answer": "D",
+      "explanation": "Period = 2π/|5|."
+    },
+    {
+      "id": 100,
+      "section": "Co-ordinate Geometry",
+      "en": "The distance of the point (5, 6) from the x-axis is:",
+      "hi": "बिन्दु (5, 6) की x-अक्ष से दूरी है:",
+      "options": {
+        "A": "5",
+        "B": "11",
+        "C": "6",
+        "D": "0"
+      },
+      "answer": "C",
+      "explanation": "Distance from x-axis is |y|=6."
+    },
+    {
+      "id": 101,
+      "section": "Co-ordinate Geometry",
+      "en": "The latus rectum of y² = 20x is:",
+      "hi": "परवलय y² = 20x का लंब-नाभि (latus rectum) है:",
+      "options": {
+        "A": "40",
+        "B": "10",
+        "C": "5",
+        "D": "20"
+      },
+      "answer": "D",
+      "explanation": "Length of latus rectum = 4a."
+    },
+    {
+      "id": 102,
+      "section": "Real Analysis",
+      "en": "If f(x)=x² for x&lt;5 and f(x)=kx−1 for x≥5, f is continuous at x=5 when k equals:",
+      "hi": "यदि x&lt;5 के लिए f(x)=x² तथा x≥5 के लिए f(x)=kx−1 है, तो x=5 पर f सतत होगा जब k बराबर है:",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "5",
+        "D": "26/5"
+      },
+      "answer": "D",
+      "explanation": "Need 25=k·5−1 ⇒ k=(25+1)/5."
+    },
+    {
+      "id": 103,
+      "section": "Complex Numbers",
+      "en": "The modulus of 5 + 6i is:",
+      "hi": "5 + 6i का मापांक है:",
+      "options": {
+        "A": "√61",
+        "B": "61",
+        "C": "11",
+        "D": "30"
+      },
+      "answer": "A",
+      "explanation": "|a+bi|=√(5²+6²)=√61=√61."
+    },
+    {
+      "id": 104,
+      "section": "Set Theory & Groups",
+      "en": "How many subsets does a set containing 8 elements have?",
+      "hi": "8 अवयवों वाले समुच्चय के कितने उपसमुच्चय होते हैं?",
+      "options": {
+        "A": "64",
+        "B": "16",
+        "C": "256",
+        "D": "255"
+      },
+      "answer": "C",
+      "explanation": "A set with 8 elements has 2^8=256 subsets."
+    },
+    {
+      "id": 105,
+      "section": "Calculus & Differential Equations",
+      "en": "∫₀^6 (5x + 6) dx equals:",
+      "hi": "∫₀^6 (5x + 6) dx बराबर है:",
+      "options": {
+        "A": "66",
+        "B": "126/1",
+        "C": "90/1",
+        "D": "108/1"
+      },
+      "answer": "B",
+      "explanation": "Integral = 5x²/2+6x |₀^6 = 126/1."
+    },
+    {
+      "id": 106,
+      "section": "Algebra",
+      "en": "If 5x + 4y = 41 and x − y = 1, then x equals:",
+      "hi": "यदि 5x + 4y = 41 तथा x − y = 1, तो x बराबर है:",
+      "options": {
+        "A": "4",
+        "B": "-5",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "From x=y+1: 5(y+1)+4y=41 ⇒ y=4, x=5."
+    },
+    {
+      "id": 107,
+      "section": "Real Analysis",
+      "en": "The sequence aₙ = 1/n^5 converges to:",
+      "hi": "अनुक्रम aₙ = 1/n^5 अभिसरित होता है:",
+      "options": {
+        "A": "∞",
+        "B": "1",
+        "C": "0",
+        "D": "5"
+      },
+      "answer": "C",
+      "explanation": "For p&gt;0, 1/n^p → 0."
+    },
+    {
+      "id": 108,
+      "section": "Dynamics",
+      "en": "A particle is projected vertically upward at 50 m/s (g = 10 m/s²). Its time of flight is:",
+      "hi": "एक कण को 50 मी/से की चाल से ऊध्र्वाधर ऊपर प्रक्षेपित किया जाता है (g = 10 मी/से²)। उड़ान काल है:",
+      "options": {
+        "A": "11 s / 11 सेकण्ड",
+        "B": "10 s / 10 सेकण्ड",
+        "C": "5 s / 5 सेकण्ड",
+        "D": "50 s / 50 सेकण्ड"
+      },
+      "answer": "B",
+      "explanation": "T=2u/g=2×50/10=10 s."
+    },
+    {
+      "id": 109,
+      "section": "Real Analysis",
+      "en": "lim(n→∞) (5n² + n)/(6n² + 1) equals:",
+      "hi": "lim(n→∞) (5n² + n)/(6n² + 1) बराबर है:",
+      "options": {
+        "A": "∞",
+        "B": "1/1",
+        "C": "0",
+        "D": "5/6"
+      },
+      "answer": "D",
+      "explanation": "Leading terms dominate, so the limit is 5/6."
+    },
+    {
+      "id": 110,
+      "section": "Statics",
+      "en": "A uniform rod AB of length 2 m and weight 7 N is supported at its midpoint. The reaction at the support is:",
+      "hi": "2 मीटर लम्बी और 7 N भार की एक समरूप छड़ AB उसके मध्यबिन्दु पर टिकी है। आधार पर प्रतिक्रिया है:",
+      "options": {
+        "A": "7 N / 7 न्यूटन",
+        "B": "3.5 N / 3.5 न्यूटन",
+        "C": "0 N / 0 न्यूटन",
+        "D": "27 N / 27 न्यूटन"
+      },
+      "answer": "A",
+      "explanation": "At equilibrium, upward reaction equals total weight 7 N."
+    },
+    {
+      "id": 111,
+      "section": "Statics",
+      "en": "A force of 7 N acts perpendicular to a lever at a distance 5 m from the pivot. Its moment about the pivot is:",
+      "hi": "5 मीटर दूरी पर एक हिंज से लम्बवत 7 N बल कार्य करता है। हिंज के सापेक्ष आघूर्ण है:",
+      "options": {
+        "A": "12 N·m / 12 न्यूटन·मीटर",
+        "B": "35 N·m / 35 न्यूटन·मीटर",
+        "C": "17 N·m / 17 न्यूटन·मीटर",
+        "D": "7 N·m"
+      },
+      "answer": "B",
+      "explanation": "Moment = F×d = 7×5=35 N·m."
+    },
+    {
+      "id": 112,
+      "section": "Calculus & Differential Equations",
+      "en": "The minimum value of f(x) = (x − 5)² + 25 is:",
+      "hi": "f(x) = (x − 5)² + 25 का न्यूनतम मान है:",
+      "options": {
+        "A": "4",
+        "B": "0",
+        "C": "25",
+        "D": "30"
+      },
+      "answer": "C",
+      "explanation": "(x−5)²≥0, so minimum=25 at x=5."
+    },
+    {
+      "id": 113,
+      "section": "Algebra",
+      "en": "When 5x² + 4x + 6 is divided by x − 4, the remainder is:",
+      "hi": "जब 5x² + 4x + 6 को x − 4 से भाग दिया जाता है, तो शेषफल है:",
+      "options": {
+        "A": "102",
+        "B": "98",
+        "C": "97",
+        "D": "103"
+      },
+      "answer": "A",
+      "explanation": "Remainder = f(4) = 5·4²+4·4+6=102."
+    },
+    {
+      "id": 114,
+      "section": "Co-ordinate Geometry",
+      "en": "A right circular cylinder of radius 3 with its axis along the x-axis has equation:",
+      "hi": "त्रिज्या 3 और x-अक्ष के साथ अक्ष वाले लम्बवृत्तीय बेलन का समीकरण है:",
+      "options": {
+        "C": "y² + z² = 9",
+        "A": "x² + y² = 9",
+        "B": "x² + z² = 9",
+        "D": "x² + y² + z² = 9"
+      },
+      "answer": "C",
+      "explanation": "Distance from the x-axis is √(y²+z²)."
+    },
+    {
+      "id": 115,
+      "section": "Dynamics",
+      "en": "A projectile launched at 45° with speed 50 m/s has horizontal range (g = 10 m/s²):",
+      "hi": "50 मी/से की चाल से 45° पर प्रक्षेपित कण की क्षैतिज परास (g = 10 मी/से²) है:",
+      "options": {
+        "A": "250 m / 250 मीटर",
+        "B": "125 m / 125 मीटर",
+        "C": "260 m / 260 मीटर",
+        "D": "55 m / 55 मीटर"
+      },
+      "answer": "A",
+      "explanation": "R=u²sin90°/g=50²/10=250 m."
+    },
+    {
+      "id": 116,
+      "section": "Statistics",
+      "en": "The median of 13, 16, 19, 22, 25 is:",
+      "hi": "13, 16, 19, 22, 25 की माध्यिका है:",
+      "options": {
+        "A": "19",
+        "B": "13",
+        "C": "22",
+        "D": "16"
+      },
+      "answer": "A",
+      "explanation": "Ordered middle (third) value is 19."
+    },
+    {
+      "id": 117,
+      "section": "Co-ordinate Geometry",
+      "en": "The focus of the parabola y² = 20x is:",
+      "hi": "परवलय y² = 20x का नाभि है:",
+      "options": {
+        "A": "(5, 5)",
+        "B": "(0, 5)",
+        "C": "(20, 0)",
+        "D": "(5, 0)"
+      },
+      "answer": "D",
+      "explanation": "For y²=4ax, focus=(a,0)."
+    },
+    {
+      "id": 118,
+      "section": "Real Analysis",
+      "en": "The supremum of the set {x ∈ R : x &lt; 5} is:",
+      "hi": "समुच्चय {x ∈ R : x &lt; 5} का सुप्रीमम है:",
+      "options": {
+        "A": "5",
+        "B": "does not exist / अस्तित्व में नहीं",
+        "C": "6",
+        "D": "4"
+      },
+      "answer": "A",
+      "explanation": "The least upper bound of (−∞,5) is 5, though it is not in the set."
+    },
+    {
+      "id": 119,
+      "section": "Algebra",
+      "en": "If A = [[5, 4], [6, 7]], then det(A⁻¹) equals:",
+      "hi": "यदि A = [[5, 4], [6, 7]], तो det(A⁻¹) बराबर है:",
+      "options": {
+        "A": "12",
+        "B": "-1/11",
+        "C": "1/11",
+        "D": "11"
+      },
+      "answer": "C",
+      "explanation": "det(A⁻¹)=1/det(A)=1/11."
+    },
+    {
+      "id": 120,
+      "section": "Set Theory & Groups",
+      "en": "In a group G, if a has order 5, then a^5 equals:",
+      "hi": "समूह G में यदि a की कोटि 5 है, तो a^5 बराबर है:",
+      "options": {
+        "A": "a / a",
+        "B": "0 / 0",
+        "C": "e (identity) / तत्समक",
+        "D": "a² / a²"
+      },
+      "answer": "C",
+      "explanation": "By definition of order, a^5=e."
+    }
+  ]
+}

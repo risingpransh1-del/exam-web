@@ -1,0 +1,1690 @@
+{
+  "id": "tgt-maths-full-04",
+  "title": "UP TGT Maths — Complete Model Paper 04 (Advt. 07/2026 — TGT Pattern)",
+  "subject": "General Studies + Mathematics (Subject Code 07)",
+  "marksPerCorrect": 3,
+  "negativePerWrong": 1,
+  "durationMinutes": 120,
+  "questions": [
+    {
+      "id": 1,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "Under the Public Examinations (Prevention of Unfair Means) Amendment Bill, 2026, imprisonment for persons using unfair means was enhanced to:",
+      "hi": "लोक परीक्षा (अनुचित साधनों की रोकथाम) संशोधन विधेयक, 2026 में अनुचित साधन प्रयोग करने वाले व्यक्ति के लिए कारावास कितना बढ़ाया गया?",
+      "options": {
+        "D": "5 to 10 years",
+        "A": "3 to 5 years",
+        "B": "7 to 14 years",
+        "C": "10 to 14 years"
+      },
+      "answer": "D",
+      "explanation": "PIB release of 29 July 2026 states the enhanced imprisonment range as five to ten years."
+    },
+    {
+      "id": 2,
+      "section": "General Knowledge — History & National Movement",
+      "en": "Gautam Buddha attained Mahaparinirvana at:",
+      "hi": "गौतम बुद्ध को महापरिनिर्वाण कहाँ प्राप्त हुआ?",
+      "options": {
+        "A": "Bodh Gaya",
+        "B": "Sarnath",
+        "C": "Rajgir",
+        "D": "Kushinagar"
+      },
+      "answer": "D",
+      "explanation": "Kushinagar (UP) is the place of Buddha's Mahaparinirvana."
+    },
+    {
+      "id": 3,
+      "section": "General Knowledge — History & National Movement",
+      "en": "Alexander invaded India and defeated Porus on the banks of the river Jhelum in:",
+      "hi": "सिकन्दर ने भारत पर आक्रमण कर झेलम नदी के किनारे पोरस को कब पराजित किया?",
+      "options": {
+        "A": "326 BCE",
+        "B": "1191 CE",
+        "C": "261 BCE",
+        "D": "1526 CE"
+      },
+      "answer": "A",
+      "explanation": "The Battle of Hydaspes (Jhelum) was fought in 326 BCE."
+    },
+    {
+      "id": 4,
+      "section": "General Knowledge — History & National Movement",
+      "en": "Akbar propagated the syncretic creed 'Din-i-Ilahi' in:",
+      "hi": "अकबर ने समन्वयवादी मत 'दीन-ए-इलाही' कब प्रचारित किया?",
+      "options": {
+        "A": "1576",
+        "B": "1556",
+        "C": "1605",
+        "D": "1582"
+      },
+      "answer": "D",
+      "explanation": "Din-i-Ilahi was proclaimed in 1582."
+    },
+    {
+      "id": 5,
+      "section": "General Knowledge — History & National Movement",
+      "en": "The Subsidiary Alliance system was introduced by:",
+      "hi": "सहायक सन्धि (Subsidiary Alliance) प्रणाली किसने लागू की?",
+      "options": {
+        "A": "Lord Clive",
+        "B": "Lord Wellesley",
+        "C": "Lord Canning",
+        "D": "Lord Dalhousie"
+      },
+      "answer": "B",
+      "explanation": "Wellesley used it to bring Indian states under British control."
+    },
+    {
+      "id": 6,
+      "section": "General Knowledge — History & National Movement",
+      "en": "Mahatma Gandhi's first satyagraha in India was at:",
+      "hi": "भारत में महात्मा गांधी का प्रथम सत्याग्रह कहाँ हुआ था?",
+      "options": {
+        "A": "Kheda",
+        "B": "Champaran",
+        "C": "Ahmedabad",
+        "D": "Bardoli"
+      },
+      "answer": "B",
+      "explanation": "Champaran (Bihar), 1917, against indigo planters."
+    },
+    {
+      "id": 7,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "Green Energy Corridor Phase-III, approved in September 2026, targets evacuation of how much renewable energy?",
+      "hi": "सितम्बर 2026 में स्वीकृत ग्रीन एनर्जी कॉरीडोर चरण-III कितनी नवीकरणीय ऊर्जा के निकासी का लक्ष्य रखता है?",
+      "options": {
+        "D": "135 GW",
+        "A": "100 GW",
+        "B": "500 GW",
+        "C": "50 GW"
+      },
+      "answer": "D",
+      "explanation": "PIB reporting gives the evacuation target as 135 GW, along with 50 GWh BESS."
+    },
+    {
+      "id": 8,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Protection of life and personal liberty is guaranteed by which Article?",
+      "hi": "जीवन तथा व्यक्तिगत स्वतंत्रता का संरक्षण किस अनुच्छेद द्वारा दिया गया है?",
+      "options": {
+        "A": "Article 19",
+        "B": "Article 22",
+        "C": "Article 21",
+        "D": "Article 20"
+      },
+      "answer": "C",
+      "explanation": "Article 21: no person shall be deprived of life or personal liberty except by procedure established by law."
+    },
+    {
+      "id": 9,
+      "section": "General Knowledge — Polity & Education",
+      "en": "The Comptroller and Auditor-General of India is provided for under Article:",
+      "hi": "भारत के नियंत्रक एवं महालेखा परीक्षक का प्रावधान किस अनुच्छेद में है?",
+      "options": {
+        "A": "148",
+        "B": "315",
+        "C": "324",
+        "D": "76"
+      },
+      "answer": "A",
+      "explanation": "Articles 148–151 deal with the CAG."
+    },
+    {
+      "id": 10,
+      "section": "General Knowledge — Polity & Education",
+      "en": "The Right against Exploitation is contained in Articles:",
+      "hi": "शोषण के विरुद्ध अधिकार किन अनुच्छेदों में समाहित है?",
+      "options": {
+        "A": "29 and 30",
+        "B": "25 and 26",
+        "C": "23 and 24",
+        "D": "21 and 22"
+      },
+      "answer": "C",
+      "explanation": "Article 23 prohibits traffic in humans and forced labour; Article 24 prohibits child labour."
+    },
+    {
+      "id": 11,
+      "section": "General Knowledge — Polity & Education",
+      "en": "The Kothari Commission (1964–66) is famous for the report titled:",
+      "hi": "कोठारी आयोग (1964–66) किस शीर्षक की रिपोर्ट के लिए प्रसिद्ध है?",
+      "options": {
+        "A": "Learning: The Treasure Within / शिक्षा: भीतर का ख़ज़ाना",
+        "B": "The School and Society / विद्यालय और समाज",
+        "C": "Learning to Be / सीखना है",
+        "D": "Education and National Development / शिक्षा और राष्ट्रीय विकास"
+      },
+      "answer": "D",
+      "explanation": "Its report 'Education and National Development' shaped the 10+2+3 structure."
+    },
+    {
+      "id": 12,
+      "section": "General Knowledge — Polity & Education",
+      "en": "Navodaya Vidyalayas were started following which education policy?",
+      "hi": "नवोदय विद्यालय किस शिक्षा नीति के बाद शुरू हुए?",
+      "options": {
+        "A": "National Policy on Education 1986",
+        "B": "NCF 2005",
+        "C": "NEP 2020",
+        "D": "NPE 1968"
+      },
+      "answer": "A",
+      "explanation": "The NPE 1986 proposed Jawahar Navodaya Vidyalayas for talented rural children."
+    },
+    {
+      "id": 13,
+      "section": "General Knowledge — Economy",
+      "en": "The Planning Commission of India was set up in:",
+      "hi": "भारत की योजना आयोग की स्थापना कब हुई?",
+      "options": {
+        "A": "1947",
+        "B": "1950",
+        "C": "1951",
+        "D": "1955"
+      },
+      "answer": "B",
+      "explanation": "Set up by a Cabinet resolution on 15 March 1950."
+    },
+    {
+      "id": 14,
+      "section": "General Knowledge — Economy",
+      "en": "The Second Five-Year Plan focused on industries and was based on the model of:",
+      "hi": "द्वितीय पंचवर्षीय योजना उद्योगों पर केन्द्रित थी तथा किसके मॉडल पर आधारित थी?",
+      "options": {
+        "A": "P. C. Mahalanobis",
+        "B": "Amartya Sen",
+        "C": "Dadabhai Naoroji",
+        "D": "Harrod–Domar"
+      },
+      "answer": "A",
+      "explanation": "The Mahalanobis model guided the Second Plan (1956–61)."
+    },
+    {
+      "id": 15,
+      "section": "General Knowledge — Economy",
+      "en": "The GST Council is a constitutional body under Article:",
+      "hi": "जीएसटी परिषद किस अनुच्छेद के अन्तर्गत एक संवैधानिक निकाय है?",
+      "options": {
+        "A": "279A",
+        "B": "293",
+        "C": "280",
+        "D": "266"
+      },
+      "answer": "A",
+      "explanation": "Article 279A was inserted by the 101st Amendment."
+    },
+    {
+      "id": 16,
+      "section": "General Knowledge — Economy",
+      "en": "Cash Reserve Ratio (CRR) is the fraction of deposits that banks must keep:",
+      "hi": "नकद आरक्षित अनुपात (CRR) जमाओं का वह अंश है जिसे बैंकों को रखना होता है:",
+      "options": {
+        "A": "With themselves in their vaults / अपने तिजोरियों में",
+        "B": "With the RBI in cash form / RBI के पास नकद रूप में",
+        "C": "As government securities / सरकारी प्रतिभूतियों के रूप में",
+        "D": "With the World Bank / विश्व बैंक के पास"
+      },
+      "answer": "B",
+      "explanation": "CRR is cash maintained with the RBI; SLR is kept as liquid assets with the bank itself."
+    },
+    {
+      "id": 17,
+      "section": "General Knowledge — Economy",
+      "en": "The White Revolution (Operation Flood) in India is associated with:",
+      "hi": "भारत में श्वेत क्रान्ति (ऑपरेशन फ़्लड) किससे सम्बन्धित है?",
+      "options": {
+        "A": "Verghese Kurien",
+        "B": "C. Subramaniam",
+        "C": "Norman Borlaug",
+        "D": "M. S. Swaminathan"
+      },
+      "answer": "A",
+      "explanation": "Dr. V. Kurien, the 'Milkman of India', led Operation Flood."
+    },
+    {
+      "id": 18,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The longest river flowing within India is:",
+      "hi": "भारत के भीतर बहने वाली सबसे लम्बी नदी है:",
+      "options": {
+        "A": "Yamuna",
+        "B": "Godavari",
+        "C": "Brahmaputra",
+        "D": "Ganga"
+      },
+      "answer": "D",
+      "explanation": "The Ganga (about 2,525 km within India) is the longest."
+    },
+    {
+      "id": 19,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Sundarbans, the largest delta in the world, is formed by the rivers:",
+      "hi": "विश्व का सबसे बड़ा डेल्टा सुन्दरबन किन नदियों द्वारा बना है?",
+      "options": {
+        "A": "Godavari and Krishna / गोदावरी और कृष्णा",
+        "B": "Narmada and Tapi / नर्मदा और ताप्ती",
+        "C": "Indus and Sutlej / सिन्धु और सतलज",
+        "D": "Ganga and Brahmaputra / गंगा और ब्रह्मपुत्र"
+      },
+      "answer": "D",
+      "explanation": "The Ganga–Brahmaputra delta (Sundarbans) is the world's largest."
+    },
+    {
+      "id": 20,
+      "section": "General Knowledge — Geography & Population",
+      "en": "The Sardar Sarovar dam is built on the river:",
+      "hi": "सरदार सरोवर बाँध किस नदी पर बना है?",
+      "options": {
+        "A": "Sabarmati",
+        "B": "Narmada",
+        "C": "Tapi",
+        "D": "Mahi"
+      },
+      "answer": "B",
+      "explanation": "Sardar Sarovar is on the Narmada in Gujarat."
+    },
+    {
+      "id": 21,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Jharia, famous for coal mining, is located in:",
+      "hi": "कोयला खनन के लिए प्रसिद्ध झरिया कहाँ स्थित है?",
+      "options": {
+        "A": "Jharkhand",
+        "B": "Odisha",
+        "C": "West Bengal",
+        "D": "Chhattisgarh"
+      },
+      "answer": "A",
+      "explanation": "Jharia (Dhanbad district, Jharkhand) is a major coalfield."
+    },
+    {
+      "id": 22,
+      "section": "General Knowledge — Geography & Population",
+      "en": "Indira Point, the southernmost point of India, is located in:",
+      "hi": "भारत का दक्षिणतम बिन्दु इन्दिरा पॉइंट कहाँ स्थित है?",
+      "options": {
+        "A": "Andaman",
+        "B": "Lakshadweep",
+        "C": "Kanyakumari",
+        "D": "Great Nicobar"
+      },
+      "answer": "D",
+      "explanation": "Indira Point is in Great Nicobar (Andaman & Nicobar Islands)."
+    },
+    {
+      "id": 23,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "Nitrogen constitutes about what percentage of the Earth's atmosphere?",
+      "hi": "पृथ्वी के वायुमण्डल में नाइट्रोजन लगभग कितने प्रतिशत है?",
+      "options": {
+        "A": "50%",
+        "B": "78%",
+        "C": "93%",
+        "D": "21%"
+      },
+      "answer": "B",
+      "explanation": "Nitrogen ≈ 78%, oxygen ≈ 21%."
+    },
+    {
+      "id": 24,
+      "section": "General Knowledge — Current Affairs, Personalities & Sports",
+      "en": "In June 2026, which State/UT became the 36th to implement Ayushman Bharat PM-JAY?",
+      "hi": "जून 2026 में कौन-सा राज्य/केन्द्रशासित प्रदेश आयुष्मान भारत PM-JAY लागू करने वाला 36वाँ बना?",
+      "options": {
+        "B": "West Bengal",
+        "A": "Telangana",
+        "C": "Punjab",
+        "D": "Odisha"
+      },
+      "answer": "B",
+      "explanation": "PIB release of 8 June 2026 says West Bengal became the 36th State/UT to implement AB PM-JAY."
+    },
+    {
+      "id": 25,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "The main function of red blood cells is to:",
+      "hi": "लाल रक्त कणिकाओं का मुख्य कार्य है:",
+      "options": {
+        "A": "Help in blood clotting / रक्त का थक्का जमाने में सहायता",
+        "B": "Fight infections / संक्रमण से लड़ना",
+        "C": "Carry oxygen to body tissues / शरीर के ऊतकों तक ऑक्सीजन पहुँचाना",
+        "D": "Produce antibodies / प्रतिरक्षी बनाना"
+      },
+      "answer": "C",
+      "explanation": "Haemoglobin in RBCs transports oxygen."
+    },
+    {
+      "id": 26,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "The rabies vaccine was developed by:",
+      "hi": "रेबीज़ का टीका किसने विकसित किया?",
+      "options": {
+        "A": "Jonas Salk",
+        "B": "Edward Jenner",
+        "C": "Alexander Fleming",
+        "D": "Louis Pasteur"
+      },
+      "answer": "D",
+      "explanation": "Pasteur developed the rabies vaccine in 1885 (Jenner: smallpox)."
+    },
+    {
+      "id": 27,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "The SI unit of force is:",
+      "hi": "बल का SI मात्रक है:",
+      "options": {
+        "A": "Joule",
+        "B": "Newton",
+        "C": "Watt",
+        "D": "Pascal"
+      },
+      "answer": "B",
+      "explanation": "1 newton = 1 kg·m/s²; joule (energy), pascal (pressure), watt (power)."
+    },
+    {
+      "id": 28,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "Bluetooth technology is used for:",
+      "hi": "ब्लूटूथ तकनीक का उपयोग होता है:",
+      "options": {
+        "A": "Short-range wireless communication between devices / युक्तियों के बीच अल्प-परास वायरलेस संचार हेतु",
+        "B": "Storing data permanently / आँकड़े स्थायी रूप से सुरक्षित रखने हेतु",
+        "C": "Long-distance satellite communication / दूर-परास उपग्रह संचार हेतु",
+        "D": "Printing only / केवल छपाई हेतु"
+      },
+      "answer": "A",
+      "explanation": "Bluetooth links devices over short distances (about 10 m)."
+    },
+    {
+      "id": 29,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "Which of the following is a spreadsheet software?",
+      "hi": "निम्नलिखित में से कौन-सा स्प्रेडशीट (सारणी-सॉफ़्टवेयर) है?",
+      "options": {
+        "A": "MS PowerPoint",
+        "B": "MS Word",
+        "C": "MS Paint",
+        "D": "MS Excel"
+      },
+      "answer": "D",
+      "explanation": "Excel is used for tabular data, formulas and charts."
+    },
+    {
+      "id": 30,
+      "section": "General Knowledge — Science, Health & ICT",
+      "en": "PM eVIDYA, launched in 2020, aims at:",
+      "hi": "2020 में शुरू की गई PM ई-विद्या (PM eVIDYA) का उद्देश्य है:",
+      "options": {
+        "A": "Digital and online education including 'one class, one TV channel' / डिजिटल व ऑनलाइन शिक्षा सहित 'एक कक्षा, एक टीवी चैनल'",
+        "B": "Sports training / खेल प्रशिक्षण",
+        "C": "Agricultural marketing / कृषि विपणन",
+        "D": "Rural banking / ग्रामीण बैंकिंग"
+      },
+      "answer": "A",
+      "explanation": "PM eVIDYA unifies digital/online/on-air education efforts, including DTH TV channels for classes."
+    },
+    {
+      "id": 31,
+      "section": "Commercial Mathematics",
+      "en": "A mobile phone marked at ₹18,000 is sold at a discount of 20%. If GST of 18% is charged on the discounted price, the final amount paid by the customer is:",
+      "hi": "₹18,000 अंकित मूल्य वाला एक मोबाइल फ़ोन 20% बट्टे पर बेचा जाता है। यदि बट्टे वाले मूल्य पर 18% GST लगाया जाता है, तो ग्राहक द्वारा चुकाई गई अन्तिम राशि है:",
+      "options": {
+        "A": "₹17,000",
+        "B": "₹17,280",
+        "C": "₹16,992",
+        "D": "₹16,632"
+      },
+      "answer": "C",
+      "explanation": "Discounted price = 14400; GST = 2592 ⇒ 14400 × 1.18 = ₹16,992."
+    },
+    {
+      "id": 32,
+      "section": "Commercial Mathematics",
+      "en": "A can complete a work in 15 days and B in 10 days. They work on alternate days, starting with A. The work will be completed in:",
+      "hi": "A किसी कार्य को 15 दिन में तथा B 10 दिन में पूरा कर सकता है। वे एकान्तर दिनों में कार्य करते हैं, A से प्रारम्भ करके। कार्य पूरा होगा:",
+      "options": {
+        "A": "11 days / 11 दिन",
+        "B": "12½ days / 12½ दिन",
+        "C": "11⅓ days / 11⅓ दिन",
+        "D": "12 days / 12 दिन"
+      },
+      "answer": "D",
+      "explanation": "In 10 days: 5/15 + 5/10 = 5/6; day 11 (A): +1/15 = 9/10; B finishes the last 1/10 in 1 day ⇒ 12 days."
+    },
+    {
+      "id": 33,
+      "section": "Commercial Mathematics",
+      "en": "A train 150 m long crosses a bridge 300 m long in 30 seconds. The speed of the train is:",
+      "hi": "150 मीटर लम्बी एक रेलगाड़ी 300 मीटर लम्बे पुल को 30 सेकण्ड में पार करती है। रेलगाड़ी की चाल है:",
+      "options": {
+        "A": "50 km/h",
+        "B": "54 km/h",
+        "C": "45 km/h",
+        "D": "60 km/h"
+      },
+      "answer": "B",
+      "explanation": "Speed = (150 + 300)/30 = 15 m/s = 15 × 18/5 = 54 km/h."
+    },
+    {
+      "id": 34,
+      "section": "Statistics",
+      "en": "The marks of six students are 8, 12, 16, 24, 30 and 32. The median of these marks is:",
+      "hi": "छह छात्रों के प्राप्तांक 8, 12, 16, 24, 30 तथा 32 हैं। इन प्राप्तांकों की माध्यिका है:",
+      "options": {
+        "A": "20",
+        "B": "19",
+        "C": "24",
+        "D": "16"
+      },
+      "answer": "A",
+      "explanation": "Median = average of 3rd and 4th values = (16 + 24)/2 = 20."
+    },
+    {
+      "id": 35,
+      "section": "Statistics",
+      "en": "Consider the following statements about measures of dispersion:\nI. Range is the simplest measure of dispersion.\nII. Standard deviation is based on all the observations.\nIII. Variance can be negative.\nWhich of the statements is/are correct?",
+      "hi": "विक्षेपण की मापों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. परास (range) विक्षेपण की सरलतम माप है।\nII. मानक विचलन सभी प्रेक्षणों पर आधारित होता है।\nIII. प्रसरण ऋणात्मक हो सकता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: variance is a sum of squares, hence never negative."
+    },
+    {
+      "id": 36,
+      "section": "Statistics",
+      "en": "A district with a population of 5 lakh recorded 10,000 births and 4,000 deaths in a year. The natural growth rate of the district (per thousand) is:",
+      "hi": "5 लाख जनसंख्या वाले एक ज़िले में एक वर्ष में 10,000 जन्म तथा 4,000 मृत्युएँ हुईं। ज़िले की प्राकृतिक वृद्धि दर (प्रति हज़ार) है:",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "20",
+        "D": "28"
+      },
+      "answer": "A",
+      "explanation": "CBR = 20, CDR = 8 ⇒ natural growth rate = 20 − 8 = 12 per thousand."
+    },
+    {
+      "id": 37,
+      "section": "Probability",
+      "en": "A bag contains 4 white, 5 black and 6 red balls. Two balls are drawn at random. The probability that one is white and the other is red is:",
+      "hi": "एक थैले में 4 सफ़ेद, 5 काली तथा 6 लाल गेंदें हैं। यादृच्छया दो गेंदें निकाली जाती हैं। एक सफ़ेद तथा एक लाल होने की प्रायिकता है:",
+      "options": {
+        "A": "4/35",
+        "B": "4/21",
+        "C": "8/35",
+        "D": "2/15"
+      },
+      "answer": "C",
+      "explanation": "⁴C₁ × ⁶C₁/¹⁵C₂ = 24/105 = 8/35."
+    },
+    {
+      "id": 38,
+      "section": "Probability",
+      "en": "Consider the following statements:\nI. For any event A, 0 ≤ P(A) ≤ 1.\nII. P(∅) = 0.\nIII. P(A) + P(A′) = 1.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. किसी घटना A के लिए 0 ≤ P(A) ≤ 1।\nII. P(∅) = 0।\nIII. P(A) + P(A′) = 1।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "II and III only / केवल II और III",
+        "C": "I and III only / केवल I और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "A",
+      "explanation": "All three are axioms/basic properties of probability."
+    },
+    {
+      "id": 39,
+      "section": "Probability",
+      "en": "A die is rolled twice. Given that the first roll shows 4, the probability that the sum of the two rolls is 9 is:",
+      "hi": "एक पासा दो बार फेंका जाता है। यह दिया है कि पहली फेंक में 4 आया, तो दोनों फेंकों का योग 9 होने की प्रायिकता है:",
+      "options": {
+        "A": "1/9",
+        "B": "5/36",
+        "C": "1/6",
+        "D": "1/12"
+      },
+      "answer": "C",
+      "explanation": "Second roll must be 5 ⇒ probability 1/6 (the first roll is fixed)."
+    },
+    {
+      "id": 40,
+      "section": "Algebra",
+      "en": "Consider the following statements:\nI. √2 × √8 = 4.\nII. √2 + √8 = √10.\nIII. (√3)⁴ = 9.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. √2 × √8 = 4।\nII. √2 + √8 = √10।\nIII. (√3)⁴ = 9।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I and III only / केवल I और III",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "I: √16 = 4 ✓; II: √2 + 2√2 = 3√2 ≠ √10 ✗; III: 9 ✓."
+    },
+    {
+      "id": 41,
+      "section": "Algebra",
+      "en": "The polynomials (x + 2)²(x − 1) and (x + 2)(x − 1)² are given. Their LCM is:",
+      "hi": "बहुपद (x + 2)²(x − 1) तथा (x + 2)(x − 1)² दिए गए हैं। उनका लघुत्तम समापवर्त्य (LCM) है:",
+      "options": {
+        "A": "(x + 2)²(x − 1)²",
+        "B": "(x + 2)(x − 1)²",
+        "C": "(x + 2)(x − 1)",
+        "D": "(x + 2)²(x − 1)"
+      },
+      "answer": "A",
+      "explanation": "LCM takes the highest power of each factor."
+    },
+    {
+      "id": 42,
+      "section": "Commercial Mathematics",
+      "en": "Two pipes together can fill a tank in 6 hours. One of the pipes alone takes 5 hours more than the other. The slower pipe alone fills the tank in:",
+      "hi": "दो पाइप मिलकर एक टंकी 6 घंटे में भर सकते हैं। उनमें से एक पाइप अकेला दूसरे से 5 घंटे अधिक समय लेता है। धीमा पाइप अकेला टंकी कितने घंटे में भरेगा?",
+      "options": {
+        "A": "12 hours / 12 घंटे",
+        "B": "15 hours / 15 घंटे",
+        "C": "10 hours / 10 घंटे",
+        "D": "20 hours / 20 घंटे"
+      },
+      "answer": "B",
+      "explanation": "1/x + 1/(x + 5) = 1/6 ⇒ x² − 7x − 30 = 0 ⇒ x = 10, slower = 15 hours."
+    },
+    {
+      "id": 43,
+      "section": "Algebra",
+      "en": "For matrices A and B of the same order, consider the statements:\nI. (AB)ᵀ = BᵀAᵀ.\nII. (A + B)² = A² + 2AB + B² always.\nIII. A + B = B + A.\nWhich of the statements is/are correct?",
+      "hi": "समान कोटि के आव्यूहों A और B के लिए कथनों पर विचार कीजिए:\nI. (AB)ᵀ = BᵀAᵀ।\nII. (A + B)² = A² + 2AB + B² सदैव।\nIII. A + B = B + A।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "II and III only / केवल II और III",
+        "D": "I and III only / केवल I और III"
+      },
+      "answer": "D",
+      "explanation": "II fails since AB ≠ BA in general: (A + B)² = A² + AB + BA + B²."
+    },
+    {
+      "id": 44,
+      "section": "Co-ordinate Geometry",
+      "en": "The points (1, 1), (4, 5) and (7, 9) are:",
+      "hi": "बिन्दु (1, 1), (4, 5) तथा (7, 9) हैं:",
+      "options": {
+        "A": "Collinear / संरेख",
+        "B": "Non-collinear / असंरेख",
+        "C": "Vertices of an equilateral triangle / समबाहु त्रिभुज के शीर्ष",
+        "D": "Vertices of a right triangle / समकोण त्रिभुज के शीर्ष"
+      },
+      "answer": "A",
+      "explanation": "Area = ½|1(5 − 9) + 4(9 − 1) + 7(1 − 5)| = ½|−4 + 32 − 28| = 0 ⇒ collinear."
+    },
+    {
+      "id": 45,
+      "section": "Algebra",
+      "en": "The sum of the first 15 odd natural numbers is:",
+      "hi": "प्रथम 15 विषम प्राकृत संख्याओं का योग है:",
+      "options": {
+        "A": "210",
+        "B": "240",
+        "C": "225",
+        "D": "255"
+      },
+      "answer": "C",
+      "explanation": "Sum of first n odd numbers = n² = 15² = 225."
+    },
+    {
+      "id": 46,
+      "section": "Algebra",
+      "en": "Consider the following statements:\nI. 2, 4, 8, 16 is a GP with common ratio 2.\nII. The sum of the infinite GP 4 + 2 + 1 + … is 8.\nIII. 1, 4, 9, 16 are in GP.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 2, 4, 8, 16 सार्व अनुपात 2 वाली गुणोत्तर श्रेणी है।\nII. अनन्त गुणोत्तर श्रेणी 4 + 2 + 1 + … का योग 8 है।\nIII. 1, 4, 9, 16 गुणोत्तर श्रेणी में हैं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I and III only / केवल I और III",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "A",
+      "explanation": "III is false: 1, 4, 9, 16 are perfect squares, not a GP."
+    },
+    {
+      "id": 47,
+      "section": "Algebra",
+      "en": "A lock's code consists of 2 distinct letters chosen from A to Z followed by 2 distinct digits chosen from 0 to 9. The number of possible codes is:",
+      "hi": "एक ताले का कोड A से Z तक से चुने गए 2 भिन्न अक्षरों और उसके बाद 0 से 9 तक से चुने गए 2 भिन्न अंकों से बना है। सम्भावित कोडों की संख्या है:",
+      "options": {
+        "A": "46800",
+        "B": "58500",
+        "C": "5850",
+        "D": "65000"
+      },
+      "answer": "B",
+      "explanation": "26 × 25 × 10 × 9 = 58500."
+    },
+    {
+      "id": 48,
+      "section": "Algebra",
+      "en": "In the expansion of (2 + x)⁸, the coefficient of x³ is:",
+      "hi": "(2 + x)⁸ के प्रसार में x³ का गुणांक है:",
+      "options": {
+        "A": "1792",
+        "B": "896",
+        "C": "56",
+        "D": "3584"
+      },
+      "answer": "A",
+      "explanation": "⁸C₃ × 2⁵ = 56 × 32 = 1792."
+    },
+    {
+      "id": 49,
+      "section": "Algebra",
+      "en": "Consider the statements about logarithms:\nI. log(mn) = log m + log n.\nII. log(m/n) = log m − log n.\nIII. log(m + n) = log m + log n.\nWhich of the statements is/are correct?",
+      "hi": "लघुगणकों के बारे में कथनों पर विचार कीजिए:\nI. log(mn) = log m + log n।\nII. log(m/n) = log m − log n।\nIII. log(m + n) = log m + log n।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I, II and III / I, II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I and III only / केवल I और III"
+      },
+      "answer": "C",
+      "explanation": "III is false: there is no such rule for the log of a sum."
+    },
+    {
+      "id": 50,
+      "section": "Algebra",
+      "en": "₹1,200 is divided among A, B and C in the ratio 2 : 3 : 5. The share of C is:",
+      "hi": "₹1,200 को A, B और C में 2 : 3 : 5 के अनुपात में बाँटा जाता है। C का हिस्सा है:",
+      "options": {
+        "A": "₹240",
+        "B": "₹600",
+        "C": "₹500",
+        "D": "₹360"
+      },
+      "answer": "B",
+      "explanation": "C's share = (5/10) × 1200 = ₹600."
+    },
+    {
+      "id": 51,
+      "section": "Algebra",
+      "en": "The unit digit of 7¹⁰⁰ is:",
+      "hi": "7¹⁰⁰ का इकाई अंक है:",
+      "options": {
+        "A": "3",
+        "B": "9",
+        "C": "1",
+        "D": "7"
+      },
+      "answer": "C",
+      "explanation": "Unit digits of 7ⁿ cycle as 7, 9, 3, 1; 100 ≡ 0 (mod 4) ⇒ unit digit 1."
+    },
+    {
+      "id": 52,
+      "section": "Algebra",
+      "en": "For the cubic equation x³ + px² + qx + r = 0 with roots α, β, γ, consider the statements:\nI. α + β + γ = −p.\nII. αβ + βγ + γα = q.\nIII. αβγ = r.\nWhich of the statements is/are correct?",
+      "hi": "मूल α, β, γ वाले घन समीकरण x³ + px² + qx + r = 0 के लिए कथनों पर विचार कीजिए:\nI. α + β + γ = −p।\nII. αβ + βγ + γα = q।\nIII. αβγ = r।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "I and III only / केवल I और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "III is false: αβγ = −r."
+    },
+    {
+      "id": 53,
+      "section": "Algebra",
+      "en": "If one root of the equation x² − 7x + k = 0 is 4, then k equals:",
+      "hi": "यदि समीकरण x² − 7x + k = 0 का एक मूल 4 है, तो k बराबर है:",
+      "options": {
+        "A": "28",
+        "B": "7",
+        "C": "12",
+        "D": "3"
+      },
+      "answer": "C",
+      "explanation": "Other root = 7 − 4 = 3 ⇒ k = 4 × 3 = 12."
+    },
+    {
+      "id": 54,
+      "section": "Algebra",
+      "en": "A bookshelf is to display 4 different mathematics books and 3 different physics books such that all mathematics books remain together. The number of possible arrangements is:",
+      "hi": "एक किताबों की अलमारी में 4 भिन्न गणित की पुस्तकें और 3 भिन्न भौतिकी की पुस्तकें इस प्रकार रखनी हैं कि सभी गणित की पुस्तकें एक साथ रहें। सम्भावित क्रमों की संख्या है:",
+      "options": {
+        "A": "288",
+        "B": "144",
+        "C": "576",
+        "D": "5040"
+      },
+      "answer": "C",
+      "explanation": "Treat the 4 maths books as one block: 4! × 4! = 576."
+    },
+    {
+      "id": 55,
+      "section": "Algebra",
+      "en": "Consider the statements about the binomial theorem:\nI. The number of terms in the expansion of (1 + x)ⁿ is n + 1.\nII. ⁿCᵣ = ⁿC₍ₙ₋ᵣ₎.\nIII. Binomial coefficients of terms equidistant from the beginning and the end are unequal.\nWhich of the statements is/are correct?",
+      "hi": "द्विपद प्रमेय के बारे में कथनों पर विचार कीजिए:\nI. (1 + x)ⁿ के प्रसार में पदों की संख्या n + 1 है।\nII. ⁿCᵣ = ⁿC₍ₙ₋ᵣ₎।\nIII. प्रारम्भ तथा अन्त से समान दूरी पर स्थित पदों के द्विपद गुणांक असमान होते हैं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I, II and III / I, II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "II and III only / केवल II और III"
+      },
+      "answer": "C",
+      "explanation": "III is false: those coefficients are equal."
+    },
+    {
+      "id": 56,
+      "section": "Algebra",
+      "en": "In a class of 60 students, 35 like mathematics, 30 like physics and 15 like both. The number of students who like neither subject is:",
+      "hi": "60 छात्रों की एक कक्षा में 35 गणित पसन्द करते हैं, 30 भौतिकी पसन्द करते हैं तथा 15 दोनों पसन्द करते हैं। जिन छात्रों को कोई विषय पसन्द नहीं, उनकी संख्या है:",
+      "options": {
+        "A": "5",
+        "B": "20",
+        "C": "15",
+        "D": "10"
+      },
+      "answer": "D",
+      "explanation": "n(M ∪ P) = 35 + 30 − 15 = 50 ⇒ neither = 60 − 50 = 10."
+    },
+    {
+      "id": 57,
+      "section": "Algebra",
+      "en": "In chemistry, pH is defined as pH = −log₁₀[H⁺], where [H⁺] is the hydrogen ion concentration. If [H⁺] = 10⁻⁵, then the pH of the solution is:",
+      "hi": "रसायन में pH = −log₁₀[H⁺] परिभाषित है, जहाँ [H⁺] हाइड्रोजन आयन सान्द्रता है। यदि [H⁺] = 10⁻⁵ है, तो विलयन का pH है:",
+      "options": {
+        "A": "−5",
+        "B": "10⁻⁵",
+        "C": "5",
+        "D": "1/5"
+      },
+      "answer": "C",
+      "explanation": "pH = −log₁₀(10⁻⁵) = 5."
+    },
+    {
+      "id": 58,
+      "section": "Algebra",
+      "en": "A two-digit number is such that the product of its digits is 12, and the number formed by reversing the digits exceeds the original number by 9. The original number is:",
+      "hi": "एक द्विअंकीय संख्या ऐसी है कि उसके अंकों का गुणनफल 12 है, तथा अंकों को उलटकर बनी संख्या मूल संख्या से 9 अधिक है। मूल संख्या है:",
+      "options": {
+        "A": "26",
+        "B": "34",
+        "C": "62",
+        "D": "43"
+      },
+      "answer": "B",
+      "explanation": "Digits a, b: ab = 12 and (10b + a) − (10a + b) = 9 ⇒ b − a = 1 ⇒ (a, b) = (3, 4) ⇒ 34."
+    },
+    {
+      "id": 59,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements about groups:\nI. The group operation is associative.\nII. Every group is commutative.\nIII. The identity element is unique.\nWhich of the statements is/are correct?",
+      "hi": "समूहों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. समूह संक्रिया साहचर्य होती है।\nII. प्रत्येक समूह क्रमविनिमेय होता है।\nIII. तत्समक अवयव अद्वितीय होता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I and II only / केवल I और II",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "A",
+      "explanation": "II is false: commutative groups are only a special class (abelian groups)."
+    },
+    {
+      "id": 60,
+      "section": "Set Theory & Groups",
+      "en": "In the group (Z₈, +₈), the order of the element 6 is:",
+      "hi": "समूह (Z₈, +₈) में अवयव 6 की कोटि है:",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "2",
+        "D": "8"
+      },
+      "answer": "A",
+      "explanation": "Order = 8/gcd(6, 8) = 8/2 = 4."
+    },
+    {
+      "id": 61,
+      "section": "Set Theory & Groups",
+      "en": "The number of generators of the cyclic group (Z₈, +₈) is:",
+      "hi": "चक्रीय समूह (Z₈, +₈) के जनकों की संख्या है:",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "2"
+      },
+      "answer": "A",
+      "explanation": "Generators are 1, 3, 5, 7 ⇒ φ(8) = 4."
+    },
+    {
+      "id": 62,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements about homomorphisms:\nI. A group homomorphism maps the identity to the identity.\nII. The image of a subgroup under a homomorphism is a subgroup.\nIII. Every homomorphism is one-one.\nWhich of the statements is/are correct?",
+      "hi": "समाकारिताओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. समूह समाकारिता तत्समक को तत्समक पर ले जाती है।\nII. समाकारिता के अधीन उपसमूह की प्रतिबिम्ब एक उपसमूह होता है।\nIII. प्रत्येक समाकारिता एकैकी होती है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I, II and III / I, II और III",
+        "C": "I and III only / केवल I और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: e.g. the trivial homomorphism maps everything to the identity."
+    },
+    {
+      "id": 63,
+      "section": "Set Theory & Groups",
+      "en": "If f(x) = x² and g(x) = x + 1 are functions on ℝ, then (f∘g)(2) equals:",
+      "hi": "यदि f(x) = x² तथा g(x) = x + 1, ℝ पर फलन हैं, तो (f∘g)(2) बराबर है:",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "6",
+        "D": "8"
+      },
+      "answer": "B",
+      "explanation": "(f∘g)(2) = f(3) = 9. [(g∘f)(2) = 5 is the swapped composition.]"
+    },
+    {
+      "id": 64,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements based on Peano's postulates:\nI. 1 is a natural number.\nII. Every natural number has a successor.\nIII. The set of natural numbers is finite.\nWhich of the statements is/are correct?",
+      "hi": "पियानो अभिगृहीतों पर आधारित निम्नलिखित कथनों पर विचार कीजिए:\nI. 1 एक प्राकृत संख्या है।\nII. प्रत्येक प्राकृत संख्या का अनुवर्ती (successor) होता है।\nIII. प्राकृत संख्याओं का समुच्चय परिमित है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "II and III only / केवल II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "III is false: ℕ is infinite."
+    },
+    {
+      "id": 65,
+      "section": "Set Theory & Groups",
+      "en": "In the group (Z₆, +₆), the coset of the element 1 with respect to the subgroup {0, 3} is:",
+      "hi": "समूह (Z₆, +₆) में उपसमूह {0, 3} के सापेक्ष अवयव 1 का सहसमुच्चय है:",
+      "options": {
+        "A": "{1, 3}",
+        "B": "{0, 1}",
+        "C": "{1, 4}",
+        "D": "{1, 2}"
+      },
+      "answer": "C",
+      "explanation": "1 + {0, 3} = {1, 4}."
+    },
+    {
+      "id": 66,
+      "section": "Set Theory & Groups",
+      "en": "Consider the following statements:\nI. The converse of Lagrange's theorem holds for every finite group.\nII. If G is a finite group and a ∈ G, then the order of a divides |G|.\nIII. Every group of prime order is cyclic.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. लैग्रान्ज प्रमेय का विलोम प्रत्येक परिमित समूह के लिए सत्य है।\nII. यदि G परिमित समूह है तथा a ∈ G, तो a की कोटि |G| को विभाजित करती है।\nIII. अभाज्य कोटि का प्रत्येक समूह चक्रीय होता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I and II only / केवल I और II",
+        "C": "I, II and III / I, II और III",
+        "D": "II and III only / केवल II और III"
+      },
+      "answer": "D",
+      "explanation": "I is false: A₄ (order 12) has no subgroup of order 6, though 6 divides 12."
+    },
+    {
+      "id": 67,
+      "section": "Real Analysis",
+      "en": "Consider the following statements:\nI. lim (x → 0) sin x/x = 1.\nII. lim (x → 0) (1 + x)^(1/x) = e.\nIII. lim (x → ∞) 1/x = ∞.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. lim (x → 0) sin x/x = 1।\nII. lim (x → 0) (1 + x)^(1/x) = e।\nIII. lim (x → ∞) 1/x = ∞।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "II and III only / केवल II और III"
+      },
+      "answer": "A",
+      "explanation": "III is false: 1/x → 0 as x → ∞."
+    },
+    {
+      "id": 68,
+      "section": "Real Analysis",
+      "en": "A sequence is given by aₙ = n/(n + 1). The sequence is monotone increasing and converges to:",
+      "hi": "अनुक्रम aₙ = n/(n + 1) दिया गया है। यह अनुक्रम एकदिष्ट वर्धित है तथा अभिसरित होता है:",
+      "options": {
+        "A": "It does not converge / यह अभिसरित नहीं होता",
+        "B": "0",
+        "C": "1",
+        "D": "∞"
+      },
+      "answer": "C",
+      "explanation": "aₙ = 1 − 1/(n + 1) → 1; a monotone bounded sequence converges."
+    },
+    {
+      "id": 69,
+      "section": "Real Analysis",
+      "en": "Consider the following statements:\nI. The closed interval [0, 1] is a closed set in ℝ.\nII. The open interval (0, 1) is an open set in ℝ.\nIII. The closed interval [0, 1] is an open set in ℝ.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. संवृत अन्तराल [0, 1], ℝ में एक संवृत समुच्चय है।\nII. विवृत अन्तराल (0, 1), ℝ में एक विवृत समुच्चय है।\nIII. संवृत अन्तराल [0, 1], ℝ में एक विवृत समुच्चय है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: 0 and 1 are not interior points of [0, 1]."
+    },
+    {
+      "id": 70,
+      "section": "Real Analysis",
+      "en": "The function f(x) = kx for x ≤ 2 and f(x) = 3x − 2 for x &gt; 2 is continuous at x = 2. The value of k is:",
+      "hi": "फलन f(x) = kx (x ≤ 2 के लिए) तथा f(x) = 3x − 2 (x &gt; 2 के लिए), x = 2 पर सतत है। k का मान है:",
+      "options": {
+        "A": "3",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      },
+      "answer": "C",
+      "explanation": "Continuity: 2k = 3 × 2 − 2 = 4 ⇒ k = 2."
+    },
+    {
+      "id": 71,
+      "section": "Real Analysis",
+      "en": "Consider the following statements about Rolle's theorem:\nI. It requires f(a) = f(b).\nII. It requires f to be continuous on [a, b] and differentiable on (a, b).\nIII. It guarantees a unique c in (a, b) with f′(c) = 0.\nWhich of the statements is/are correct?",
+      "hi": "रोले प्रमेय के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इसमें f(a) = f(b) आवश्यक है।\nII. इसमें f का [a, b] पर सतत तथा (a, b) पर अवकलनीय होना आवश्यक है।\nIII. यह (a, b) में अद्वितीय c, जिसके लिए f′(c) = 0 हो, की प्रत्याभूति देता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "II and III only / केवल II और III"
+      },
+      "answer": "A",
+      "explanation": "III is false: c need not be unique (e.g. f(x) = sin x on [0, 2π])."
+    },
+    {
+      "id": 72,
+      "section": "Real Analysis",
+      "en": "The set of limit points (derived set) of the open interval (0, 1) in ℝ is:",
+      "hi": "ℝ में विवृत अन्तराल (0, 1) के सीमा बिन्दुओं (ब्युत्पन्न समुच्चय) का समुच्चय है:",
+      "options": {
+        "A": "[0, 1]",
+        "B": "(0, 1)",
+        "C": "{0, 1}",
+        "D": "∅"
+      },
+      "answer": "A",
+      "explanation": "Every point of [0, 1] is a limit point of (0, 1)."
+    },
+    {
+      "id": 73,
+      "section": "Real Analysis",
+      "en": "Consider the following statements about Cauchy sequences:\nI. Every convergent sequence of real numbers is a Cauchy sequence.\nII. Every Cauchy sequence is bounded.\nIII. A Cauchy sequence of rational numbers need not converge to a rational number.\nWhich of the statements is/are correct?",
+      "hi": "कोशी अनुक्रमों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. वास्तविक संख्याओं का प्रत्येक अभिसारी अनुक्रम कोशी अनुक्रम होता है।\nII. प्रत्येक कोशी अनुक्रम परिबद्ध होता है।\nIII. परिमेय संख्याओं का कोशी अनुक्रम परिमेय संख्या पर अभिसरित होना ज़रूरी नहीं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "I and III only / केवल I और III",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "D",
+      "explanation": "All true — III is why ℚ is incomplete (e.g. the sequence for √2)."
+    },
+    {
+      "id": 74,
+      "section": "Real Analysis",
+      "en": "By the Bolzano–Weierstrass theorem, every bounded infinite subset of ℝ has:",
+      "hi": "बोल्ज़ानो–वायरस्ट्रास प्रमेय के अनुसार, ℝ का प्रत्येक परिबद्ध अपरिमित उपसमुच्चय रखता है:",
+      "options": {
+        "A": "At least one limit point in ℝ / ℝ में कम से कम एक सीमा बिन्दु",
+        "B": "Exactly one limit point / ठीक एक सीमा बिन्दु",
+        "C": "All its points as limit points / अपने सभी बिन्दु सीमा बिन्दु के रूप में",
+        "D": "No limit point / कोई सीमा बिन्दु नहीं"
+      },
+      "answer": "A",
+      "explanation": "Every bounded infinite set has at least one accumulation point."
+    },
+    {
+      "id": 75,
+      "section": "Trigonometry",
+      "en": "A vertical pole casts a shadow √3 times its own length. The angle of elevation of the sun is:",
+      "hi": "एक ऊर्ध्वाधर खम्भा अपनी लम्बाई की √3 गुना लम्बी छाया डालता है। सूर्य का उन्नयन कोण है:",
+      "options": {
+        "A": "90°",
+        "B": "30°",
+        "C": "60°",
+        "D": "45°"
+      },
+      "answer": "B",
+      "explanation": "tan θ = h/(√3h) = 1/√3 ⇒ θ = 30°."
+    },
+    {
+      "id": 76,
+      "section": "Trigonometry",
+      "en": "Consider the following statements:\nI. sin 0° = 0.\nII. cos 60° = 1/2.\nIII. tan 45° = 1/√2.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. sin 0° = 0।\nII. cos 60° = 1/2।\nIII. tan 45° = 1/√2।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "II and III only / केवल II और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: tan 45° = 1."
+    },
+    {
+      "id": 77,
+      "section": "Trigonometry",
+      "en": "In triangle ABC, A = 45°, B = 60° and a = √6. By the sine rule, the side b equals:",
+      "hi": "त्रिभुज ABC में A = 45°, B = 60° तथा a = √6 है। ज्या नियम द्वारा भुजा b बराबर है:",
+      "options": {
+        "A": "√6",
+        "B": "3",
+        "C": "2√3",
+        "D": "2"
+      },
+      "answer": "B",
+      "explanation": "b = a sin B/sin A = √6 × (√3/2)/(1/√2) = √6 × √6/2 = 3."
+    },
+    {
+      "id": 78,
+      "section": "Trigonometry",
+      "en": "Consider the following statements:\nI. sin 3θ = 3 sin θ − 4 sin³θ.\nII. cos 2θ = 1 − 2 sin²θ.\nIII. tan 2θ = 2 tan θ/(1 − tan²θ).\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. sin 3θ = 3 sin θ − 4 sin³θ।\nII. cos 2θ = 1 − 2 sin²θ।\nIII. tan 2θ = 2 tan θ/(1 − tan²θ)।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "I, II and III / I, II और III",
+        "D": "I and III only / केवल I और III"
+      },
+      "answer": "C",
+      "explanation": "All three are standard multiple-angle formulas."
+    },
+    {
+      "id": 79,
+      "section": "Trigonometry",
+      "en": "Two vertical poles of heights 6 m and 11 m stand on a horizontal plane. If the distance between their feet is 12 m, the distance between their tops is:",
+      "hi": "क्षैतिज समतल पर 6 मीटर तथा 11 मीटर ऊँचाई के दो ऊर्ध्वाधर खम्भे खड़े हैं। यदि उनके तलों के बीच की दूरी 12 मीटर है, तो उनके शिखरों के बीच की दूरी है:",
+      "options": {
+        "A": "17 m / 17 मीटर",
+        "B": "13 m / 13 मीटर",
+        "C": "15 m / 15 मीटर",
+        "D": "12 m / 12 मीटर"
+      },
+      "answer": "B",
+      "explanation": "√(12² + 5²) = √169 = 13 m."
+    },
+    {
+      "id": 80,
+      "section": "Trigonometry",
+      "en": "Consider the following statements about the solution of triangles:\nI. a/sin A = b/sin B (sine rule).\nII. a² = b² + c² − 2bc cos A (cosine rule).\nIII. Area of the triangle = ½ ab sin C.\nWhich of the statements is/are correct?",
+      "hi": "त्रिभुज के हल के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. a/sin A = b/sin B (ज्या नियम)।\nII. a² = b² + c² − 2bc cos A (कोज्या नियम)।\nIII. त्रिभुज का क्षेत्रफल = ½ ab sin C।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "C",
+      "explanation": "All three are standard triangle formulas."
+    },
+    {
+      "id": 81,
+      "section": "Complex Numbers",
+      "en": "If z = (3 + 4i)(3 − 4i), then |z| equals:",
+      "hi": "यदि z = (3 + 4i)(3 − 4i) है, तो |z| बराबर है:",
+      "options": {
+        "A": "25",
+        "B": "5",
+        "C": "7",
+        "D": "1"
+      },
+      "answer": "A",
+      "explanation": "z = 9 + 16 = 25 (a positive real number) ⇒ |z| = 25."
+    },
+    {
+      "id": 82,
+      "section": "Complex Numbers",
+      "en": "Consider the following statements about the cube roots of unity:\nI. The cube roots of unity are 1, ω, ω².\nII. 1 + ω + ω² = 0.\nIII. ω is a real number.\nWhich of the statements is/are correct?",
+      "hi": "इकाई के घनमूलों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इकाई के घनमूल 1, ω, ω² हैं।\nII. 1 + ω + ω² = 0।\nIII. ω एक वास्तविक संख्या है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "I and III only / केवल I और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "III is false: ω = (−1 + i√3)/2 is non-real."
+    },
+    {
+      "id": 83,
+      "section": "Complex Numbers",
+      "en": "The principal argument of the complex number −2i is:",
+      "hi": "सम्मिश्र संख्या −2i का मुख्य कोणांक है:",
+      "options": {
+        "A": "π",
+        "B": "−π",
+        "C": "π/2",
+        "D": "−π/2"
+      },
+      "answer": "D",
+      "explanation": "−2i lies on the negative imaginary axis ⇒ arg = −π/2."
+    },
+    {
+      "id": 84,
+      "section": "Complex Numbers",
+      "en": "The shadow of a tower is 40 m longer when the sun's elevation is 30° than when it is 60°. The height of the tower is:",
+      "hi": "किसी मीनार की छाया, सूर्य के 30° उन्नयन पर, 60° उन्नयन की तुलना में 40 मीटर अधिक लम्बी है। मीनार की ऊँचाई है:",
+      "options": {
+        "A": "20 m / 20 मीटर",
+        "B": "40√3 m / 40√3 मीटर",
+        "C": "40 m / 40 मीटर",
+        "D": "20√3 m / 20√3 मीटर"
+      },
+      "answer": "D",
+      "explanation": "h(cot 30° − cot 60°) = 40 ⇒ h(√3 − 1/√3) = 40 ⇒ h = 20√3 m."
+    },
+    {
+      "id": 85,
+      "section": "Geometry",
+      "en": "In a cyclic quadrilateral ABCD, ∠A = 85°. The angle ∠C is:",
+      "hi": "एक चक्रीय चतुर्भुज ABCD में ∠A = 85° है। तब ∠C है:",
+      "options": {
+        "A": "95°",
+        "B": "105°",
+        "C": "85°",
+        "D": "75°"
+      },
+      "answer": "A",
+      "explanation": "Opposite angles of a cyclic quadrilateral are supplementary: ∠C = 180° − 85° = 95°."
+    },
+    {
+      "id": 86,
+      "section": "Geometry",
+      "en": "Consider the following statements about tangents to a circle:\nI. The two tangents drawn from an external point to a circle are equal in length.\nII. The tangent at any point is perpendicular to the radius through the point of contact.\nIII. A circle can have exactly two parallel tangents.\nWhich of the statements is/are correct?",
+      "hi": "वृत्त पर स्पर्श रेखाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. बाह्य बिन्दु से वृत्त पर खींची गई दोनों स्पर्श रेखाएँ बराबर होती हैं।\nII. किसी बिन्दु पर स्पर्श रेखा, स्पर्ष बिन्दु से गुज़रने वाली त्रिज्या पर लम्बवत् होती है।\nIII. एक वृत्त पर ठीक दो समान्तर स्पर्श रेखाएँ हो सकती हैं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I and II only / केवल I और II",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "D",
+      "explanation": "All three are standard tangent properties (III: at the ends of a diameter)."
+    },
+    {
+      "id": 87,
+      "section": "Geometry",
+      "en": "Two parallel chords of lengths 6 cm and 8 cm lie on the same side of the centre of a circle of radius 5 cm. The distance between the chords is:",
+      "hi": "5 सेमी त्रिज्या वाले वृत्त के केन्द्र के एक ही ओर 6 सेमी तथा 8 सेमी लम्बाई की दो समान्तर जीवाएँ हैं। जीवाओं के बीच की दूरी है:",
+      "options": {
+        "A": "3 cm / 3 सेमी",
+        "B": "4 cm / 4 सेमी",
+        "C": "1 cm / 1 सेमी",
+        "D": "7 cm / 7 सेमी"
+      },
+      "answer": "C",
+      "explanation": "Distances from centre: √(25 − 9) = 4 and √(25 − 16) = 3 ⇒ separation = 4 − 3 = 1 cm."
+    },
+    {
+      "id": 88,
+      "section": "Geometry",
+      "en": "A sector of a circle has radius 7 cm and central angle 90°. Taking π = 22/7, the area of the sector is:",
+      "hi": "एक वृत्त के वृत्तखण्ड की त्रिज्या 7 सेमी तथा केन्द्रीय कोण 90° है। π = 22/7 लेने पर, वृत्तखण्ड का क्षेत्रफल है:",
+      "options": {
+        "A": "77 cm² / 77 वर्ग सेमी",
+        "B": "38.5 cm² / 38.5 वर्ग सेमी",
+        "C": "154 cm² / 154 वर्ग सेमी",
+        "D": "19.25 cm² / 19.25 वर्ग सेमी"
+      },
+      "answer": "B",
+      "explanation": "Area = (90/360) × (22/7) × 49 = 38.5 cm²."
+    },
+    {
+      "id": 89,
+      "section": "Geometry",
+      "en": "Consider the following statements about similar triangles:\nI. Corresponding angles of similar triangles are equal.\nII. Corresponding sides of similar triangles are proportional.\nIII. All similar triangles are congruent.\nWhich of the statements is/are correct?",
+      "hi": "समरूप त्रिभुजों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. समरूप त्रिभुजों के संगत कोण बराबर होते हैं।\nII. समरूप त्रिभुजों की संगत भुजाएँ समानुपाती होती हैं।\nIII. सभी समरूप त्रिभुज सर्वांगसम होते हैं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I, II and III / I, II और III",
+        "C": "I and III only / केवल I और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: similarity allows different sizes; congruence needs equality."
+    },
+    {
+      "id": 90,
+      "section": "Co-ordinate Geometry",
+      "en": "A line passes through the points (2, 3) and (6, 11). Its slope is:",
+      "hi": "एक रेखा बिन्दुओं (2, 3) तथा (6, 11) से गुज़रती है। उसकी प्रवणता है:",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "1/2"
+      },
+      "answer": "A",
+      "explanation": "m = (11 − 3)/(6 − 2) = 8/4 = 2."
+    },
+    {
+      "id": 91,
+      "section": "Co-ordinate Geometry",
+      "en": "Consider the following statements:\nI. The distance between (0, 0) and (3, 4) is 5.\nII. The distance of the point (3, 4) from the x-axis is 4.\nIII. The distance of the point (3, 4) from the origin is 4.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. (0, 0) तथा (3, 4) के बीच की दूरी 5 है।\nII. बिन्दु (3, 4) की x-अक्ष से दूरी 4 है।\nIII. बिन्दु (3, 4) की मूल बिन्दु से दूरी 4 है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "III is false: distance from origin = √(9 + 16) = 5."
+    },
+    {
+      "id": 92,
+      "section": "Co-ordinate Geometry",
+      "en": "The radius of the circle x² + y² + 8x − 6y + 9 = 0 is:",
+      "hi": "वृत्त x² + y² + 8x − 6y + 9 = 0 की त्रिज्या है:",
+      "options": {
+        "A": "√34",
+        "B": "4",
+        "C": "16",
+        "D": "5"
+      },
+      "answer": "B",
+      "explanation": "r = √(16 + 9 − 9) = 4 (centre (−4, 3))."
+    },
+    {
+      "id": 93,
+      "section": "Co-ordinate Geometry",
+      "en": "A car headlight reflector is parabolic, 10 cm deep with a 20 cm wide aperture. Taking the vertex at the origin and the axis along the depth, the bulb (at the focus) should be placed at a distance from the vertex equal to:",
+      "hi": "एक कार हेडलाइट का परावर्तक परवलयाकार है — 10 सेमी गहरा तथा 20 सेमी चौड़ा द्वारक वाला। शीर्ष को मूल बिन्दु पर तथा अक्ष को गहराई की दिशा में लेने पर, बल्ब (नाभि पर) शीर्ष से कितनी दूरी पर रखा जाए?",
+      "options": {
+        "A": "2.5 cm / 2.5 सेमी",
+        "B": "10 cm / 10 सेमी",
+        "C": "5 cm / 5 सेमी",
+        "D": "1.25 cm / 1.25 सेमी"
+      },
+      "answer": "A",
+      "explanation": "Point (10, 10) on y² = 4ax ⇒ 100 = 40a ⇒ a = 2.5 cm."
+    },
+    {
+      "id": 94,
+      "section": "Co-ordinate Geometry",
+      "en": "Consider the following statements about an ellipse x²/a² + y²/b² = 1 (a &gt; b):\nI. The sum of the focal distances of any point on it is 2a.\nII. e² = 1 − b²/a².\nIII. The length of its latus rectum is 2b²/a.\nWhich of the statements is/are correct?",
+      "hi": "दीर्घवृत्त x²/a² + y²/b² = 1 (a &gt; b) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. इस पर स्थित किसी बिन्दु की नाभियों से दूरियों का योग 2a होता है।\nII. e² = 1 − b²/a²।\nIII. इसके नाभिकीय लम्ब की लम्बाई 2b²/a होती है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and II only / केवल I और II",
+        "B": "II and III only / केवल II और III",
+        "C": "I and III only / केवल I और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "D",
+      "explanation": "All three are standard ellipse results."
+    },
+    {
+      "id": 95,
+      "section": "Co-ordinate Geometry",
+      "en": "A hyperbola has a = 4 and b = 3. Its eccentricity is:",
+      "hi": "एक अतिपरवलय में a = 4 तथा b = 3 है। उसकी उत्केन्द्रता है:",
+      "options": {
+        "A": "5/4",
+        "B": "4/5",
+        "C": "5/3",
+        "D": "7/4"
+      },
+      "answer": "A",
+      "explanation": "e = √(1 + b²/a²) = √(1 + 9/16) = 5/4."
+    },
+    {
+      "id": 96,
+      "section": "Co-ordinate Geometry",
+      "en": "Consider the following statements:\nI. The lines 3x − 4y = 0 and 4x + 3y = 0 are perpendicular.\nII. The pair x² − y² = 0 represents two perpendicular lines.\nIII. The pair xy = 0 represents the coordinate axes.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. रेखाएँ 3x − 4y = 0 तथा 4x + 3y = 0 लम्बवत् हैं।\nII. रेखा युग्म x² − y² = 0 दो लम्बवत् रेखाओं को निरूपित करता है।\nIII. रेखा युग्म xy = 0 निर्देशांक अक्षों को निरूपित करता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "C",
+      "explanation": "I: slopes 3/4 and −4/3, product −1 ✓; II: x = ±y ✓; III: x = 0 or y = 0 ✓."
+    },
+    {
+      "id": 97,
+      "section": "Co-ordinate Geometry",
+      "en": "The distance between the points (1, 2, 3) and (4, 6, 3) is:",
+      "hi": "बिन्दुओं (1, 2, 3) तथा (4, 6, 3) के बीच की दूरी है:",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "C",
+      "explanation": "√(9 + 16 + 0) = 5."
+    },
+    {
+      "id": 98,
+      "section": "Co-ordinate Geometry",
+      "en": "A straight line makes equal angles with the three coordinate axes. Its direction cosines are:",
+      "hi": "एक सरल रेखा तीनों निर्देशांक अक्षों के साथ बराबर कोण बनाती है। उसकी दिक्कोज्याएँ हैं:",
+      "options": {
+        "A": "(0, 0, 1)",
+        "B": "(±1/√3, ±1/√3, ±1/√3)",
+        "C": "(1, 1, 1)",
+        "D": "(1/3, 1/3, 1/3)"
+      },
+      "answer": "B",
+      "explanation": "l² = m² = n² and l² + m² + n² = 1 ⇒ l = m = n = ±1/√3."
+    },
+    {
+      "id": 99,
+      "section": "Calculus & Differential Equations",
+      "en": "A spherical balloon is being inflated so that its radius increases at 1 cm/s. At the instant when the radius is 5 cm, the rate of increase of its volume is:",
+      "hi": "एक गोलाकार गुब्बारे को इस प्रकार फुलाया जा रहा है कि उसकी त्रिज्या 1 सेमी/सेकण्ड की दर से बढ़ती है। जिस क्षण त्रिज्या 5 सेमी है, उसके आयतन की वृद्धि की दर है:",
+      "options": {
+        "A": "25π cm³/s",
+        "B": "50π cm³/s",
+        "C": "100π cm³/s",
+        "D": "20π cm³/s"
+      },
+      "answer": "C",
+      "explanation": "dV/dt = 4πr² dr/dt = 4π × 25 × 1 = 100π cm³/s."
+    },
+    {
+      "id": 100,
+      "section": "Calculus & Differential Equations",
+      "en": "Consider the following statements about maxima and minima:\nI. At a local maximum c of a differentiable function, f′(c) = 0.\nII. f′(c) = 0 always guarantees a local maximum at c.\nIII. If f″(c) exists and f″(c) &lt; 0, then f has a local maximum at c.\nWhich of the statements is/are correct?",
+      "hi": "उच्चिष्ठ और निम्निष्ठ के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. अवकलनीय फलन के स्थानीय उच्चिष्ठ बिन्दु c पर f′(c) = 0 होता है।\nII. f′(c) = 0 सदैव c पर स्थानीय उच्चिष्ठ की प्रत्याभूति देता है।\nIII. यदि f″(c) विद्यमान हो तथा f″(c) &lt; 0 हो, तो c पर स्थानीय उच्चिष्ठ होता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "II is false: f′(c) = 0 can also give a minimum or a point of inflexion (e.g. x³ at 0)."
+    },
+    {
+      "id": 101,
+      "section": "Calculus & Differential Equations",
+      "en": "The equation of the tangent to the curve y = 1/x at the point (1, 1) is:",
+      "hi": "वक्र y = 1/x पर बिन्दु (1, 1) पर स्पर्श रेखा का समीकरण है:",
+      "options": {
+        "A": "x + y = 0",
+        "B": "x − y = 2",
+        "C": "x + y = 2",
+        "D": "x − y = 0"
+      },
+      "answer": "C",
+      "explanation": "y′ = −1/x² = −1 at (1, 1) ⇒ y − 1 = −(x − 1) ⇒ x + y = 2."
+    },
+    {
+      "id": 102,
+      "section": "Calculus & Differential Equations",
+      "en": "Water flows into a tank at the rate of 10t litres per minute. The quantity of water that flows into the tank from time t = 0 to t = 5 minutes is:",
+      "hi": "एक टंकी में पानी 10t लीटर प्रति मिनट की दर से बहता है। t = 0 से t = 5 मिनट तक टंकी में बहा पानी है:",
+      "options": {
+        "A": "50 litres / 50 लीटर",
+        "B": "250 litres / 250 लीटर",
+        "C": "125 litres / 125 लीटर",
+        "D": "100 litres / 100 लीटर"
+      },
+      "answer": "C",
+      "explanation": "∫₀⁵ 10t dt = 5t² |₀⁵ = 125 litres."
+    },
+    {
+      "id": 103,
+      "section": "Calculus & Differential Equations",
+      "en": "Consider the following statements:\nI. ∫₋₁¹ x³ dx = 0.\nII. ∫₋₁¹ x² dx = 2/3.\nIII. ∫₋₁¹ x dx = 2/3.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. ∫₋₁¹ x³ dx = 0।\nII. ∫₋₁¹ x² dx = 2/3।\nIII. ∫₋₁¹ x dx = 2/3।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "II and III only / केवल II और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "C",
+      "explanation": "III is false: x is odd ⇒ ∫₋₁¹ x dx = 0."
+    },
+    {
+      "id": 104,
+      "section": "Calculus & Differential Equations",
+      "en": "The area of the region bounded by the parabola y² = 4x and the line x = 1 is:",
+      "hi": "परवलय y² = 4x तथा रेखा x = 1 द्वारा घिरे क्षेत्र का क्षेत्रफल है:",
+      "options": {
+        "A": "4/3 sq. units / 4/3 वर्ग इकाई",
+        "B": "8/3 sq. units / 8/3 वर्ग इकाई",
+        "C": "16/3 sq. units / 16/3 वर्ग इकाई",
+        "D": "2 sq. units / 2 वर्ग इकाई"
+      },
+      "answer": "B",
+      "explanation": "Area = 2∫₀¹ 2√x dx = 2 × 4/3 = 8/3."
+    },
+    {
+      "id": 105,
+      "section": "Calculus & Differential Equations",
+      "en": "A car's velocity satisfies dv/dt = −kv. If v(0) = 20 m/s and v(1) = 10 m/s, then the velocity at t = 2 s is:",
+      "hi": "एक कार का वेग dv/dt = −kv को संतुष्ट करता है। यदि v(0) = 20 m/s तथा v(1) = 10 m/s है, तो t = 2 s पर वेग है:",
+      "options": {
+        "A": "2.5 m/s",
+        "B": "0 m/s",
+        "C": "10 m/s",
+        "D": "5 m/s"
+      },
+      "answer": "D",
+      "explanation": "v(t) = 20e^(−kt); 10 = 20e^(−k) ⇒ e^(−k) = 1/2 ⇒ v(2) = 20 × 1/4 = 5 m/s."
+    },
+    {
+      "id": 106,
+      "section": "Calculus & Differential Equations",
+      "en": "The solid obtained by revolving the region under y = x² from x = 0 to x = 2 about the x-axis has volume:",
+      "hi": "y = x² के अधीन क्षेत्र को x = 0 से x = 2 तक x-अक्ष के परितः घुमाने से प्राप्त ठोस का आयतन है:",
+      "options": {
+        "A": "16π/5 cubic units / 16π/5 घन इकाई",
+        "B": "64π/5 cubic units / 64π/5 घन इकाई",
+        "C": "32π/5 cubic units / 32π/5 घन इकाई",
+        "D": "8π/5 cubic units / 8π/5 घन इकाई"
+      },
+      "answer": "C",
+      "explanation": "V = π∫₀² x⁴ dx = π × 32/5 = 32π/5."
+    },
+    {
+      "id": 107,
+      "section": "Calculus & Differential Equations",
+      "en": "Consider the following statements about differential equations:\nI. dy/dx = xy is a separable equation.\nII. dy/dx + 2y = eˣ is a linear equation.\nIII. y dx − x dy = 0 is an exact equation.\nWhich of the statements is/are correct?",
+      "hi": "अवकल समीकरणों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. dy/dx = xy एक पृथक्करणीय समीकरण है।\nII. dy/dx + 2y = eˣ एक रैखिक समीकरण है।\nIII. y dx − x dy = 0 एक यथार्थ (exact) समीकरण है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I, II and III / I, II और III",
+        "B": "I and II only / केवल I और II",
+        "C": "I and III only / केवल I और III",
+        "D": "II and III only / केवल II और III"
+      },
+      "answer": "B",
+      "explanation": "III is false: ∂M/∂y = 1 ≠ ∂N/∂x = −1, so it is not exact."
+    },
+    {
+      "id": 108,
+      "section": "Vector Analysis",
+      "en": "Consider the following statements:\nI. a · b is a scalar.\nII. a × b is a vector perpendicular to both a and b.\nIII. a · b = 0 implies that a and b are parallel.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. a · b एक अदिश है।\nII. a × b, a तथा b दोनों के लम्बवत् एक सदिश है।\nIII. a · b = 0 होने पर a और b समान्तर होते हैं।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "II and III only / केवल II और III",
+        "C": "I, II and III / I, II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "D",
+      "explanation": "III is false: a · b = 0 means a and b are perpendicular (for non-zero vectors)."
+    },
+    {
+      "id": 109,
+      "section": "Vector Analysis",
+      "en": "A force of 10 N acts at 60° to the direction of displacement. The work done in displacing a body by 5 m along the force's line of action component is:",
+      "hi": "10 न्यूटन का एक बल विस्थापन की दिशा से 60° का कोण बनाता है। पिण्ड को बल की दिशा में 5 मीटर विस्थापित करने में किया गया कार्य है:",
+      "options": {
+        "A": "25 J / 25 जूल",
+        "B": "12.5 J / 12.5 जूल",
+        "C": "50 J / 50 जूल",
+        "D": "43.3 J / 43.3 जूल"
+      },
+      "answer": "A",
+      "explanation": "W = F s cos θ = 10 × 5 × 1/2 = 25 J."
+    },
+    {
+      "id": 110,
+      "section": "Vector Analysis",
+      "en": "The unit vector in the direction of the vector 3i + 4j is:",
+      "hi": "सदिश 3i + 4j की दिशा में इकाई सदिश है:",
+      "options": {
+        "A": "(5/3)i + (5/4)j",
+        "B": "(1/5)(3i + 4j)",
+        "C": "3i + 4j",
+        "D": "(3/5)i + (4/5)j"
+      },
+      "answer": "D",
+      "explanation": "|a| = 5 ⇒ â = (3i + 4j)/5."
+    },
+    {
+      "id": 111,
+      "section": "Vector Analysis",
+      "en": "With A at the origin, B at (2, 0) and C at (0, 3), the area of triangle ABC computed by the vector method (½|AB × AC|) is:",
+      "hi": "A मूल बिन्दु पर, B बिन्दु (2, 0) पर तथा C बिन्दु (0, 3) पर है। सदिश विधि (½|AB × AC|) द्वारा त्रिभुज ABC का क्षेत्रफल है:",
+      "options": {
+        "A": "1.5 sq. units / 1.5 वर्ग इकाई",
+        "B": "5 sq. units / 5 वर्ग इकाई",
+        "C": "6 sq. units / 6 वर्ग इकाई",
+        "D": "3 sq. units / 3 वर्ग इकाई"
+      },
+      "answer": "D",
+      "explanation": "AB × AC = 6k ⇒ area = ½ × 6 = 3."
+    },
+    {
+      "id": 112,
+      "section": "Vector Analysis",
+      "en": "Two forces of 8 N and 6 N act at right angles to each other at a point. The magnitude of their resultant is:",
+      "hi": "एक बिन्दु पर 8 न्यूटन तथा 6 न्यूटन के दो बल परस्पर समकोण पर लगते हैं। उनके परिणामी का परिमाण है:",
+      "options": {
+        "A": "48 N",
+        "B": "14 N",
+        "C": "10 N",
+        "D": "2 N"
+      },
+      "answer": "C",
+      "explanation": "R = √(64 + 36) = 10 N."
+    },
+    {
+      "id": 113,
+      "section": "Statics",
+      "en": "Consider the following statements:\nI. A body under two forces can be in equilibrium only if the forces are equal, opposite and along the same line.\nII. Three non-parallel coplanar forces in equilibrium must be concurrent.\nIII. By Lami's theorem, each force is proportional to the sine of the angle between the other two.\nWhich of the statements is/are correct?",
+      "hi": "निम्नलिखित कथनों पर विचार कीजिए:\nI. दो बलों के अधीन कोई पिण्ड तभी संतुलन में हो सकता है जब बल बराबर, विपरीत तथा एक ही रेखा पर हों।\nII. संतुलन में तीन असमान्तर समतलीय बल संगामी होने चाहिए।\nIII. लामी के प्रमेय द्वारा, प्रत्येक बल अन्य दो बलों के बीच के कोण की ज्या के समानुपाती होता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I, II and III / I, II और III",
+        "C": "II and III only / केवल II और III",
+        "D": "I and II only / केवल I और II"
+      },
+      "answer": "B",
+      "explanation": "All three are standard conditions/results of statics."
+    },
+    {
+      "id": 114,
+      "section": "Statics",
+      "en": "A weight of 100 N is suspended by two wires, each making 30° with the vertical. The tension in each wire is:",
+      "hi": "100 न्यूटन का एक भार दो तारों द्वारा लटकाया जाता है, जो प्रत्येक ऊर्ध्वाधर से 30° का कोण बनाते हैं। प्रत्येक तार में तनाव है:",
+      "options": {
+        "A": "50√3 N",
+        "B": "100 N",
+        "C": "50 N",
+        "D": "100/√3 N"
+      },
+      "answer": "D",
+      "explanation": "2T cos 30° = 100 ⇒ T = 50/(√3/2) = 100/√3 N."
+    },
+    {
+      "id": 115,
+      "section": "Statics",
+      "en": "A uniform metre rule is pivoted at its centre. A 2 N weight hangs at the 20 cm mark. At which mark must a 3 N weight hang to balance the rule?",
+      "hi": "एक एकसमान मीटर-पैमाना उसके केन्द्र पर कब्ज़े पर है। 2 न्यूटन का एक भार 20 सेमी के निशान पर लटका है। पैमाने को संतुलित करने के लिए 3 न्यूटन का भार किस निशान पर लटकाना होगा?",
+      "options": {
+        "A": "80 cm mark / 80 सेमी निशान",
+        "B": "85 cm mark / 85 सेमी निशान",
+        "C": "70 cm mark / 70 सेमी निशान",
+        "D": "60 cm mark / 60 सेमी निशान"
+      },
+      "answer": "A",
+      "explanation": "2 × 30 = 3 × d ⇒ d = 20 cm on the other side ⇒ the 80 cm mark."
+    },
+    {
+      "id": 116,
+      "section": "Statics",
+      "en": "A block of weight 40 N rests on a smooth inclined plane inclined at 30° to the horizontal. The force along the plane needed to keep it from sliding is:",
+      "hi": "40 न्यूटन भार का एक गुटका क्षैतिज से 30° पर झुके चिकने नत्तल पर टिका है। उसे फिसलने से रोकने के लिए नत्तल के सापेक्ष आवश्यक बल है:",
+      "options": {
+        "A": "34.6 N",
+        "B": "10 N",
+        "C": "20 N",
+        "D": "40 N"
+      },
+      "answer": "C",
+      "explanation": "Component of weight along the plane = 40 sin 30° = 20 N."
+    },
+    {
+      "id": 117,
+      "section": "Statics",
+      "en": "Consider the following statements about the common catenary:\nI. It is the shape of a uniform heavy string hanging freely under gravity.\nII. At the lowest point of the catenary, the tension is horizontal.\nIII. The catenary is a parabola.\nWhich of the statements is/are correct?",
+      "hi": "साधारण कैटिनरी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\nI. यह गुरुत्व के अधीन स्वतंत्रता से लटकती एकसमान भारी डोरी का आकार है।\nII. कैटिनरी के निम्नतम बिन्दु पर तनाव क्षैतिज होता है।\nIII. कैटिनरी एक परवलय है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "I and III only / केवल I और III",
+        "B": "I and II only / केवल I और II",
+        "C": "II and III only / केवल II और III",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "III is false: the catenary is a hyperbolic cosine curve, not a parabola."
+    },
+    {
+      "id": 118,
+      "section": "Dynamics",
+      "en": "A gun fires a bullet horizontally from the top of a 20 m tower with muzzle speed 10 m/s. Taking g = 10 m/s², the horizontal distance at which the bullet strikes the ground is:",
+      "hi": "एक बन्दूक 20 मीटर ऊँची मीनार के शिखर से गोली क्षैतिज दिशा में 10 m/s की चाल से दाग़ती है। g = 10 m/s² लेने पर, गोली ज़मीन से कितनी क्षैतिज दूरी पर टकराएगी?",
+      "options": {
+        "A": "5 m / 5 मीटर",
+        "B": "20 m / 20 मीटर",
+        "C": "40 m / 40 मीटर",
+        "D": "10 m / 10 मीटर"
+      },
+      "answer": "B",
+      "explanation": "Time to fall: 20 = ½ × 10 × t² ⇒ t = 2 s; range = 10 × 2 = 20 m."
+    },
+    {
+      "id": 119,
+      "section": "Dynamics",
+      "en": "Consider the following statements about a projectile (air resistance neglected):\nI. At the highest point, its vertical velocity is zero.\nII. At the highest point, its horizontal velocity is zero.\nIII. Its path is a parabola.\nWhich of the statements is/are correct?",
+      "hi": "प्रक्षेप्य के बारे में निम्नलिखित कथनों पर विचार कीजिए (वायु प्रतिरोध उपेक्षित):\nI. उच्चतम बिन्दु पर उसका ऊर्ध्वाधर वेग शून्य होता है।\nII. उच्चतम बिन्दु पर उसका क्षैतिज वेग शून्य होता है।\nIII. उसका पथ एक परवलय होता है।\nकौन-सा/से कथन सही है/हैं?",
+      "options": {
+        "A": "II and III only / केवल II और III",
+        "B": "I and III only / केवल I और III",
+        "C": "I and II only / केवल I और II",
+        "D": "I, II and III / I, II और III"
+      },
+      "answer": "B",
+      "explanation": "II is false: the horizontal component u cos α remains unchanged throughout."
+    },
+    {
+      "id": 120,
+      "section": "Dynamics",
+      "en": "A stone is whirled in a horizontal circle of radius 0.5 m at 2 revolutions per second. Its linear speed is:",
+      "hi": "एक पत्थर 0.5 मीटर त्रिज्या के क्षैतिज वृत्त में 2 चक्कर प्रति सेकण्ड की दर से घुमाया जाता है। उसकी रैखिक चाल है:",
+      "options": {
+        "A": "4π m/s",
+        "B": "2 m/s",
+        "C": "π m/s",
+        "D": "2π m/s"
+      },
+      "answer": "D",
+      "explanation": "v = ωr = 2π × 2 × 0.5 = 2π m/s."
+    }
+  ]
+}

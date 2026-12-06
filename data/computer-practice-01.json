@@ -1,0 +1,710 @@
+{
+  "id": "computer-practice-01",
+  "title": "Computer Awareness — Practice Paper 01 (Govt. Jobs Pattern)",
+  "subject": "Computer Awareness (Govt. Jobs Pattern)",
+  "marksPerCorrect": 1,
+  "negativePerWrong": 0.25,
+  "durationMinutes": 60,
+  "questions": [
+    {
+      "id": 1,
+      "section": "Computer — Fundamentals & History",
+      "en": "Who is called the father of the computer?",
+      "hi": "कम्प्यूटर का जनक किसे कहा जाता है?",
+      "options": {
+        "A": "John von Neumann",
+        "B": "Ada Lovelace",
+        "C": "Alan Turing",
+        "D": "Charles Babbage"
+      },
+      "answer": "D",
+      "explanation": "Charles Babbage designed the Difference and Analytical Engines."
+    },
+    {
+      "id": 2,
+      "section": "Computer — Fundamentals & History",
+      "en": "The first general-purpose electronic digital computer was:",
+      "hi": "प्रथम सामान्य-प्रयोजन इलेक्ट्रॉनिक डिजिटल कम्प्यूटर था:",
+      "options": {
+        "A": "EDSAC",
+        "B": "ENIAC",
+        "C": "EDVAC",
+        "D": "UNIVAC"
+      },
+      "answer": "B",
+      "explanation": "ENIAC was built in 1946 by Mauchly and Eckert."
+    },
+    {
+      "id": 3,
+      "section": "Computer — Fundamentals & History",
+      "en": "ENIAC was developed in which year?",
+      "hi": "ENIAC किस वर्ष विकसित हुआ था?",
+      "options": {
+        "A": "1951",
+        "B": "1946",
+        "C": "1956",
+        "D": "1936"
+      },
+      "answer": "B",
+      "explanation": "ENIAC was completed in 1946 at the University of Pennsylvania."
+    },
+    {
+      "id": 4,
+      "section": "Computer — Fundamentals & History",
+      "en": "First-generation computers used:",
+      "hi": "प्रथम पीढ़ी के कम्प्यूटरों में किसका प्रयोग हुआ?",
+      "options": {
+        "A": "Integrated circuits / एकीकृत परिपथ",
+        "B": "Transistors / ट्रांज़िस्टर",
+        "C": "Vacuum tubes / वैक्यूम ट्यूब",
+        "D": "Microprocessors / माइक्रोप्रोसेसर"
+      },
+      "answer": "C",
+      "explanation": "First-generation machines (1940s–50s) were built with vacuum tubes."
+    },
+    {
+      "id": 5,
+      "section": "Computer — Fundamentals & History",
+      "en": "Second-generation computers used:",
+      "hi": "द्वितीय पीढ़ी के कम्प्यूटरों में किसका प्रयोग हुआ?",
+      "options": {
+        "A": "VLSI chips / VLSI चिप",
+        "B": "Integrated circuits / एकीकृत परिपथ",
+        "C": "Transistors / ट्रांज़िस्टर",
+        "D": "Vacuum tubes / वैक्यूम ट्यूब"
+      },
+      "answer": "C",
+      "explanation": "Second-generation machines replaced tubes with transistors."
+    },
+    {
+      "id": 6,
+      "section": "Computer — Fundamentals & History",
+      "en": "Third-generation computers used:",
+      "hi": "तृतीय पीढ़ी के कम्प्यूटरों में किसका प्रयोग हुआ?",
+      "options": {
+        "A": "Integrated circuits (ICs) / एकीकृत परिपथ",
+        "B": "Vacuum tubes / वैक्यूम ट्यूब",
+        "C": "Transistors / ट्रांज़िस्टर",
+        "D": "Microprocessors / माइक्रोप्रोसेसर"
+      },
+      "answer": "A",
+      "explanation": "Third-generation computers used integrated circuits."
+    },
+    {
+      "id": 7,
+      "section": "Computer — Fundamentals & History",
+      "en": "Fourth-generation computers are based on:",
+      "hi": "चतुर्थ पीढ़ी के कम्प्यूटर किस पर आधारित हैं?",
+      "options": {
+        "A": "Transistors / ट्रांज़िस्टर",
+        "B": "Vacuum tubes / वैक्यूम ट्यूब",
+        "C": "Microprocessors / माइक्रोप्रोसेसर",
+        "D": "Magnetic drums / चुम्बकीय ड्रम"
+      },
+      "answer": "C",
+      "explanation": "Fourth generation began with the microprocessor."
+    },
+    {
+      "id": 8,
+      "section": "Computer — Fundamentals & History",
+      "en": "Who is regarded as the first computer programmer?",
+      "hi": "प्रथम कम्प्यूटर प्रोग्रामर किसे माना जाता है?",
+      "options": {
+        "A": "Ada Lovelace",
+        "B": "Grace Hopper",
+        "C": "Charles Babbage",
+        "D": "Alan Turing"
+      },
+      "answer": "A",
+      "explanation": "Ada Lovelace wrote algorithms for the Analytical Engine."
+    },
+    {
+      "id": 9,
+      "section": "Computer — Fundamentals & History",
+      "en": "The 'Mill' in Babbage's Analytical Engine corresponds to today's:",
+      "hi": "बैबेज की एनालिटिकल इंजन की 'मिल' आज के किस भाग के समतुल्य थी?",
+      "options": {
+        "A": "Keyboard",
+        "B": "RAM",
+        "C": "Monitor",
+        "D": "CPU"
+      },
+      "answer": "D",
+      "explanation": "The Mill performed calculations — the role of the modern CPU."
+    },
+    {
+      "id": 10,
+      "section": "Computer — Fundamentals & History",
+      "en": "The earliest known calculating device is the:",
+      "hi": "ज्ञात सबसे प्राचीन गणना यंत्र है:",
+      "options": {
+        "A": "Pascaline / पास्कलीन",
+        "B": "Slide rule / स्लाइड रूल",
+        "C": "Abacus / अबेकस",
+        "D": "Napier’s bones / नेपियर की छड़ें"
+      },
+      "answer": "C",
+      "explanation": "The abacus was used for arithmetic centuries ago."
+    },
+    {
+      "id": 11,
+      "section": "Computer — Hardware & Devices",
+      "en": "CPU stands for:",
+      "hi": "CPU का पूर्ण रूप है:",
+      "options": {
+        "A": "Computer Processing Unit",
+        "B": "Central Processing Unit",
+        "C": "Control Processing Unit",
+        "D": "Central Program Unit"
+      },
+      "answer": "B",
+      "explanation": "CPU = Central Processing Unit."
+    },
+    {
+      "id": 12,
+      "section": "Computer — Hardware & Devices",
+      "en": "Which part of the CPU performs arithmetic and logical operations?",
+      "hi": "CPU का कौन-सा भाग अंकगणितीय और तार्किक कार्य करता है?",
+      "options": {
+        "A": "ALU (Arithmetic Logic Unit)",
+        "B": "Control Unit",
+        "C": "Cache",
+        "D": "Register"
+      },
+      "answer": "A",
+      "explanation": "The ALU handles all arithmetic and logic."
+    },
+    {
+      "id": 13,
+      "section": "Computer — Hardware & Devices",
+      "en": "Which unit of the CPU directs and coordinates operations?",
+      "hi": "CPU की कौन-सी इकाई संचालन का निर्देशन एवं समन्वय करती है?",
+      "options": {
+        "A": "Control Unit",
+        "B": "Bus unit",
+        "C": "ALU",
+        "D": "Memory unit"
+      },
+      "answer": "A",
+      "explanation": "The Control Unit fetches, decodes and directs execution."
+    },
+    {
+      "id": 14,
+      "section": "Computer — Hardware & Devices",
+      "en": "Which of the following is an input device?",
+      "hi": "निम्नलिखित में से कौन-सा इनपुट युक्ति है?",
+      "options": {
+        "A": "Printer / प्रिंटर",
+        "B": "Speaker / स्पीकर",
+        "C": "Monitor / मॉनीटर",
+        "D": "Scanner / स्कैनर"
+      },
+      "answer": "D",
+      "explanation": "A scanner sends data into the computer — an input device."
+    },
+    {
+      "id": 15,
+      "section": "Computer — Hardware & Devices",
+      "en": "Which device is used to print large engineering drawings and maps?",
+      "hi": "बड़े इंजीनियरिंग आरेख और मानचित्र छपाई हेतु कौन-सी युक्ति प्रयुक्त होती है?",
+      "options": {
+        "A": "Laser printer / लेज़र प्रिंटर",
+        "B": "Inkjet printer / इंकजेट प्रिंटर",
+        "C": "Plotter / प्लॉटर",
+        "D": "Dot matrix printer / डॉट मैट्रिक्स प्रिंटर"
+      },
+      "answer": "C",
+      "explanation": "A plotter draws high-quality line graphics on large sheets."
+    },
+    {
+      "id": 16,
+      "section": "Computer — Hardware & Devices",
+      "en": "OCR stands for:",
+      "hi": "OCR का पूर्ण रूप है:",
+      "options": {
+        "A": "Object Character Recognition",
+        "B": "Optical Character Recognition",
+        "C": "Online Character Recorder",
+        "D": "Optical Code Reader"
+      },
+      "answer": "B",
+      "explanation": "OCR reads printed or handwritten characters."
+    },
+    {
+      "id": 17,
+      "section": "Computer — Hardware & Devices",
+      "en": "MICR technology is used mainly in:",
+      "hi": "MICR तकनीक का प्रयोग मुख्यतः किसमें होता है?",
+      "options": {
+        "A": "Schools / विद्यालय",
+        "B": "Hospitals / अस्पताल",
+        "C": "Banks, for cheque processing / बैंकों में चेक प्रसंस्करण",
+        "D": "Railways / रेलवे"
+      },
+      "answer": "C",
+      "explanation": "Magnetic Ink Character Recognition reads cheque codes."
+    },
+    {
+      "id": 18,
+      "section": "Computer — Hardware & Devices",
+      "en": "QWERTY refers to the layout of a:",
+      "hi": "QWERTY किसका लेआउट है?",
+      "options": {
+        "A": "Monitor / मॉनीटर",
+        "B": "Keyboard / कीबोर्ड",
+        "C": "Mouse / माउस",
+        "D": "Printer / प्रिंटर"
+      },
+      "answer": "B",
+      "explanation": "QWERTY is the standard keyboard layout, named after its first six keys."
+    },
+    {
+      "id": 19,
+      "section": "Computer — Hardware & Devices",
+      "en": "Which of the following is a pointing device?",
+      "hi": "निम्नलिखित में से कौन-सी पॉइन्टिंग युक्ति है?",
+      "options": {
+        "A": "Speaker / स्पीकर",
+        "B": "Mouse / माउस",
+        "C": "Scanner / स्कैनर",
+        "D": "Printer / प्रिंटर"
+      },
+      "answer": "B",
+      "explanation": "A mouse is a pointing input device."
+    },
+    {
+      "id": 20,
+      "section": "Computer — Hardware & Devices",
+      "en": "VDU stands for:",
+      "hi": "VDU का पूर्ण रूप है:",
+      "options": {
+        "A": "Visual Data Unit",
+        "B": "Visual Display Unit",
+        "C": "Virtual Data Unit",
+        "D": "Video Display Utility"
+      },
+      "answer": "B",
+      "explanation": "VDU is another name for the monitor/screen."
+    },
+    {
+      "id": 21,
+      "section": "Computer — Memory & Storage",
+      "en": "One byte is equal to:",
+      "hi": "एक बाइट किसके बराबर होता है?",
+      "options": {
+        "A": "4 bits / 4 बिट",
+        "B": "32 bits / 32 बिट",
+        "C": "16 bits / 16 बिट",
+        "D": "8 bits / 8 बिट"
+      },
+      "answer": "D",
+      "explanation": "1 byte = 8 bits."
+    },
+    {
+      "id": 22,
+      "section": "Computer — Memory & Storage",
+      "en": "The smallest unit of data in a computer is a:",
+      "hi": "कम्प्यूटर में डेटा की सबसे छोटी इकाई है:",
+      "options": {
+        "A": "byte / बाइट",
+        "B": "bit / बिट",
+        "C": "nibble / निबल",
+        "D": "word / वर्ड"
+      },
+      "answer": "B",
+      "explanation": "A bit (binary digit, 0 or 1) is the smallest unit of data."
+    },
+    {
+      "id": 23,
+      "section": "Computer — Memory & Storage",
+      "en": "1 KB (kilobyte) is equal to:",
+      "hi": "1 KB (किलोबाइट) किसके बराबर होता है?",
+      "options": {
+        "A": "1000 bytes / 1000 बाइट",
+        "B": "2048 bytes / 2048 बाइट",
+        "C": "1024 bytes / 1024 बाइट",
+        "D": "512 bytes / 512 बाइट"
+      },
+      "answer": "C",
+      "explanation": "In binary convention 1 KB = 2¹⁰ = 1024 bytes."
+    },
+    {
+      "id": 24,
+      "section": "Computer — Memory & Storage",
+      "en": "Which memory is volatile — it loses data when power is off?",
+      "hi": "कौन-सी मेमोरी वोलाटाइल है — बिजली बंद होने पर डेटा मिट जाता है?",
+      "options": {
+        "A": "CD-ROM",
+        "B": "Hard disk",
+        "C": "ROM",
+        "D": "RAM"
+      },
+      "answer": "D",
+      "explanation": "RAM is volatile primary memory."
+    },
+    {
+      "id": 25,
+      "section": "Computer — Memory & Storage",
+      "en": "Which memory is non-volatile?",
+      "hi": "कौन-सी मेमोरी नॉन-वोलाटाइल है?",
+      "options": {
+        "A": "RAM",
+        "B": "Cache",
+        "C": "ROM",
+        "D": "Register"
+      },
+      "answer": "C",
+      "explanation": "ROM retains data without power."
+    },
+    {
+      "id": 26,
+      "section": "Computer — Memory & Storage",
+      "en": "Which is the fastest memory in a computer?",
+      "hi": "कम्प्यूटर की सबसे तेज़ मेमोरी कौन-सी है?",
+      "options": {
+        "A": "RAM",
+        "B": "ROM",
+        "C": "Hard disk",
+        "D": "Cache memory / कैश मेमोरी"
+      },
+      "answer": "D",
+      "explanation": "Cache sits between CPU and RAM and is the fastest usable memory."
+    },
+    {
+      "id": 27,
+      "section": "Computer — Memory & Storage",
+      "en": "PROM is a memory chip that can be written:",
+      "hi": "PROM मेमोरी चिप को कितनी बार लिखा जा सकता है?",
+      "options": {
+        "A": "Only once / केवल एक बार",
+        "B": "Repeatedly / बार-बार",
+        "C": "Only by manufacturer / केवल निर्माता द्वारा",
+        "D": "Never / कभी नहीं"
+      },
+      "answer": "A",
+      "explanation": "Programmable ROM is written once, then read-only."
+    },
+    {
+      "id": 28,
+      "section": "Computer — Memory & Storage",
+      "en": "An SSD stores data using:",
+      "hi": "SSD डेटा किसमें संग्रहीत करता है?",
+      "options": {
+        "A": "Punch cards / पंच कार्ड",
+        "B": "Magnetic disks / चुम्बकीय डिस्क",
+        "C": "Optical layers / प्रकाशिक परतें",
+        "D": "Flash memory / फ़्लैश मेमोरी"
+      },
+      "answer": "D",
+      "explanation": "SSDs use NAND flash memory."
+    },
+    {
+      "id": 29,
+      "section": "Computer — Memory & Storage",
+      "en": "A standard CD-ROM can store approximately:",
+      "hi": "एक मानक CD-ROM में लगभग कितना डेटा होता है?",
+      "options": {
+        "A": "100 MB",
+        "B": "700 MB",
+        "C": "25 GB",
+        "D": "4.7 GB"
+      },
+      "answer": "B",
+      "explanation": "A standard CD holds about 650–700 MB."
+    },
+    {
+      "id": 30,
+      "section": "Computer — Memory & Storage",
+      "en": "Which of the following is a magnetic storage device?",
+      "hi": "निम्नलिखित में से चुम्बकीय भण्डारण युक्ति कौन-सी है?",
+      "options": {
+        "A": "DVD",
+        "B": "Pen drive",
+        "C": "Hard disk / हार्ड डिस्क",
+        "D": "CD-ROM"
+      },
+      "answer": "C",
+      "explanation": "Hard disks store data magnetically."
+    },
+    {
+      "id": 31,
+      "section": "Computer — Software & OS",
+      "en": "Which of the following is system software?",
+      "hi": "निम्नलिखित में से सिस्टम सॉफ्टवेयर कौन-सा है?",
+      "options": {
+        "A": "Operating system / ऑपरेटिंग सिस्टम",
+        "B": "MS Word",
+        "C": "MS Excel",
+        "D": "Adobe Photoshop"
+      },
+      "answer": "A",
+      "explanation": "The OS is system software; the others are applications."
+    },
+    {
+      "id": 32,
+      "section": "Computer — Software & OS",
+      "en": "A compiler translates the source program:",
+      "hi": "कम्पाइलर सोर्स प्रोग्राम का अनुवाद कैसे करता है?",
+      "options": {
+        "A": "Entire program at once / पूरा प्रोग्राम एक साथ",
+        "B": "Line by line / पंक्ति-दर-पंक्ति",
+        "C": "Word by word / शब्द-दर-शब्द",
+        "D": "Never / कभी नहीं"
+      },
+      "answer": "A",
+      "explanation": "A compiler translates the whole program in one pass."
+    },
+    {
+      "id": 33,
+      "section": "Computer — Software & OS",
+      "en": "Which operating system is open source?",
+      "hi": "कौन-सा ऑपरेटिंग सिस्टम ओपन सोर्स है?",
+      "options": {
+        "A": "MS-DOS",
+        "B": "Windows",
+        "C": "Linux",
+        "D": "macOS"
+      },
+      "answer": "C",
+      "explanation": "Linux is open-source software."
+    },
+    {
+      "id": 34,
+      "section": "Computer — Software & OS",
+      "en": "GUI stands for:",
+      "hi": "GUI का पूर्ण रूप है:",
+      "options": {
+        "A": "Graphical Unified Interface",
+        "B": "Global User Interface",
+        "C": "General Utility Interface",
+        "D": "Graphical User Interface"
+      },
+      "answer": "D",
+      "explanation": "GUI lets users interact via icons and windows."
+    },
+    {
+      "id": 35,
+      "section": "Computer — Software & OS",
+      "en": "Android is an example of:",
+      "hi": "एंड्रॉयड किसका उदाहरण है?",
+      "options": {
+        "A": "A mobile operating system / मोबाइल ऑपरेटिंग सिस्टम",
+        "B": "A programming language / प्रोग्रामिंग भाषा",
+        "C": "An antivirus / एंटीवायरस",
+        "D": "A web browser / वेब ब्राउज़र"
+      },
+      "answer": "A",
+      "explanation": "Android is a Linux-based mobile OS."
+    },
+    {
+      "id": 36,
+      "section": "Computer — Software & OS",
+      "en": "Which of the following is application software?",
+      "hi": "निम्नलिखित में से एप्लिकेशन सॉफ्टवेयर कौन-सा है?",
+      "options": {
+        "A": "MS Word",
+        "B": "Device driver",
+        "C": "Windows 11",
+        "D": "BIOS"
+      },
+      "answer": "A",
+      "explanation": "MS Word is an application; the rest are system software/firmware."
+    },
+    {
+      "id": 37,
+      "section": "Computer — Software & OS",
+      "en": "An assembler converts:",
+      "hi": "असेम्बलर किसका रूपान्तरण करता है?",
+      "options": {
+        "A": "English into binary",
+        "B": "Assembly language into machine code / असेम्बली भाषा को मशीन कोड में",
+        "C": "Machine code into C",
+        "D": "HTML into text"
+      },
+      "answer": "B",
+      "explanation": "The assembler translates mnemonic assembly code to binary."
+    },
+    {
+      "id": 38,
+      "section": "Computer — Software & OS",
+      "en": "BIOS is stored on:",
+      "hi": "BIOS कहाँ संग्रहीत रहता है?",
+      "options": {
+        "A": "RAM",
+        "B": "A ROM chip on the motherboard / मदरबोर्ड की ROM चिप पर",
+        "C": "Hard disk",
+        "D": "CD-ROM"
+      },
+      "answer": "B",
+      "explanation": "BIOS/UEFI firmware resides on a motherboard ROM chip."
+    },
+    {
+      "id": 39,
+      "section": "Computer — Software & OS",
+      "en": "Booting a computer means:",
+      "hi": "कम्प्यूटर का बूट होना क्या अर्थ रखता है?",
+      "options": {
+        "A": "Scanning for viruses",
+        "B": "Loading the operating system at startup / स्टार्टअप पर ऑपरेटिंग सिस्टम लोड होना",
+        "C": "Shutting down",
+        "D": "Printing a file"
+      },
+      "answer": "B",
+      "explanation": "Booting loads the OS into memory when the computer starts."
+    },
+    {
+      "id": 40,
+      "section": "Computer — Software & OS",
+      "en": "Which language uses mnemonic codes like ADD and MOV?",
+      "hi": "कौन-सी भाषा ADD और MOV जैसे नीमोनिक कोड प्रयोग करती है?",
+      "options": {
+        "A": "HTML",
+        "B": "Python",
+        "C": "Assembly language / असेम्बली भाषा",
+        "D": "Machine language"
+      },
+      "answer": "C",
+      "explanation": "Assembly language uses mnemonics for machine instructions."
+    },
+    {
+      "id": 41,
+      "section": "Computer — Number System & Logic",
+      "en": "The binary equivalent of decimal 10 is:",
+      "hi": "दशमलव 10 का द्विआधारी (बाइनरी) समतुल्य है:",
+      "options": {
+        "A": "1001",
+        "B": "1011",
+        "C": "1100",
+        "D": "1010"
+      },
+      "answer": "D",
+      "explanation": "10 = 8 + 2 = 1010₂."
+    },
+    {
+      "id": 42,
+      "section": "Computer — Number System & Logic",
+      "en": "The decimal value of binary 1111 is:",
+      "hi": "बाइनरी 1111 का दशमलव मान है:",
+      "options": {
+        "A": "17",
+        "B": "14",
+        "C": "16",
+        "D": "15"
+      },
+      "answer": "D",
+      "explanation": "8+4+2+1 = 15."
+    },
+    {
+      "id": 43,
+      "section": "Computer — Number System & Logic",
+      "en": "The octal number system uses digits:",
+      "hi": "अष्टाधारी (ऑक्टल) संख्या पद्धति में कौन-से अंक प्रयुक्त होते हैं?",
+      "options": {
+        "A": "0 to 9 / 0 से 9",
+        "B": "0 to 7 / 0 से 7",
+        "C": "0 to 5 / 0 से 5",
+        "D": "0 and 1 / 0 और 1"
+      },
+      "answer": "B",
+      "explanation": "Octal is base 8, using digits 0–7."
+    },
+    {
+      "id": 44,
+      "section": "Computer — Number System & Logic",
+      "en": "The hexadecimal system uses:",
+      "hi": "षोडशाधारी (हेक्साडेसिमल) पद्धति में क्या प्रयुक्त होता है?",
+      "options": {
+        "A": "Digits 0–9 and letters A–F / अंक 0–9 तथा अक्षर A–F",
+        "B": "Only 0 and 1",
+        "C": "Digits 0–15",
+        "D": "Only letters A–F"
+      },
+      "answer": "A",
+      "explanation": "Hexadecimal is base 16: 0–9 then A–F."
+    },
+    {
+      "id": 45,
+      "section": "Computer — Number System & Logic",
+      "en": "Binary 1010 + 0101 equals:",
+      "hi": "बाइनरी 1010 + 0101 का योग है:",
+      "options": {
+        "A": "1111",
+        "B": "10000",
+        "C": "1101",
+        "D": "1110"
+      },
+      "answer": "A",
+      "explanation": "10 + 5 = 15 = 1111₂."
+    },
+    {
+      "id": 46,
+      "section": "Computer — MS Office",
+      "en": "The keyboard shortcut to save a document in MS Word is:",
+      "hi": "MS Word में दस्तावेज़ सहेजने की शॉर्टकट कुंजी है:",
+      "options": {
+        "A": "Ctrl + O",
+        "B": "Ctrl + S",
+        "C": "Ctrl + N",
+        "D": "Ctrl + P"
+      },
+      "answer": "B",
+      "explanation": "Ctrl+S saves the document."
+    },
+    {
+      "id": 47,
+      "section": "Computer — MS Office",
+      "en": "In MS Excel, every formula must begin with:",
+      "hi": "MS Excel में प्रत्येक सूत्र किससे शुरू होता है?",
+      "options": {
+        "A": "@",
+        "B": "+",
+        "C": "= (equals sign)",
+        "D": "#"
+      },
+      "answer": "C",
+      "explanation": "Excel formulas start with = ."
+    },
+    {
+      "id": 48,
+      "section": "Computer — MS Office",
+      "en": "The default file extension of an MS Word document is:",
+      "hi": "MS Word दस्तावेज़ का डिफ़ॉल्ट फ़ाइल एक्सटेंशन है:",
+      "options": {
+        "A": ".xlsx",
+        "B": ".txt",
+        "C": ".pptx",
+        "D": ".docx"
+      },
+      "answer": "D",
+      "explanation": "Modern Word files use .docx."
+    },
+    {
+      "id": 49,
+      "section": "Computer — MS Office",
+      "en": "The Mail Merge feature belongs to:",
+      "hi": "मेल मर्ज सुविधा किस सॉफ्टवेयर की है?",
+      "options": {
+        "A": "MS PowerPoint",
+        "B": "MS Excel",
+        "C": "MS Paint",
+        "D": "MS Word"
+      },
+      "answer": "D",
+      "explanation": "Mail merge in Word produces personalised letters/labels."
+    },
+    {
+      "id": 50,
+      "section": "Computer — MS Office",
+      "en": "In MS PowerPoint, the shortcut to start a slide show is:",
+      "hi": "MS PowerPoint में स्लाइड शो शुरू करने की शॉर्टकट कुंजी है:",
+      "options": {
+        "A": "F5",
+        "B": "Alt + S",
+        "C": "F7",
+        "D": "F1"
+      },
+      "answer": "A",
+      "explanation": "F5 starts the presentation from the first slide."
+    }
+  ]
+}
