@@ -24,6 +24,15 @@ h2 { margin-bottom: 4px; }
 .muted { color: var(--muted); font-size: 14px; }
 
 .paper-list { display: grid; gap: 14px; margin-top: 22px; }
+
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+.tab {
+  background: var(--card); color: var(--muted); border: 1px solid var(--border);
+  padding: 8px 15px; border-radius: 999px; font-size: 13px; cursor: pointer;
+}
+.tab:hover { border-color: var(--accent); color: var(--text); }
+.tab.active { background: var(--accent); border-color: var(--accent); color: #0b0e1c; font-weight: 600; }
+.tab .cnt { opacity: .65; margin-left: 6px; font-size: 12px; }
 .paper-card {
   background: var(--card); border: 1px solid var(--border); border-radius: 12px;
   padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 16px;

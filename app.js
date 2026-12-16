@@ -4,10 +4,23 @@
 const $ = (id) => document.getElementById(id);
 const show = (id) => { ['view-home','view-quiz','view-result'].forEach(v => $(v).classList.add('hidden')); $(id).classList.remove('hidden'); };
 
+const CATEGORIES = [
+  { id: 'all', label: 'All Papers' },
+  { id: 'gs', label: 'GS' },
+  { id: 'computer', label: 'Computer' },
+  { id: 'maths', label: 'Maths' },
+  { id: 'pgt', label: 'PGT' },
+  { id: 'old-tgt', label: 'Old TGT' },
+  { id: 'upcoming-tgt', label: 'Upcoming TGT' },
+];
+
 const state = {
   meta: null, questions: [], answers: {}, idx: 0,
   timerId: null, secondsLeft: 0, results: null, filter: 'all',
+  papers: [], cat: 'all',
 };
+
+const paperCats = (p) => p.categories || (p.category ? [p.category] : []);
 
 const lsKey = () => `uptgt:${state.meta.id}`;
 
@@ -19,8 +32,41 @@ async function loadHome() {
   try {
     const res = await fetch('data/papers.json');
     const data = await res.json();
-    list.innerHTML = '';
-    for (const p of data.papers) {
+    state.papers = data.papers || [];
+    renderTabs();
+    renderPaperList();
+  } catch (e) {
+    list.innerHTML = `<div class="err">Could not load <code>data/papers.json</code>.<br>
+      Serve this folder over HTTP, e.g. <code>python3 -m http.server 8000</code>, then open
+      <code>http://localhost:8000</code>. (fetch() of local JSON is blocked on file://)</div>`;
+  }
+}
+
+function renderTabs() {
+  const box = $('cat-tabs');
+  box.innerHTML = '';
+  for (const c of CATEGORIES) {
+    const count = c.id === 'all' ? state.papers.length
+      : state.papers.filter(p => paperCats(p).includes(c.id)).length;
+    const b = document.createElement('button');
+    b.className = 'tab' + (state.cat === c.id ? ' active' : '');
+    b.innerHTML = `${c.label}<span class="cnt">${count}</span>`;
+    b.onclick = () => { state.cat = c.id; renderTabs(); renderPaperList(); };
+    box.appendChild(b);
+  }
+}
+
+function renderPaperList() {
+  const list = $('paper-list');
+  list.innerHTML = '';
+  const papers = state.cat === 'all'
+    ? state.papers
+    : state.papers.filter(p => paperCats(p).includes(state.cat));
+  if (!papers.length) {
+    list.innerHTML = '<p class="muted">No papers in this category yet.</p>';
+    return;
+  }
+  for (const p of papers) {
       const saved = localStorage.getItem(`uptgt:${p.id}`);
       const card = document.createElement('div');
       card.className = 'paper-card';
@@ -38,11 +84,6 @@ async function loadHome() {
         <button class="btn btn-primary">Start</button>`;
       card.querySelector('button').onclick = () => startPaper(p);
       list.appendChild(card);
-    }
-  } catch (e) {
-    list.innerHTML = `<div class="err">Could not load <code>data/papers.json</code>.<br>
-      Serve this folder over HTTP, e.g. <code>python3 -m http.server 8000</code>, then open
-      <code>http://localhost:8000</code>. (fetch() of local JSON is blocked on file://)</div>`;
   }
 }
 

@@ -10,7 +10,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-01.json"
+      "file": "data/tgt-maths-full-01.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-02",
@@ -22,7 +25,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-02.json"
+      "file": "data/tgt-maths-full-02.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-03",
@@ -34,7 +40,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-03.json"
+      "file": "data/tgt-maths-full-03.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-04",
@@ -46,7 +55,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-04.json"
+      "file": "data/tgt-maths-full-04.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-05",
@@ -58,7 +70,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-05.json"
+      "file": "data/tgt-maths-full-05.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-06",
@@ -70,7 +85,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-06.json"
+      "file": "data/tgt-maths-full-06.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-07",
@@ -82,7 +100,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-07.json"
+      "file": "data/tgt-maths-full-07.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-08",
@@ -94,7 +115,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-08.json"
+      "file": "data/tgt-maths-full-08.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-09",
@@ -106,7 +130,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-09.json"
+      "file": "data/tgt-maths-full-09.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-10",
@@ -118,7 +145,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-10.json"
+      "file": "data/tgt-maths-full-10.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-11",
@@ -130,7 +160,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-11.json"
+      "file": "data/tgt-maths-full-11.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-12",
@@ -142,7 +175,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-12.json"
+      "file": "data/tgt-maths-full-12.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-13",
@@ -154,7 +190,10 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-13.json"
+      "file": "data/tgt-maths-full-13.json",
+      "categories": [
+        "old-tgt"
+      ]
     },
     {
       "id": "tgt-maths-full-14",
@@ -166,7 +205,25 @@
       "marksPerCorrect": 3,
       "negativePerWrong": 1,
       "durationMinutes": 120,
-      "file": "data/tgt-maths-full-14.json"
+      "file": "data/tgt-maths-full-14.json",
+      "categories": [
+        "old-tgt"
+      ]
+    },
+    {
+      "id": "tgt-maths-full-15",
+      "title": "UP TGT Maths — Complete Model Paper 15 (Advt. 07/2026 — TGT Pattern)",
+      "subject": "General Studies + Mathematics (Subject Code 07)",
+      "subjectCode": "07",
+      "language": "bilingual",
+      "questions": 120,
+      "marksPerCorrect": 3,
+      "negativePerWrong": 1,
+      "durationMinutes": 120,
+      "file": "data/tgt-maths-full-15.json",
+      "categories": [
+        "upcoming-tgt"
+      ]
     },
     {
       "id": "computer-practice-01",
@@ -178,7 +235,10 @@
       "marksPerCorrect": 1,
       "negativePerWrong": 0.25,
       "durationMinutes": 60,
-      "file": "data/computer-practice-01.json"
+      "file": "data/computer-practice-01.json",
+      "categories": [
+        "computer"
+      ]
     },
     {
       "id": "computer-practice-02",
@@ -190,7 +250,40 @@
       "marksPerCorrect": 1,
       "negativePerWrong": 0.25,
       "durationMinutes": 60,
-      "file": "data/computer-practice-02.json"
+      "file": "data/computer-practice-02.json",
+      "categories": [
+        "computer"
+      ]
+    },
+    {
+      "id": "computer-practice-03",
+      "title": "Computer Awareness — Practice Paper 03 (Govt. Jobs Pattern)",
+      "subject": "Computer Awareness / ICT",
+      "subjectCode": "ICT",
+      "language": "bilingual",
+      "questions": 50,
+      "marksPerCorrect": 1,
+      "negativePerWrong": 0.25,
+      "durationMinutes": 60,
+      "file": "data/computer-practice-03.json",
+      "categories": [
+        "computer"
+      ]
+    },
+    {
+      "id": "tgt-maths-full-16",
+      "title": "UP TGT Maths — Complete Model Paper 16 (Advt. 07/2026 — TGT Pattern)",
+      "subject": "General Studies + Mathematics (Subject Code 07)",
+      "subjectCode": "07",
+      "language": "bilingual",
+      "questions": 120,
+      "marksPerCorrect": 3,
+      "negativePerWrong": 1,
+      "durationMinutes": 120,
+      "file": "data/tgt-maths-full-16.json",
+      "categories": [
+        "upcoming-tgt"
+      ]
     }
   ]
 }

@@ -1,0 +1,662 @@
+{
+  "id": "computer-practice-03",
+  "title": "UP TGT Computer Awareness Practice Paper 03 — AI & ITC Pattern",
+  "subject": "Computer Awareness",
+  "marksPerCorrect": 1,
+  "negativePerWrong": 0.25,
+  "durationMinutes": 60,
+  "totalQuestions": 50,
+  "language": "Bilingual",
+  "questions": [
+    {
+      "id": 1,
+      "en": "Which of the following is a generative AI model?",
+      "hi": "निम्नलिखित में से कौन सा जेनरेटिव एआई मॉडल है?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "ChatGPT",
+        "C": "Windows 11",
+        "D": "Python 3.9"
+      },
+      "answer": "B",
+      "explanation": "ChatGPT is a generative AI model that can create text, images, and code."
+    },
+    {
+      "id": 2,
+      "en": "What does AI stand for?",
+      "hi": "AI का पूरा नाम क्या है?",
+      "options": {
+        "A": "Artificial Intelligence",
+        "B": "Advanced Integration",
+        "C": "Automated Instruction",
+        "D": "Artificial Internet"
+      },
+      "answer": "A",
+      "explanation": "AI stands for Artificial Intelligence, the simulation of human intelligence processes by machines."
+    },
+    {
+      "id": 3,
+      "en": "Which of the following is NOT a type of machine learning?",
+      "hi": "निम्नलिखित में से कौन सा मशीन लर्निंग का प्रकार नहीं है?",
+      "options": {
+        "A": "Supervised Learning",
+        "B": "Unsupervised Learning",
+        "C": "Reinforcement Learning",
+        "D": "Descriptive Learning"
+      },
+      "answer": "D",
+      "explanation": "The main types of machine learning are supervised, unsupervised, and reinforcement learning."
+    },
+    {
+      "id": 4,
+      "en": "What is prompt engineering?",
+      "hi": "प्रम्ट इंजीनियरिंग क्या है?",
+      "options": {
+        "A": "Engineering prompts for fireworks",
+        "B": "Designing inputs to guide AI models",
+        "C": "Creating backup prompts",
+        "D": "Engineering paper prompts"
+      },
+      "answer": "B",
+      "explanation": "Prompt engineering is the practice of designing and optimizing inputs to guide AI model behavior."
+    },
+    {
+      "id": 5,
+      "en": "Which AI technique uses labeled training data?",
+      "hi": "किस एआई तकनीक ने लेबल्ड प्रशिक्षण डेटा का उपयोग किया?",
+      "options": {
+        "A": "Unsupervised learning",
+        "B": "Supervised learning",
+        "C": "Reinforcement learning",
+        "D": "Deep learning only"
+      },
+      "answer": "B",
+      "explanation": "Supervised learning uses labeled data where both inputs and correct outputs are provided."
+    },
+    {
+      "id": 6,
+      "en": "What is the Turing Test used for?",
+      "hi": "ट्यूरिंग टेस्ट किसके लिए उपयोग किया जाता है?",
+      "options": {
+        "A": "Testing computer hardware",
+        "B": "Determining if a machine can exhibit intelligent behavior",
+        "C": "Measuring processing speed",
+        "D": "Testing memory capacity"
+      },
+      "answer": "B",
+      "explanation": "The Turing Test evaluates a machine's ability to exhibit intelligent behavior equivalent to or indistinguishable from that of a human."
+    },
+    {
+      "id": 7,
+      "en": "Which of the following is a popular deep learning framework?",
+      "hi": "निम्नलिखित में से कौन सा लोकप्रिय डीप लर्निंगframework है?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "TensorFlow",
+        "C": "Windows 10",
+        "D": "Google Chrome"
+      },
+      "answer": "B",
+      "explanation": "TensorFlow is an open-source deep learning framework developed by Google."
+    },
+    {
+      "id": 8,
+      "en": "What is neural network?",
+      "hi": "न्यूरल नेटवर्क क्या है?",
+      "options": {
+        "A": "Network of neurons in brain only",
+        "B": "Computing system inspired by biological neural networks",
+        "C": "Type of computer network",
+        "D": "Network security system"
+      },
+      "answer": "B",
+      "explanation": "A neural network is a computing system inspired by the biological neural networks in animal brains."
+    },
+    {
+      "id": 9,
+      "en": "Which of the following is NOT a type of neural network?",
+      "hi": "निम्नलिखित में से कौन सा न्यूरल नेटवर्क का प्रकार नहीं है?",
+      "options": {
+        "A": "Feedforward neural network",
+        "B": "Recurrent neural network",
+        "C": "Convolutional neural network",
+        "D": "Spreadsheet neural network"
+      },
+      "answer": "D",
+      "explanation": "Feedforward, recurrent, and convolutional are standard neural network types."
+    },
+    {
+      "id": 10,
+      "en": "What is overfitting in machine learning?",
+      "hi": "मशीन लर्निंग में ओवरफिटिंग क्या है?",
+      "options": {
+        "A": "Model performs well on training data but poorly on new data",
+        "B": "Model is too simple",
+        "C": "Data is perfectly classified",
+        "D": "Features are reduced"
+      },
+      "answer": "A",
+      "explanation": "Overfitting occurs when a model learns training data too well, including noise, and performs poorly on unseen data."
+    },
+    {
+      "id": 11,
+      "en": "CPU stands for?",
+      "hi": "CPU का पूरा नाम क्या है?",
+      "options": {
+        "A": "Central Processing Unit",
+        "B": "Central Program Unit",
+        "C": "Computer Processing Unit",
+        "D": "Central Processing Utility"
+      },
+      "answer": "A",
+      "explanation": "CPU stands for Central Processing Unit, the primary component of a computer that performs instructions."
+    },
+    {
+      "id": 12,
+      "en": "The brain of the computer is?",
+      "hi": "कंप्यूटर का दिमाग कौन सा है?",
+      "options": {
+        "A": "Monitor",
+        "B": "Keyboard",
+        "C": "CPU",
+        "D": "Mouse"
+      },
+      "answer": "C",
+      "explanation": "CPU (Central Processing Unit) is called the brain of the computer."
+    },
+    {
+      "id": 13,
+      "en": "RAM is a type of?",
+      "hi": "RAM किस प्रकार की स्मृति है?",
+      "options": {
+        "A": "Non-volatile",
+        "B": "Volatile",
+        "C": "Secondary",
+        "D": "Permanent"
+      },
+      "answer": "B",
+      "explanation": "RAM (Random Access Memory) is volatile memory that loses data when power is off."
+    },
+    {
+      "id": 14,
+      "en": "ROM stands for?",
+      "hi": "ROM का पूरा नाम क्या है?",
+      "options": {
+        "A": "Read Only Memory",
+        "B": "Random Only Memory",
+        "C": "Read Only Module",
+        "D": "Random Only Module"
+      },
+      "answer": "A",
+      "explanation": "ROM stands for Read Only Memory, which retains data even when power is off."
+    },
+    {
+      "id": 15,
+      "en": "Which storage device is non-volatile?",
+      "hi": "निम्नलिखित में से कौन सा भंडारण उपकरण अस्थिर नहीं है?",
+      "options": {
+        "A": "RAM",
+        "B": "Cache",
+        "C": "ROM",
+        "D": "Register"
+      },
+      "answer": "C",
+      "explanation": "ROM is non-volatile memory that retains data without power."
+    },
+    {
+      "id": 16,
+      "en": "Binary number system uses base?",
+      "hi": "द्विआधारी संख्या पद्धति किस आधार का उपयोग करती है?",
+      "options": {
+        "A": "Base 8",
+        "B": "Base 10",
+        "C": "Base 2",
+        "D": "Base 16"
+      },
+      "answer": "C",
+      "explanation": "Binary number system uses base 2, with only digits 0 and 1."
+    },
+    {
+      "id": 17,
+      "en": "Hexadecimal system uses base?",
+      "hi": "हेक्साडेसिमल प्रणाली किस आधार का उपयोग करती है?",
+      "options": {
+        "A": "Base 8",
+        "B": "Base 10",
+        "C": "Base 2",
+        "D": "Base 16"
+      },
+      "answer": "D",
+      "explanation": "Hexadecimal uses base 16, with digits 0-9 and letters A-F."
+    },
+    {
+      "id": 18,
+      "en": "Convert decimal 10 to binary?",
+      "hi": "दशमलव 10 को द्विआधारी में बदलें?",
+      "options": {
+        "A": "1010",
+        "B": "1001",
+        "C": "1100",
+        "D": "1111"
+      },
+      "answer": "A",
+      "explanation": "Decimal 10 = 8 + 2 = 1010 in binary."
+    },
+    {
+      "id": 19,
+      "en": "Which of the following is an impact printer?",
+      "hi": "निम्नलिखित में से कौन प्रभावी प्रिंटर है?",
+      "options": {
+        "A": "Inkjet",
+        "B": "Laser",
+        "C": "Dot matrix",
+        "D": "Ink tank"
+      },
+      "answer": "C",
+      "explanation": "Dot matrix printers use a print head that strikes an ink ribbon."
+    },
+    {
+      "id": 20,
+      "en": "LAN stands for?",
+      "hi": "LAN का पूरा नाम क्या है?",
+      "options": {
+        "A": "Large Area Network",
+        "B": "Local Area Network",
+        "C": "Low Area Network",
+        "D": "Logical Area Network"
+      },
+      "answer": "B",
+      "explanation": "LAN stands for Local Area Network, connecting computers in a limited area."
+    },
+    {
+      "id": 21,
+      "en": "HTTP stands for?",
+      "hi": "HTTP का पूरा नाम क्या है?",
+      "options": {
+        "A": "Hyper Text Transfer Protocol",
+        "B": "High Text Transfer Protocol",
+        "C": "Hyper Transfer Text Protocol",
+        "D": "Hyper Text Transmission Protocol"
+      },
+      "answer": "A",
+      "explanation": "HTTP stands for Hyper Text Transfer Protocol, the foundation of data communication for the Web."
+    },
+    {
+      "id": 22,
+      "en": "Which of the following is a search engine?",
+      "hi": "निम्नलिखित में से कौन सा खोज इंजन है?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "Google Chrome",
+        "C": "Google Search",
+        "D": "Windows Media Player"
+      },
+      "answer": "C",
+      "explanation": "Google Search is a web search engine that searches the World Wide Web."
+    },
+    {
+      "id": 23,
+      "en": "PDF stands for?",
+      "hi": "PDF का पूरा नाम क्या है?",
+      "options": {
+        "A": "Portable Document Format",
+        "B": "Personal Document Format",
+        "C": "Print Document Format",
+        "D": "Private Document Format"
+      },
+      "answer": "A",
+      "explanation": "PDF stands for Portable Document Format, used for document exchange."
+    },
+    {
+      "id": 24,
+      "en": "URL stands for?",
+      "hi": "URL का पूरा नाम क्या है?",
+      "options": {
+        "A": "Uniform Resource Locator",
+        "B": "Universal Resource Locator",
+        "C": "Uniform Resource Link",
+        "D": "Universal Resource Link"
+      },
+      "answer": "A",
+      "explanation": "URL stands for Uniform Resource Locator, the address of a resource on the Internet."
+    },
+    {
+      "id": 25,
+      "en": "Wi-Fi uses which technology?",
+      "hi": "वाई-फाई किस तकनीक का उपयोग करती है?",
+      "options": {
+        "A": "Bluetooth",
+        "B": "Radio waves",
+        "C": "Infrared",
+        "D": "Wired connection"
+      },
+      "answer": "B",
+      "explanation": "Wi-Fi uses radio waves to provide wireless network connectivity."
+    },
+    {
+      "id": 26,
+      "en": "What is a firewall?",
+      "hi": "फायरवाल क्या है?",
+      "options": {
+        "A": "A wall made of fire",
+        "B": "Network security system that monitors and controls incoming and outgoing network traffic",
+        "C": "A type of antivirus scan",
+        "D": "A hardware component"
+      },
+      "answer": "B",
+      "explanation": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic based on predetermined security rules."
+    },
+    {
+      "id": 27,
+      "en": "Antivirus software protects against?",
+      "hi": "एंटीवायरस सॉफ्टवेयर किससे बचाता है?",
+      "options": {
+        "A": "Hardware failure",
+        "B": "Malware and viruses",
+        "C": "Power surges",
+        "D": "Network congestion"
+      },
+      "answer": "B",
+      "explanation": "Antivirus software detects, prevents, and removes malware and computer viruses."
+    },
+    {
+      "id": 28,
+      "en": "Which of the following is open-source AI model?",
+      "hi": "निम्नलिखित में से कौन ओपन-सोर्स एआई मॉडल है?",
+      "options": {
+        "A": "Proprietary GPT",
+        "B": "LLaMA",
+        "C": "ClosedAI",
+        "D": "PremiumBot"
+      },
+      "answer": "B",
+      "explanation": "LLaMA is a family of open-source large language models developed by Meta."
+    },
+    {
+      "id": 29,
+      "en": "Mobile OS Android is based on?",
+      "hi": "मोबाइल ऑपरेटिंग सिस्टम एंड्रॉइड किस पर आधारित है?",
+      "options": {
+        "A": "Linux kernel",
+        "B": "Windows kernel",
+        "C": "macOS kernel",
+        "D": "MS-DOS"
+      },
+      "answer": "A",
+      "explanation": "Android is based on the Linux kernel."
+    },
+    {
+      "id": 30,
+      "en": "What is Big Data?",
+      "hi": "बिग डेटा क्या है?",
+      "options": {
+        "A": "Large collection of data",
+        "B": "Data with volume, velocity, and variety",
+        "C": "Data stored in big computers",
+        "D": "Expensive data"
+      },
+      "answer": "B",
+      "explanation": "Big Data refers to data sets that are too large or complex to be dealt with by traditional data-processing application software."
+    },
+    {
+      "id": 31,
+      "en": "Cloud computing refers to?",
+      "hi": "क्लाउड कम्प्यूटिंग का क्या अर्थ है?",
+      "options": {
+        "A": "Computing in the clouds",
+        "B": "Using remote servers hosted on the internet to store, manage, and process data",
+        "C": "Computing with weather data",
+        "D": "Cloud storage only"
+      },
+      "answer": "B",
+      "explanation": "Cloud computing is the on-demand availability of computer system resources, especially data storage and computing power, without direct active management by the user."
+    },
+    {
+      "id": 32,
+      "en": "IP address version 4 uses how many bits?",
+      "hi": "आईपी एड्रेस वर्जन 4 कितने बिट्स का उपयोग करता है?",
+      "options": {
+        "A": "32 bits",
+        "B": "64 bits",
+        "C": "128 bits",
+        "D": "16 bits"
+      },
+      "answer": "A",
+      "explanation": "IPv4 addresses are 32-bit numbers typically represented in dotted decimal notation."
+    },
+    {
+      "id": 33,
+      "en": "HTTPS is secured version of?",
+      "hi": "HTTPS सुरक्षित संस्करण है?",
+      "options": {
+        "A": "HTTP",
+        "B": "FTP",
+        "C": "SMTP",
+        "D": "SNMP"
+      },
+      "answer": "A",
+      "explanation": "HTTPS (HTTP Secure) is the secure version of HTTP, using SSL/TLS encryption."
+    },
+    {
+      "id": 34,
+      "en": "Which of the following is a programming language for AI?",
+      "hi": "निम्नलिखित में से कौन एआई के लिए प्रोग्रामिंग भाषा है?",
+      "options": {
+        "A": "COBOL",
+        "B": "Python",
+        "C": "FORTRAN",
+        "D": "Assembly"
+      },
+      "answer": "B",
+      "explanation": "Python is the most popular programming language for AI and machine learning."
+    },
+    {
+      "id": 35,
+      "en": "DNS stands for?",
+      "hi": "DNS का पूरा नाम क्या है?",
+      "options": {
+        "A": "Domain Name System",
+        "B": "Data Name System",
+        "C": "Domain Network System",
+        "D": "Dial-up Network System"
+      },
+      "answer": "A",
+      "explanation": "DNS stands for Domain Name System, which translates domain names to IP addresses."
+    },
+    {
+      "id": 36,
+      "en": "SMTP stands for?",
+      "hi": "SMTP का पूरा नाम क्या है?",
+      "options": {
+        "A": "Simple Mail Transfer Protocol",
+        "B": "Simple Mail Transfer Process",
+        "C": "Standard Mail Transfer Protocol",
+        "D": "Simple Mail Transfer Program"
+      },
+      "answer": "A",
+      "explanation": "SMTP stands for Simple Mail Transfer Protocol, used for sending emails."
+    },
+    {
+      "id": 37,
+      "en": "Which of the following is NOT a browser?",
+      "hi": "निम्नलिखित में से कौन ब्राउज़र नहीं है?",
+      "options": {
+        "A": "Chrome",
+        "B": "Firefox",
+        "C": "Safari",
+        "D": "Excel"
+      },
+      "answer": "D",
+      "explanation": "Microsoft Excel is a spreadsheet application, not a web browser."
+    },
+    {
+      "id": 38,
+      "en": "PDF reader is used to?",
+      "hi": "PDF reader किसके लिए उपयोग किया जाता है?",
+      "options": {
+        "A": "Create documents",
+        "B": "View and print PDF files",
+        "C": "Edit documents extensively",
+        "D": "Convert to Word only"
+      },
+      "answer": "B",
+      "explanation": "PDF readers like Adobe Reader are used to view, print, and sometimes add annotations to PDF files."
+    },
+    {
+      "id": 39,
+      "en": "WiMAX is a?",
+      "hi": "WiMAX एक है?",
+      "options": {
+        "A": "4G mobile network",
+        "B": "Wireless metropolitan area network",
+        "C": "Bluetooth standard",
+        "D": "Fiber optic technology"
+      },
+      "answer": "B",
+      "explanation": "WiMAX (Worldwide Interoperability for Microwave Access) is a wireless metropolitan area network standard."
+    },
+    {
+      "id": 40,
+      "en": "Malware is short for?",
+      "hi": "मैलवेयर छोटा है?",
+      "options": {
+        "A": "Malicious software",
+        "B": "Machine language",
+        "C": "Medium language",
+        "D": "Main software"
+      },
+      "answer": "A",
+      "explanation": "Malware is short for malicious software, designed to damage or gain unauthorized access to a computer system."
+    },
+    {
+      "id": 41,
+      "en": "Spyware secretly monitors?",
+      "hi": "स्पाइवेयर गुप्त रूप से निगरानी करता है?",
+      "options": {
+        "A": "Computer performance",
+        "B": "User activity",
+        "C": "Network speed",
+        "D": "Power consumption"
+      },
+      "answer": "B",
+      "explanation": "Spyware is malicious software that secretly monitors and collects user information."
+    },
+    {
+      "id": 42,
+      "en": "Phishing is a type of?",
+      "hi": "फ़िशिंग किस प्रकार की है?",
+      "options": {
+        "A": "Antivirus software",
+        "B": "Social engineering attack",
+        "C": "Firewall",
+        "D": "Encryption method"
+      },
+      "answer": "B",
+      "explanation": "Phishing is a social engineering attack used to steal user data including login credentials and credit card numbers."
+    },
+    {
+      "id": 43,
+      "en": "Two-factor authentication uses?",
+      "hi": "द्वि-कारक प्रमाणीकरण किसका उपयोग करता है?",
+      "options": {
+        "A": "Just a password",
+        "B": "Password and second factor",
+        "C": "Biometrics only",
+        "D": "Security questions only"
+      },
+      "answer": "B",
+      "explanation": "Two-factor authentication (2FA) requires both something you know (password) and something you have (second factor)."
+    },
+    {
+      "id": 44,
+      "en": "Cookie is a?",
+      "hi": "कुकी एक है?",
+      "options": {
+        "A": "Malware",
+        "B": "Text file stored by web browser",
+        "C": "Computer virus",
+        "D": "Programming language"
+      },
+      "answer": "B",
+      "explanation": "A cookie is a small text file stored on a user's computer by a web browser."
+    },
+    {
+      "id": 45,
+      "en": "ISP stands for?",
+      "hi": "ISP का पूरा नाम क्या है?",
+      "options": {
+        "A": "Internet Service Provider",
+        "B": "Internal Service Provider",
+        "C": "Internet Security Provider",
+        "D": "Internet Software Provider"
+      },
+      "answer": "A",
+      "explanation": "ISP stands for Internet Service Provider, a company that provides Internet services."
+    },
+    {
+      "id": 46,
+      "en": "Mail merge is feature of?",
+      "hi": "मेल मर्ज किसकी विशेषता है?",
+      "options": {
+        "A": "Microsoft Excel",
+        "B": "Microsoft Word",
+        "C": "Microsoft PowerPoint",
+        "D": "Microsoft Access"
+      },
+      "answer": "B",
+      "explanation": "Mail merge is a feature in Microsoft Word that creates multiple documents from a template and a data source."
+    },
+    {
+      "id": 47,
+      "en": "Pivot table is feature of?",
+      "hi": "पिवट टेबल किसकी विशेषता है?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "Microsoft Excel",
+        "C": "Microsoft PowerPoint",
+        "D": "Microsoft Outlook"
+      },
+      "answer": "B",
+      "explanation": "Pivot tables are a feature of Microsoft Excel used for data analysis and summarization."
+    },
+    {
+      "id": 48,
+      "en": "VLOOKUP is function in?",
+      "hi": "VLOOKUP फ़ंक्शन किसमें है?",
+      "options": {
+        "A": "Microsoft Word",
+        "B": "Microsoft Excel",
+        "C": "Microsoft PowerPoint",
+        "D": "Microsoft Access"
+      },
+      "answer": "B",
+      "explanation": "VLOOKUP is a function in Microsoft Excel that searches for a value in the first column of a range and returns a value in the same row from another column."
+    },
+    {
+      "id": 49,
+      "en": "AI model that processes natural language is called?",
+      "hi": "प्राकृतिक भाषा को संसाधित करने वाला एआई मॉडल कहलाता है?",
+      "options": {
+        "A": "Computer Vision",
+        "B": "Natural Language Processing (NLP)",
+        "C": "Robotics",
+        "D": "Expert System"
+      },
+      "answer": "B",
+      "explanation": "NLP (Natural Language Processing) is the field of AI that gives computers the ability to understand text and spoken words."
+    },
+    {
+      "id": 50,
+      "en": "The first generation computers used?",
+      "hi": "प्रथम पीढ़ी के कंप्यूटरों ने उपयोग किया?",
+      "options": {
+        "A": "Transistors",
+        "B": "Vacuum tubes",
+        "C": "Integrated circuits",
+        "D": "Microprocessors"
+      },
+      "answer": "B",
+      "explanation": "First generation computers (1940s-1950s) used vacuum tubes for circuitry and magnetic drums for memory."
+    }
+  ]
+}
