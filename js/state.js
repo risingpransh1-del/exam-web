@@ -1,0 +1,31 @@
+export const CATEGORIES = [
+  { id: 'all', label: 'All Papers' },
+  { id: 'gs', label: 'GS' },
+  { id: 'computer', label: 'Computer' },
+  { id: 'maths', label: 'Maths' },
+  { id: 'pgt', label: 'PGT' },
+  { id: 'old-tgt', label: 'Old TGT' },
+  { id: 'upcoming-tgt', label: 'Upcoming TGT' },
+];
+
+export const state = {
+  meta: null,
+  catalogMeta: null,
+  questions: [],
+  answers: {},
+  idx: 0,
+  timerId: null,
+  timerDeadline: 0,
+  secondsLeft: 0,
+  results: null,
+  filter: 'all',
+  papers: [],
+  cat: 'all',
+  currentAttempt: null,
+  attempts: [],
+  viewingIndex: 0,
+  submitting: false,
+  storageError: false,
+  lastSavedAt: 0,
+  lastTimerSaveAt: 0,
+};
