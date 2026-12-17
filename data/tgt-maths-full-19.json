@@ -1,0 +1,1692 @@
+{
+ "id": "tgt-maths-full-19",
+ "title": "UP TGT Maths — Complete Model Paper 19 (Advt. 07/2026 — TGT Pattern)",
+ "subject": "General Studies + Mathematics (Subject Code 07)",
+ "subjectCode": "07",
+ "language": "bilingual",
+ "questions": [
+  {
+   "id": 1,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "In the ICC Champions Trophy final played at Dubai on 9 March 2025, India lifted the title by defeating:",
+   "hi": "9 मार्च 2025 को दुबई में खेले गए आईसीसी चैंपियंस ट्रॉफी के फाइनल में भारत ने किस टीम को हराकर खिताब जीता?",
+   "options": {
+    "A": "South Africa",
+    "B": "Australia",
+    "C": "Pakistan",
+    "D": "New Zealand"
+   },
+   "answer": "D",
+   "explanation": "India beat New Zealand by 4 wickets in the 2025 Champions Trophy final at Dubai."
+  },
+  {
+   "id": 2,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "In May 2025, Neeraj Chopra became the first Indian to cross 90 metres in the javelin throw, recording 90.23 m at which event?",
+   "hi": "मई 2025 में नीरज चोपड़ा 90.23 मीटर थ्रो के साथ भाला फेंक में 90 मीटर का आंकड़ा पार करने वाले पहले भारतीय बने; यह किस प्रतियोगिता में हुआ?",
+   "options": {
+    "A": "Doha Diamond League",
+    "B": "World Athletics Championships",
+    "C": "Asian Games",
+    "D": "Paris Olympics"
+   },
+   "answer": "A",
+   "explanation": "He crossed 90 m at the Doha Diamond League on 16 May 2025."
+  },
+  {
+   "id": 3,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "In May 2025, Virat Kohli announced his retirement from which format of international cricket?",
+   "hi": "मई 2025 में विराट कोहली ने अंतरराष्ट्रीय क्रिकेट के किस प्रारूप से संन्यास की घोषणा की?",
+   "options": {
+    "A": "ODI cricket",
+    "B": "T20 International",
+    "C": "All international cricket",
+    "D": "Test cricket"
+   },
+   "answer": "D",
+   "explanation": "Kohli retired from Test cricket in May 2025 (9,230 runs in 123 Tests)."
+  },
+  {
+   "id": 4,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Rowlatt Satyagraha of 1919 was launched by Mahatma Gandhi because the Rowlatt Act authorised the government to:",
+   "hi": "1919 की रौलेट सत्याग्रह गाँधीजी द्वारा इसलिए शुरू की गई क्योंकि रौलेट अधिनियम सरकार को किसकी शक्ति देता था?",
+   "options": {
+    "A": "Levy salt tax",
+    "B": "Partition Bengal",
+    "C": "Detain political suspects without trial",
+    "D": "Restrict vernacular press"
+   },
+   "answer": "C",
+   "explanation": "The Rowlatt Act allowed detention of political suspects without trial."
+  },
+  {
+   "id": 5,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Cripps Mission of 1942 failed primarily because its offer of dominion status to India was:",
+   "hi": "1942 का क्रिप्स मिशन मुख्यतः इसलिए असफल रहा क्योंकि भारत को दिया गया डोमिनियन स्तर का प्रस्ताव:",
+   "options": {
+    "A": "Deferred until after the Second World War",
+    "B": "Limited to princely states only",
+    "C": "Conditional on accepting Partition",
+    "D": "Withdrawn by the Viceroy"
+   },
+   "answer": "A",
+   "explanation": "Dominion status was promised only after the war — a 'post-dated cheque' as Gandhi put it."
+  },
+  {
+   "id": 6,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Poona Pact of 1932 between Mahatma Gandhi and Dr. B.R. Ambedkar concerned:",
+   "hi": "1932 का पूना पैक्ट महात्मा गाँधी तथा डॉ. बी.आर. अम्बेडकर के बीच किस विषय पर था?",
+   "options": {
+    "A": "Separate electorates for Muslims",
+    "B": "Reserved seats for the Depressed Classes within joint electorates",
+    "C": "Participation in Round Table Conferences",
+    "D": "Division of Bengal"
+   },
+   "answer": "B",
+   "explanation": "It replaced separate electorates for Depressed Classes with reserved seats in joint electorates."
+  },
+  {
+   "id": 7,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Ghadar Party, founded in 1913 at San Francisco by Lala Har Dayal and Indian expatriates, aimed at:",
+   "hi": "1913 में सैन फ्रांसिस्को में लाला हरदयाल तथा भारतीय प्रवासियों द्वारा स्थापित ग़दर पार्टी का लक्ष्य था:",
+   "options": {
+    "A": "Armed overthrow of British rule in India",
+    "B": "Separate Sikh homeland",
+    "C": "Social reform within India",
+    "D": "Dominion status through negotiations"
+   },
+   "answer": "A",
+   "explanation": "It aimed to overthrow British rule in India through armed revolt."
+  },
+  {
+   "id": 8,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Moplah Rebellion of 1921, linked with the Khilafat and agrarian grievances, erupted in which region?",
+   "hi": "खिलाफत तथा कृषक शिकायतों से जुड़ा 1921 का मोपला विद्रोह किस क्षेत्र में भड़का?",
+   "options": {
+    "A": "Punjab",
+    "B": "Malabar region of Kerala",
+    "C": "Bengal",
+    "D": "Hyderabad"
+   },
+   "answer": "B",
+   "explanation": "It broke out in the Malabar region of present-day Kerala."
+  },
+  {
+   "id": 9,
+   "section": "General Knowledge — Polity & Education",
+   "en": "Article 46 of the Directive Principles of State Policy directs the State to promote with special care the educational and economic interests of:",
+   "hi": "राज्य के नीति-निर्देशक तत्वों का अनुच्छेद 46 राज्य को किनकी शैक्षिक व आर्थिक हितों की विशेष देखभाल से प्रोत्साहन करने का निर्देश देता है?",
+   "options": {
+    "A": "Women and children only",
+    "B": "Urban poor only",
+    "C": "The weaker sections, in particular the Scheduled Castes and Scheduled Tribes",
+    "D": "Religious minorities only"
+   },
+   "answer": "C",
+   "explanation": "Article 46 concerns the weaker sections, particularly SCs and STs."
+  },
+  {
+   "id": 10,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The National Education Policy 2020 has set a target Gross Enrolment Ratio (GER) in higher education of what figure by 2035?",
+   "hi": "राष्ट्रीय शिक्षा नीति 2020 ने उच्च शिक्षा में 2035 तक सकल नामांकन अनुपात (GER) का कितना लक्ष्य रखा है?",
+   "options": {
+    "A": "30%",
+    "B": "50%",
+    "C": "75%",
+    "D": "100%"
+   },
+   "answer": "B",
+   "explanation": "NEP 2020 targets 50% GER in higher education by 2035."
+  },
+  {
+   "id": 11,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The power of Parliament to amend the Constitution by way of addition, variation or repeal is laid down in:",
+   "hi": "जोड़, परिवर्तन या निरसन द्वारा संविधान में संशोधन करने की संसद की शक्ति किस अनुच्छेद में निहित है?",
+   "options": {
+    "A": "Article 368",
+    "B": "Article 370",
+    "C": "Article 356",
+    "D": "Article 32"
+   },
+   "answer": "A",
+   "explanation": "Article 368 provides the procedure for constitutional amendment."
+  },
+  {
+   "id": 12,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The original jurisdiction of the Supreme Court, covering disputes between the Union and States, is conferred by:",
+   "hi": "संघ और राज्यों के बीच विवादों से जुड़ा सर्वोच्च न्यायालय का मूल क्षेत्राधिकार किस अनुच्छेद से प्राप्त होता है?",
+   "options": {
+    "A": "Article 32",
+    "B": "Article 131",
+    "C": "Article 143",
+    "D": "Article 226"
+   },
+   "answer": "B",
+   "explanation": "Article 131 confers original jurisdiction for Union–State disputes."
+  },
+  {
+   "id": 13,
+   "section": "General Knowledge — Polity & Education",
+   "en": "Operation Blackboard, launched in 1987–88, aimed at:",
+   "hi": "1987–88 में शुरू की गई 'ऑपरेशन ब्लैकबोर्ड' का लक्ष्य था:",
+   "options": {
+    "A": "Midday meals in all districts",
+    "B": "Computer literacy in schools",
+    "C": "Free secondary education for all",
+    "D": "Providing minimum essential facilities to primary schools"
+   },
+   "answer": "D",
+   "explanation": "It aimed at providing minimum essential facilities — rooms, teachers, teaching aids — to every primary school."
+  },
+  {
+   "id": 14,
+   "section": "General Knowledge — Economy",
+   "en": "Under India's flexible inflation-targeting framework, the RBI is required to target CPI (combined) inflation at:",
+   "hi": "भारत की लचीली मुद्रास्फीति-लक्ष्यीकरण व्यवस्था में RBI को CPI (संयुक्त) मुद्रास्फीति का लक्ष्य रखना है:",
+   "options": {
+    "A": "4% with a band of ±2%",
+    "B": "6% with a band of ±2%",
+    "C": "2% with a band of ±1%",
+    "D": "5% flat"
+   },
+   "answer": "A",
+   "explanation": "Target: 4% with a tolerance band of ±2%."
+  },
+  {
+   "id": 15,
+   "section": "General Knowledge — Economy",
+   "en": "Which of the following is an example of a direct tax in India?",
+   "hi": "निम्न में से कौन सा भारत में प्रत्यक्ष कर का उदाहरण है?",
+   "options": {
+    "A": "GST",
+    "B": "Excise duty",
+    "C": "Corporation tax",
+    "D": "Customs duty"
+   },
+   "answer": "C",
+   "explanation": "Corporation tax is levied directly on company income; GST, customs and excise are indirect."
+  },
+  {
+   "id": 16,
+   "section": "General Knowledge — Economy",
+   "en": "The primary deficit of the government is obtained by subtracting which component from the fiscal deficit?",
+   "hi": "सरकार का प्राथमिक घाटा राजकोषीय घाटे में से किस घटक को घटाकर प्राप्त होता है?",
+   "options": {
+    "A": "Interest payments",
+    "B": "Capital expenditure",
+    "C": "Tax revenue",
+    "D": "Revenue deficit"
+   },
+   "answer": "A",
+   "explanation": "Primary deficit = fiscal deficit − interest payments."
+  },
+  {
+   "id": 17,
+   "section": "General Knowledge — Economy",
+   "en": "The difference between 'devaluation' and 'depreciation' of a currency is that depreciation refers to:",
+   "hi": "'मूल्यह्रास' (devaluation) और 'अवमूल्यन' (depreciation) में अंतर यह है कि depreciation का अर्थ है:",
+   "options": {
+    "A": "A rise in value under any regime",
+    "B": "A fall in value under a floating, market-determined exchange rate",
+    "C": "A change caused only by inflation",
+    "D": "A deliberate official reduction under a fixed rate"
+   },
+   "answer": "B",
+   "explanation": "Depreciation is a fall in value under a market-determined (floating) exchange-rate regime."
+  },
+  {
+   "id": 18,
+   "section": "General Knowledge — Economy",
+   "en": "The Tendulkar Committee, appointed by the Planning Commission, is associated with the estimation of:",
+   "hi": "योजना आयोग द्वारा नियुक्त तेंदुलकर समिति का संबंध किसके आकलन से है?",
+   "options": {
+    "A": "Agricultural subsidies",
+    "B": "The poverty line in India",
+    "C": "Non-performing assets",
+    "D": "Foreign direct investment caps"
+   },
+   "answer": "B",
+   "explanation": "The Suresh Tendulkar Committee (2005) revised the methodology for estimating poverty."
+  },
+  {
+   "id": 19,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The longest river of peninsular India, also called the 'Dakshin Ganga', is:",
+   "hi": "प्रायद्वीपीय भारत की सबसे लंबी नदी, जिसे 'दक्षिण गंगा' भी कहा जाता है:",
+   "options": {
+    "A": "Narmada",
+    "B": "Krishna",
+    "C": "Kaveri",
+    "D": "Godavari"
+   },
+   "answer": "D",
+   "explanation": "The Godavari (~1465 km) is the longest peninsular river."
+  },
+  {
+   "id": 20,
+   "section": "General Knowledge — Geography & Population",
+   "en": "Duncan Passage in the Andaman and Nicobar Islands separates:",
+   "hi": "अंडमान-निकोबार में डंकन जलसंधि किन्हें अलग करती है?",
+   "options": {
+    "A": "South Andaman and Barren Island",
+    "B": "Little Andaman and Car Nicobar",
+    "C": "Great Andaman and Little Andaman",
+    "D": "North Andaman and Middle Andaman"
+   },
+   "answer": "C",
+   "explanation": "Duncan Passage lies between Great Andaman and Little Andaman."
+  },
+  {
+   "id": 21,
+   "section": "General Knowledge — Geography & Population",
+   "en": "Nathu La, a major Himalayan pass on the old Silk Route connecting India with Tibet, is located in:",
+   "hi": "भारत को तिब्बत से जोड़ने वाला प्राचीन रेशम मार्ग का प्रमुख हिमालयी दर्रा नाथू ला कहाँ स्थित है?",
+   "options": {
+    "A": "Sikkim",
+    "B": "Ladakh",
+    "C": "Arunachal Pradesh",
+    "D": "Himachal Pradesh"
+   },
+   "answer": "A",
+   "explanation": "Nathu La is in Sikkim."
+  },
+  {
+   "id": 22,
+   "section": "General Knowledge — Geography & Population",
+   "en": "Barren Island, the only confirmed active volcano of India, lies in:",
+   "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी 'बैरेन द्वीप' कहाँ स्थित है?",
+   "options": {
+    "A": "Lakshadweep",
+    "B": "The Bay of Bengal, off Odisha",
+    "C": "The Andaman Sea",
+    "D": "The Arabian Sea"
+   },
+   "answer": "C",
+   "explanation": "It lies in the Andaman Sea, east of Great Andaman."
+  },
+  {
+   "id": 23,
+   "section": "General Knowledge — Geography & Population",
+   "en": "As per India State of Forest Report assessments, the state with the largest area under forest cover is:",
+   "hi": "वन आवरण क्षेत्र के अनुसार सबसे अधिक वन क्षेत्र वाला राज्य कौन सा है?",
+   "options": {
+    "A": "Chhattisgarh",
+    "B": "Arunachal Pradesh",
+    "C": "Madhya Pradesh",
+    "D": "Maharashtra"
+   },
+   "answer": "C",
+   "explanation": "Madhya Pradesh has the largest forest cover by area."
+  },
+  {
+   "id": 24,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The state bird of Uttar Pradesh, a tall wetland crane, is:",
+   "hi": "उत्तर प्रदेश का राज्य पक्षी, एक लंबी आर्द्रभूमि-क्रेन, कौन सा है?",
+   "options": {
+    "A": "Indian peafowl",
+    "B": "Sarus crane",
+    "C": "Painted stork",
+    "D": "Great Indian bustard"
+   },
+   "answer": "B",
+   "explanation": "The Sarus crane is the state bird of UP."
+  },
+  {
+   "id": 25,
+   "section": "General Knowledge — Science & Health",
+   "en": "Atmospheric pressure is measured with which instrument?",
+   "hi": "वायुमंडलीय दाब किस यंत्र से मापा जाता है?",
+   "options": {
+    "A": "Seismograph",
+    "B": "Barometer",
+    "C": "Hygrometer",
+    "D": "Anemometer"
+   },
+   "answer": "B",
+   "explanation": "A barometer measures atmospheric pressure."
+  },
+  {
+   "id": 26,
+   "section": "General Knowledge — Science & Health",
+   "en": "Antibodies in the human immune system are produced primarily by which cells?",
+   "hi": "मानव प्रतिरक्षा तंत्र में एंटीबॉडी मुख्यतः किन कोशिकाओं द्वारा बनाई जाती हैं?",
+   "options": {
+    "A": "Red blood cells",
+    "B": "Neutrophils",
+    "C": "B-lymphocytes",
+    "D": "Platelets"
+   },
+   "answer": "C",
+   "explanation": "B-lymphocytes (plasma cells) produce antibodies."
+  },
+  {
+   "id": 27,
+   "section": "General Knowledge — Science & Health",
+   "en": "The Chandrayaan-1 mission (2008) is celebrated scientifically chiefly for:",
+   "hi": "चंद्रयान-1 मिशन (2008) वैज्ञानिक रूप से मुख्यतः किसके लिए प्रसिद्ध है?",
+   "options": {
+    "A": "Returning lunar soil samples",
+    "B": "Mapping Mars's moons",
+    "C": "Soft-landing a rover on the far side",
+    "D": "Detecting evidence of water molecules on the Moon"
+   },
+   "answer": "D",
+   "explanation": "Its Moon Impact Probe/M3 detected water molecules on the lunar surface."
+  },
+  {
+   "id": 28,
+   "section": "General Knowledge — Science & Health",
+   "en": "The Richter scale is used to measure:",
+   "hi": "रिक्टर स्केल किसे मापने के लिए प्रयुक्त होता है?",
+   "options": {
+    "A": "The magnitude of earthquakes",
+    "B": "Wind speed",
+    "C": "Ocean depth",
+    "D": "Sound intensity"
+   },
+   "answer": "A",
+   "explanation": "It measures the magnitude of earthquakes."
+  },
+  {
+   "id": 29,
+   "section": "General Knowledge — ICT",
+   "en": "In digital banking and two-factor authentication, 'OTP' stands for:",
+   "hi": "डिजिटल बैंकिंग तथा दो-कारक प्रमाणीकरण में 'OTP' का अर्थ है:",
+   "options": {
+    "A": "Official Token Password",
+    "B": "Open Transfer Process",
+    "C": "One-Time Password",
+    "D": "Online Transaction Protocol"
+   },
+   "answer": "C",
+   "explanation": "OTP = One-Time Password."
+  },
+  {
+   "id": 30,
+   "section": "General Knowledge — ICT",
+   "en": "In the context of email and messaging, 'spam' refers to:",
+   "hi": "ईमेल तथा मैसेजिंग के संदर्भ में 'स्पैम' का अर्थ है:",
+   "options": {
+    "A": "Messages sorted into folders",
+    "B": "Drafts saved for later",
+    "C": "Encrypted private messages",
+    "D": "Unsolicited bulk messages sent indiscriminately"
+   },
+   "answer": "D",
+   "explanation": "Spam is unsolicited bulk messages, often commercial or malicious."
+  },
+  {
+   "id": 31,
+   "section": "Commercial Mathematics",
+   "en": "Pipe A fills a cistern in 6 hours and pipe B in 9 hours. Both are opened together; after t hours, A is closed and B alone finishes the remaining work in exactly 3 hours. Find t.",
+   "hi": "नल A एक टंकी को 6 घंटे में तथा नल B 9 घंटे में भरता है। दोनों साथ खोले जाते हैं; t घंटे बाद A बंद कर दिया जाता है और B अकेले शेष भाग ठीक 3 घंटे में भरता है। t ज्ञात कीजिए।",
+   "options": {
+    "A": "t = 2 h",
+    "B": "t = 4 h",
+    "C": "t = 3 h",
+    "D": "t = 2.4 h"
+   },
+   "answer": "D",
+   "explanation": "B's last 3 h fill 3/9 = 1/3; together they did 2/3 at rate 5/18 ⇒ t = 12/5 = 2.4 h."
+  },
+  {
+   "id": 32,
+   "section": "Commercial Mathematics",
+   "en": "A trader buys an article for ₹480, marks it up and then sells it allowing an 8% discount, still earning 15% profit. Determine the marked price.",
+   "hi": "एक व्यापारी ₹480 में वस्तु खरीदता है, अंकित मूल्य पर 8% छूट देकर बेचता है और 15% लाभ कमाता है। अंकित मूल्य ज्ञात कीजिए।",
+   "options": {
+    "A": "₹550",
+    "B": "₹600",
+    "C": "₹620",
+    "D": "₹575"
+   },
+   "answer": "B",
+   "explanation": "SP = 480 × 1.15 = 552 = 0.92M ⇒ M = ₹600."
+  },
+  {
+   "id": 33,
+   "section": "Commercial Mathematics",
+   "en": "For which annual simple-interest rate r does ₹3600 amount to ₹4608 in 4 years?",
+   "hi": "वार्षिक साधारण ब्याज की किस दर r पर ₹3600, 4 वर्ष में ₹4608 हो जाती है?",
+   "options": {
+    "A": "r = 9%",
+    "B": "r = 7%",
+    "C": "r = 8%",
+    "D": "r = 6%"
+   },
+   "answer": "B",
+   "explanation": "SI = 1008 = 3600·4r/100 ⇒ r = 7%."
+  },
+  {
+   "id": 34,
+   "section": "Statistics",
+   "en": "For the data 3, 7, 8, 10, 20, determine the value of c that minimises the quantity Σ|xᵢ − c|.",
+   "hi": "आँकड़ों 3, 7, 8, 10, 20 के लिए राशि Σ|xᵢ − c| न्यूनतम होती है जब c बराबर हो:",
+   "options": {
+    "A": "9.6",
+    "B": "7",
+    "C": "10",
+    "D": "8"
+   },
+   "answer": "D",
+   "explanation": "Absolute deviations are minimised at the median = 8 (unlike squared deviations, minimised at the mean 9.6)."
+  },
+  {
+   "id": 35,
+   "section": "Statistics",
+   "en": "Each observation of a dataset with variance 16 is multiplied by 1.2. Which statement correctly gives the new variance?",
+   "hi": "प्रसरण 16 वाले समुच्चय के प्रत्येक प्रेक्षण को 1.2 से गुणा किया जाता है। नया प्रसरण कौन सा कथन सही बताता है?",
+   "options": {
+    "A": "23.04",
+    "B": "27.6",
+    "C": "16",
+    "D": "19.2"
+   },
+   "answer": "A",
+   "explanation": "Variance scales by 1.2² = 1.44 ⇒ 23.04."
+  },
+  {
+   "id": 36,
+   "section": "Statistics",
+   "en": "A weighted price index uses weights 2, 3 and 5 for three commodities whose price relatives are 110, 120 and 150. Compute the index number.",
+   "hi": "तीन वस्तुओं जिनके मूल्य-सापेक्ष 110, 120 तथा 150 हैं, हेतु भार 2, 3 और 5 का भारित मूल्य-सूचकांक ज्ञात कीजिए।",
+   "options": {
+    "A": "133",
+    "B": "138",
+    "C": "130",
+    "D": "126.67"
+   },
+   "answer": "A",
+   "explanation": "(2·110 + 3·120 + 5·150)/10 = 1330/10 = 133."
+  },
+  {
+   "id": 37,
+   "section": "Algebra",
+   "en": "Evaluate √(6 + 2√5) + √(6 − 2√5).",
+   "hi": "√(6 + 2√5) + √(6 − 2√5) का मान निकालिए।",
+   "options": {
+    "A": "√5",
+    "B": "4",
+    "C": "2√6",
+    "D": "2√5"
+   },
+   "answer": "D",
+   "explanation": "6 ± 2√5 = (√5 ± 1)² ⇒ sum = (√5+1) + (√5−1) = 2√5."
+  },
+  {
+   "id": 38,
+   "section": "Algebra",
+   "en": "Given log₁₀2 = 0.3010 and log₁₀7 = 0.8451, evaluate log₁₀0.875.",
+   "hi": "दिया गया है log₁₀2 = 0.3010 तथा log₁₀7 = 0.8451; log₁₀0.875 का मान निकालिए।",
+   "options": {
+    "A": "0.0579",
+    "B": "−0.1461",
+    "C": "−0.0579",
+    "D": "0.5440"
+   },
+   "answer": "C",
+   "explanation": "log 0.875 = log 7 − 3 log 2 = 0.8451 − 0.9030 = −0.0579."
+  },
+  {
+   "id": 39,
+   "section": "Algebra",
+   "en": "For which values of k does x² − 6x + k = 0 have two distinct real roots?",
+   "hi": "k के किन मानों के लिए समीकरण x² − 6x + k = 0 के दो भिन्न वास्तविक मूल हैं?",
+   "options": {
+    "A": "k < 9",
+    "B": "k ≤ 9",
+    "C": "k > −9",
+    "D": "k > 9"
+   },
+   "answer": "A",
+   "explanation": "36 − 4k > 0 ⇒ k < 9."
+  },
+  {
+   "id": 40,
+   "section": "Algebra",
+   "en": "If (x + 1) and (x + 2) are factors of x³ + ax² + bx − 2, determine a + b.",
+   "hi": "यदि (x + 1) तथा (x + 2) बहुपद x³ + ax² + bx − 2 के गुणनखंड हैं, तो a + b ज्ञात कीजिए।",
+   "options": {
+    "A": "−1",
+    "B": "1",
+    "C": "3",
+    "D": "5"
+   },
+   "answer": "B",
+   "explanation": "a − b = 3 and 2a − b = 5 ⇒ a = 2, b = −1 ⇒ a + b = 1."
+  },
+  {
+   "id": 41,
+   "section": "Algebra",
+   "en": "For which values of t are the lines tx + 3y = 6 and x + ty = 2 parallel (no solution)?",
+   "hi": "t के किन मानों के लिए रेखाएँ tx + 3y = 6 तथा x + ty = 2 समान्तर हैं (कोई हल नहीं)?",
+   "options": {
+    "A": "t = ±√3",
+    "B": "t = 3 only",
+    "C": "t = √3 only",
+    "D": "t = ±3"
+   },
+   "answer": "A",
+   "explanation": "t² = 3 ⇒ t = ±√3 (the constants' ratio 3 ≠ ±√3 ⇒ genuinely parallel)."
+  },
+  {
+   "id": 42,
+   "section": "Algebra",
+   "en": "Using Cramer's rule on the system 3x − 2y = 7, x + 4y = 7, evaluate x + y.",
+   "hi": "क्रैमर नियम से निकाय 3x − 2y = 7, x + 4y = 7 के लिए x + y का मान निकालिए।",
+   "options": {
+    "A": "−1",
+    "B": "4",
+    "C": "3",
+    "D": "2"
+   },
+   "answer": "B",
+   "explanation": "x = 3, y = 1 ⇒ x + y = 4."
+  },
+  {
+   "id": 43,
+   "section": "Algebra",
+   "en": "If α and β are the roots of 2x² − 7x + 3 = 0, evaluate α²β + αβ².",
+   "hi": "यदि α तथा β समीकरण 2x² − 7x + 3 = 0 के मूल हैं, तो α²β + αβ² का मान निकालिए।",
+   "options": {
+    "A": "21/2",
+    "B": "7/2",
+    "C": "21/4",
+    "D": "10/4"
+   },
+   "answer": "C",
+   "explanation": "αβ(α + β) = (3/2)(7/2) = 21/4."
+  },
+  {
+   "id": 44,
+   "section": "Algebra",
+   "en": "For which value of k do the three numbers k − 1, k + 2 and 2k + 4 form a geometric progression?",
+   "hi": "k के किस मान के लिए तीन संख्याएँ k − 1, k + 2 तथा 2k + 4 गुणोत्तर श्रेणी में हैं?",
+   "options": {
+    "A": "k = 4 or −2",
+    "B": "k = 4 only",
+    "C": "k = −2 only",
+    "D": "No real k"
+   },
+   "answer": "B",
+   "explanation": "(k+2)² = (k−1)(2k+4) ⇒ k = 4 or −2; k = −2 gives (−3, 0, 0), not a GP ⇒ k = 4."
+  },
+  {
+   "id": 45,
+   "section": "Algebra",
+   "en": "How many three-digit even numbers with all digits distinct can be formed from {0, 1, 2, 3, 4, 5}?",
+   "hi": "{0, 1, 2, 3, 4, 5} से सभी अंक भिन्न वाली कितनी तीन-अंकीय सम संख्याएँ बनाई जा सकती हैं?",
+   "options": {
+    "A": "36",
+    "B": "48",
+    "C": "60",
+    "D": "52"
+   },
+   "answer": "D",
+   "explanation": "Units 0: 5·4 = 20; units 2 or 4: 2·4·4 = 32 ⇒ 52."
+  },
+  {
+   "id": 46,
+   "section": "Algebra",
+   "en": "How many subsets of {1, 2, …, 8} contain exactly one of the elements 1 and 2?",
+   "hi": "{1, 2, …, 8} के कितने उपसमुच्चयों में अवयवों 1 और 2 में से ठीक एक है?",
+   "options": {
+    "A": "128",
+    "B": "64",
+    "C": "96",
+    "D": "256"
+   },
+   "answer": "A",
+   "explanation": "Choose which of {1,2} is in (2 ways) × subsets of remaining 6 (2⁶) = 128."
+  },
+  {
+   "id": 47,
+   "section": "Algebra",
+   "en": "If 4ᵃ = 8ᵇ and 9ᵇ = 27ᶜ, determine the ratio a : c.",
+   "hi": "यदि 4ᵃ = 8ᵇ तथा 9ᵇ = 27ᶜ, तो a : c ज्ञात कीजिए।",
+   "options": {
+    "A": "9 : 4",
+    "B": "1 : 1",
+    "C": "3 : 2",
+    "D": "4 : 9"
+   },
+   "answer": "A",
+   "explanation": "2a = 3b and 2b = 3c ⇒ a/c = 9/4."
+  },
+  {
+   "id": 48,
+   "section": "Algebra",
+   "en": "For positive reals x, y with x + y = 6, find the minimum value of x² + 2y².",
+   "hi": "धनात्मक वास्तविक संख्याओं x, y के लिए जहाँ x + y = 6, x² + 2y² का न्यूनतम मान ज्ञात कीजिए।",
+   "options": {
+    "A": "18",
+    "B": "36",
+    "C": "24",
+    "D": "12"
+   },
+   "answer": "C",
+   "explanation": "f(x) = x² + 2(6−x)² = 3x² − 24x + 72; minimised at x = 4 ⇒ 24."
+  },
+  {
+   "id": 49,
+   "section": "Algebra",
+   "en": "Of all rectangles with perimeter 36 cm, the one with maximum area has side lengths:",
+   "hi": "परिमाप 36 सेमी वाले सभी आयतों में से अधिकतम क्षेत्रफल वाले आयत की भुजाएँ हैं:",
+   "options": {
+    "A": "4 cm × 14 cm",
+    "B": "8 cm × 10 cm",
+    "C": "9 cm × 9 cm",
+    "D": "6 cm × 12 cm"
+   },
+   "answer": "C",
+   "explanation": "Max area at x = y = 9 (square)."
+  },
+  {
+   "id": 50,
+   "section": "Algebra",
+   "en": "For which value of p is (x + 3) a factor of x³ + px² + 7x + 3?",
+   "hi": "p के किस मान के लिए (x + 3) बहुपद x³ + px² + 7x + 3 का गुणनखंड है?",
+   "options": {
+    "A": "p = 5",
+    "B": "p = −5",
+    "C": "p = 3",
+    "D": "p = 15"
+   },
+   "answer": "A",
+   "explanation": "−27 + 9p − 21 + 3 = 0 ⇒ p = 5."
+  },
+  {
+   "id": 51,
+   "section": "Algebra",
+   "en": "Evaluate 1·1! + 2·2! + 3·3! + … + 10·10!.",
+   "hi": "योग 1·1! + 2·2! + 3·3! + … + 10·10! का मान निकालिए।",
+   "options": {
+    "A": "10! − 1",
+    "B": "11!",
+    "C": "12! − 1",
+    "D": "11! − 1"
+   },
+   "answer": "D",
+   "explanation": "Σ k·k! = (n+1)! − 1 ⇒ 11! − 1 = 39916799."
+  },
+  {
+   "id": 52,
+   "section": "Algebra",
+   "en": "If x = 1 + √2, evaluate x − 1/x.",
+   "hi": "यदि x = 1 + √2, तो x − 1/x का मान निकालिए।",
+   "options": {
+    "A": "2√2",
+    "B": "1",
+    "C": "2",
+    "D": "√2"
+   },
+   "answer": "C",
+   "explanation": "1/x = √2 − 1 ⇒ x − 1/x = 2."
+  },
+  {
+   "id": 53,
+   "section": "Algebra",
+   "en": "For which value of k are k + 2, 4k − 6 and 3k − 2 in arithmetic progression?",
+   "hi": "k के किस मान के लिए k + 2, 4k − 6 तथा 3k − 2 समान्तर श्रेणी में हैं?",
+   "options": {
+    "A": "k = 2",
+    "B": "k = 5",
+    "C": "k = 3",
+    "D": "k = 4"
+   },
+   "answer": "C",
+   "explanation": "2(4k − 6) = (k+2) + (3k−2) ⇒ 8k − 12 = 4k ⇒ k = 3."
+  },
+  {
+   "id": 54,
+   "section": "Algebra",
+   "en": "How many positive divisors of 720 are multiples of 6?",
+   "hi": "720 के कितने धनात्मक भाजक 6 के गुणक हैं?",
+   "options": {
+    "A": "30",
+    "B": "16",
+    "C": "12",
+    "D": "20"
+   },
+   "answer": "B",
+   "explanation": "d = 6e with e | 120 ⇒ τ(120) = 16."
+  },
+  {
+   "id": 55,
+   "section": "Algebra",
+   "en": "Evaluate 1³ + 3³ + 5³ + … + 19³.",
+   "hi": "योग 1³ + 3³ + 5³ + … + 19³ का मान निकालिए।",
+   "options": {
+    "A": "19900",
+    "B": "3025",
+    "C": "9801",
+    "D": "10000"
+   },
+   "answer": "A",
+   "explanation": "Σ_{k=1}^{10}(2k−1)³ = n²(2n² − 1) with n = 10 ⇒ 100·199 = 19900."
+  },
+  {
+   "id": 56,
+   "section": "Probability",
+   "en": "A committee of 2 is chosen at random from 4 boys and 3 girls. Find the probability that exactly one girl is chosen.",
+   "hi": "4 लड़कों तथा 3 लड़कियों में से यादृच्छा 2 सदस्यों की समिति चुनी जाती है। ठीक एक लड़की चुने जाने की प्रायिकता ज्ञात कीजिए।",
+   "options": {
+    "A": "3/7",
+    "B": "1/2",
+    "C": "12/49",
+    "D": "4/7"
+   },
+   "answer": "D",
+   "explanation": "C(3,1)·C(4,1)/C(7,2) = 12/21 = 4/7."
+  },
+  {
+   "id": 57,
+   "section": "Probability",
+   "en": "A bag contains 4 white and b black balls. If the probability of drawing a white ball is 1/3, determine b.",
+   "hi": "एक थैले में 4 सफ़ेद तथा b काली गेंदें हैं। यदि सफ़ेद गेंद निकालने की प्रायिकता 1/3 है, तो b ज्ञात कीजिए।",
+   "options": {
+    "A": "b = 12",
+    "B": "b = 6",
+    "C": "b = 4",
+    "D": "b = 8"
+   },
+   "answer": "D",
+   "explanation": "4/(4+b) = 1/3 ⇒ b = 8."
+  },
+  {
+   "id": 58,
+   "section": "Probability",
+   "en": "Given P(A) = 0.5, P(A ∩ B) = 0.3 and P(A ∪ B) = 0.8, evaluate P(B′).",
+   "hi": "दिया गया है P(A) = 0.5, P(A ∩ B) = 0.3 तथा P(A ∪ B) = 0.8; P(B′) का मान निकालिए।",
+   "options": {
+    "A": "0.3",
+    "B": "0.4",
+    "C": "0.6",
+    "D": "0.2"
+   },
+   "answer": "B",
+   "explanation": "P(B) = 0.8 + 0.3 − 0.5 = 0.6 ⇒ P(B′) = 0.4."
+  },
+  {
+   "id": 59,
+   "section": "Set Theory & Groups",
+   "en": "If n(A) = 30, n(B) = 40 and n(A ∩ B) = 10, evaluate n(A Δ B).",
+   "hi": "यदि n(A) = 30, n(B) = 40 तथा n(A ∩ B) = 10, तो n(A Δ B) का मान निकालिए।",
+   "options": {
+    "A": "60",
+    "B": "40",
+    "C": "20",
+    "D": "50"
+   },
+   "answer": "D",
+   "explanation": "n(A∪B) = 60 ⇒ n(AΔB) = 60 − 10 = 50."
+  },
+  {
+   "id": 60,
+   "section": "Set Theory & Groups",
+   "en": "How many distinct reflexive relations are there on the set {1, 2}?",
+   "hi": "समुच्चय {1, 2} पर कितने भिन्न स्वतुल्य संबंध हो सकते हैं?",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "8",
+    "D": "16"
+   },
+   "answer": "A",
+   "explanation": "Must contain (1,1),(2,2); the two diagonal-free pairs are optional ⇒ 2² = 4."
+  },
+  {
+   "id": 61,
+   "section": "Set Theory & Groups",
+   "en": "On ℤ, define a R b iff |a − b| ≤ 1. Which statement correctly classifies the relation R?",
+   "hi": "ℤ पर संबंध a R b यदि और केवल यदि |a − b| ≤ 1 है। यह संबंध है:",
+   "options": {
+    "A": "An equivalence relation",
+    "B": "Reflexive only",
+    "C": "Transitive but not symmetric",
+    "D": "Reflexive and symmetric but not transitive"
+   },
+   "answer": "D",
+   "explanation": "Reflexive and symmetric; not transitive (0R1, 1R2 but not 0R2)."
+  },
+  {
+   "id": 62,
+   "section": "Set Theory & Groups",
+   "en": "How many generators does a cyclic group of order 10 have?",
+   "hi": "कोटि 10 के चक्रीय समूह के कितने जनक होते हैं?",
+   "options": {
+    "A": "2",
+    "B": "5",
+    "C": "4",
+    "D": "10"
+   },
+   "answer": "C",
+   "explanation": "φ(10) = 4."
+  },
+  {
+   "id": 63,
+   "section": "Set Theory & Groups",
+   "en": "In the group (ℤ₁₂, +), determine the subgroup generated by the subset {8, 10}.",
+   "hi": "समूह (ℤ₁₂, +) में {8, 10} द्वारा जनित उपसमूह है:",
+   "options": {
+    "A": "{0, 2, 4, 6, 8, 10}",
+    "B": "{0, 4, 8}",
+    "C": "{0, 6}",
+    "D": "ℤ₁₂"
+   },
+   "answer": "A",
+   "explanation": "gcd(8, 10, 12) = 2 ⇒ ⟨8,10⟩ = 2ℤ₁₂ = {0,2,4,6,8,10}."
+  },
+  {
+   "id": 64,
+   "section": "Set Theory & Groups",
+   "en": "A group of order 24 CANNOT have a subgroup of which of the following orders?",
+   "hi": "कोटि 24 के समूह में निम्न में से किस कोटि का उपसमूह संभव नहीं है?",
+   "options": {
+    "A": "6",
+    "B": "10",
+    "C": "12",
+    "D": "8"
+   },
+   "answer": "B",
+   "explanation": "By Lagrange, subgroup orders divide 24; 10 does not."
+  },
+  {
+   "id": 65,
+   "section": "Set Theory & Groups",
+   "en": "For the homomorphism φ: (ℤ,+) → (ℤ₁₀,+) given by φ(n) = 2n mod 10, determine the image of φ.",
+   "hi": "समाकारण φ: (ℤ,+) → (ℤ₁₀,+), φ(n) = 2n mod 10 के लिए φ का प्रतिबिम्ब ज्ञात कीजिए।",
+   "options": {
+    "A": "{0, 2, 4}",
+    "B": "{0, 5}",
+    "C": "ℤ₁₀",
+    "D": "{0, 2, 4, 6, 8}"
+   },
+   "answer": "D",
+   "explanation": "Image = {0, 2, 4, 6, 8} — the even residues mod 10."
+  },
+  {
+   "id": 66,
+   "section": "Set Theory & Groups",
+   "en": "In the symmetric group S₄, how many elements are 3-cycles?",
+   "hi": "सममित समूह S₄ में कितने अवयव 3-चक्र हैं?",
+   "options": {
+    "A": "9",
+    "B": "6",
+    "C": "8",
+    "D": "4"
+   },
+   "answer": "C",
+   "explanation": "C(4,3)·2! = 4·2 = 8."
+  },
+  {
+   "id": 67,
+   "section": "Set Theory & Groups",
+   "en": "Using mathematical induction, evaluate 1² + 3² + 5² + … + (2n − 1)².",
+   "hi": "गणितीय आगमन से योग 1² + 3² + 5² + … + (2n − 1)² का मान निकालिए।",
+   "options": {
+    "A": "n(n + 1)(2n + 1)/6",
+    "B": "n²(n − 1)²/4",
+    "C": "n(2n − 1)(2n + 1)/3",
+    "D": "n(2n + 1)(2n + 3)/3"
+   },
+   "answer": "C",
+   "explanation": "= n(2n−1)(2n+1)/3."
+  },
+  {
+   "id": 68,
+   "section": "Real Analysis",
+   "en": "Which of the following is a compact subset of ℝ?",
+   "hi": "निम्न में से कौन सा ℝ का संहत (compact) उपसमुच्चय है?",
+   "options": {
+    "A": "(0, 1)",
+    "B": "[0, ∞)",
+    "C": "ℝ",
+    "D": "[0, 1]"
+   },
+   "answer": "D",
+   "explanation": "Heine–Borel: closed and bounded ⇒ [0, 1]; the others are open or unbounded."
+  },
+  {
+   "id": 69,
+   "section": "Real Analysis",
+   "en": "Determine the derived set of S = {1 + 1/n : n ∈ ℕ} ∪ (2, 3) in ℝ.",
+   "hi": "ℝ में S = {1 + 1/n : n ∈ ℕ} ∪ (2, 3) का व्युत्पन्न समुच्चय ज्ञात कीजिए।",
+   "options": {
+    "A": "[2, 3]",
+    "B": "{1} ∪ [2, 3]",
+    "C": "{1, 2, 3}",
+    "D": "{1} ∪ (2, 3)"
+   },
+   "answer": "B",
+   "explanation": "1 is the limit point of the sequence; the interval contributes [2,3]."
+  },
+  {
+   "id": 70,
+   "section": "Real Analysis",
+   "en": "Which of the following real sequences is monotone but unbounded?",
+   "hi": "निम्न में से कौन सा वास्तविक अनुक्रम एकदिष्ट परंतु अपरिबद्ध है?",
+   "options": {
+    "A": "aₙ = (−1)ⁿ",
+    "B": "aₙ = 1/n",
+    "C": "aₙ = n",
+    "D": "aₙ = (−1)ⁿ/n"
+   },
+   "answer": "C",
+   "explanation": "aₙ = n is monotone increasing and unbounded; (−1)ⁿ is bounded-divergent."
+  },
+  {
+   "id": 71,
+   "section": "Real Analysis",
+   "en": "For which value of k is the function f(x) = (sin 2x)/x for x ≠ 0, with f(0) = k, continuous at x = 0?",
+   "hi": "k के किस मान के लिए x ≠ 0 हेतु f(x) = (sin 2x)/x, f(0) = k, x = 0 पर सतत है?",
+   "options": {
+    "A": "k = 1",
+    "B": "k = 4",
+    "C": "k = 2",
+    "D": "k = 0"
+   },
+   "answer": "C",
+   "explanation": "lim sin2x/x = 2 ⇒ k = 2."
+  },
+  {
+   "id": 72,
+   "section": "Real Analysis",
+   "en": "Evaluate lim_{x → 0} sin(3x)/tan(2x).",
+   "hi": "lim_{x → 0} sin(3x)/tan(2x) का मान निकालिए।",
+   "options": {
+    "A": "3/2",
+    "B": "1",
+    "C": "0",
+    "D": "3"
+   },
+   "answer": "A",
+   "explanation": "(3x)/(2x) → 3/2."
+  },
+  {
+   "id": 73,
+   "section": "Real Analysis",
+   "en": "For f(x) = x³ − x on [−1, 1], determine the set of values of c guaranteed by Rolle's theorem.",
+   "hi": "अन्तराल [−1, 1] पर f(x) = x³ − x हेतु रोले प्रमेय द्वारा सुनिश्चित c के मानों का समुच्चय ज्ञात कीजिए।",
+   "options": {
+    "A": "{1/√3}",
+    "B": "Rolle's theorem does not apply",
+    "C": "{0}",
+    "D": "{−1/√3, 1/√3}"
+   },
+   "answer": "D",
+   "explanation": "f′(c) = 3c² − 1 = 0 ⇒ c = ±1/√3 — two interior points."
+  },
+  {
+   "id": 74,
+   "section": "Real Analysis",
+   "en": "Every real-valued function continuous on the closed interval [0, 1] is necessarily:",
+   "hi": "बंद अन्तराल [0, 1] पर प्रत्येक सतत वास्तविक-मान फलन अनिवार्यतः है:",
+   "options": {
+    "A": "Bounded and attains both its maximum and minimum",
+    "B": "Monotone on [0, 1]",
+    "C": "Differentiable on (0, 1)",
+    "D": "Constant on some subinterval"
+   },
+   "answer": "A",
+   "explanation": "Extreme value theorem: bounded and attains its maximum and minimum."
+  },
+  {
+   "id": 75,
+   "section": "Real Analysis",
+   "en": "Find the supremum of the set {1 − 1/n² : n ∈ ℕ}.",
+   "hi": "समुच्चय {1 − 1/n² : n ∈ ℕ} का उपरी बंध (supremum) ज्ञात कीजिए।",
+   "options": {
+    "A": "The set has no supremum",
+    "B": "1/2",
+    "C": "1",
+    "D": "0"
+   },
+   "answer": "C",
+   "explanation": "Terms → 1 from below and never reach it ⇒ sup = 1."
+  },
+  {
+   "id": 76,
+   "section": "Trigonometry",
+   "en": "For which x ∈ (0, π/2) does 4tan²x − 4 sec x + 1 = 0 hold?",
+   "hi": "x ∈ (0, π/2) का कौन सा मान समीकरण 4tan²x − 4 sec x + 1 = 0 को संतुष्ट करता है?",
+   "options": {
+    "A": "x = tan⁻¹(2/3)",
+    "B": "x = cos⁻¹(2/3)",
+    "C": "x = π/3",
+    "D": "x = sin⁻¹(2/3)"
+   },
+   "answer": "B",
+   "explanation": "4(sec²x − 1) − 4 sec x + 1 = 0 ⇒ 4sec²x − 4sec x − 3 = 0 ⇒ sec x = 3/2 ⇒ x = cos⁻¹(2/3)."
+  },
+  {
+   "id": 77,
+   "section": "Trigonometry",
+   "en": "How many solutions does cos 2x = 1/2 have in [0, 2π]?",
+   "hi": "अन्तराल [0, 2π] में समीकरण cos 2x = 1/2 के कितने हल हैं?",
+   "options": {
+    "A": "3",
+    "B": "6",
+    "C": "2",
+    "D": "4"
+   },
+   "answer": "D",
+   "explanation": "2x = 60°, 300°, 420°, 660° ⇒ x = 30°, 150°, 210°, 330° ⇒ 4 solutions."
+  },
+  {
+   "id": 78,
+   "section": "Trigonometry",
+   "en": "If A is an obtuse angle with sin A = 1/3, evaluate cos A.",
+   "hi": "यदि A अधिक कोण है जहाँ sin A = 1/3, तो cos A का मान निकालिए।",
+   "options": {
+    "A": "1/3",
+    "B": "−8/9",
+    "C": "−2√2/3",
+    "D": "2√2/3"
+   },
+   "answer": "C",
+   "explanation": "cos²A = 8/9; A obtuse ⇒ cos A = −2√2/3."
+  },
+  {
+   "id": 79,
+   "section": "Trigonometry",
+   "en": "In ΔABC, A = 60°, b = 4 and c = 5. Evaluate the side a.",
+   "hi": "त्रिभुज ABC में A = 60°, b = 4 तथा c = 5 है। भुजा a का मान निकालिए।",
+   "options": {
+    "A": "√21",
+    "B": "3",
+    "C": "√41",
+    "D": "√61"
+   },
+   "answer": "A",
+   "explanation": "a² = 16 + 25 − 20 = 21 ⇒ a = √21."
+  },
+  {
+   "id": 80,
+   "section": "Trigonometry",
+   "en": "Evaluate sin 10° sin 30° sin 50° sin 70°.",
+   "hi": "sin 10° sin 30° sin 50° sin 70° का मान निकालिए।",
+   "options": {
+    "A": "1/8",
+    "B": "1/4",
+    "C": "1/16",
+    "D": "1/32"
+   },
+   "answer": "C",
+   "explanation": "sin θ sin(60°−θ) sin(60°+θ) = (1/4)sin 3θ ⇒ (1/4)(1/2)sin 30° = 1/16."
+  },
+  {
+   "id": 81,
+   "section": "Trigonometry",
+   "en": "For 0 < θ < π/2, find the minimum value of 2 tan²θ + 2 cot²θ − 1.",
+   "hi": "0 < θ < π/2 के लिए 2 tan²θ + 2 cot²θ − 1 का न्यूनतम मान ज्ञात कीजिए।",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "4",
+    "D": "3"
+   },
+   "answer": "D",
+   "explanation": "tan² + cot² ≥ 2 ⇒ 2·2 − 1 = 3, attained at θ = π/4."
+  },
+  {
+   "id": 82,
+   "section": "Trigonometry",
+   "en": "If sin A = 3/5 (A acute) and cos B = 12/13 (B acute), evaluate sin(A + B).",
+   "hi": "यदि sin A = 3/5 (A न्यून कोण) तथा cos B = 12/13 (B न्यून कोण), तो sin(A + B) का मान निकालिए।",
+   "options": {
+    "A": "33/65",
+    "B": "63/65",
+    "C": "16/65",
+    "D": "56/65"
+   },
+   "answer": "D",
+   "explanation": "(3/5)(12/13) + (4/5)(5/13) = 56/65."
+  },
+  {
+   "id": 83,
+   "section": "Trigonometry",
+   "en": "In ΔABC, a = 13, b = 14 and c = 15. Evaluate cos C.",
+   "hi": "त्रिभुज ABC में a = 13, b = 14 तथा c = 15 है। cos C का मान निकालिए।",
+   "options": {
+    "A": "12/13",
+    "B": "5/13",
+    "C": "1/2",
+    "D": "4/5"
+   },
+   "answer": "B",
+   "explanation": "cos C = (169 + 196 − 225)/(2·13·14) = 140/364 = 5/13."
+  },
+  {
+   "id": 84,
+   "section": "Complex Numbers",
+   "en": "Evaluate ((1 + i)/(1 − i))⁵.",
+   "hi": "((1 + i)/(1 − i))⁵ का मान निकालिए।",
+   "options": {
+    "A": "i",
+    "B": "−i",
+    "C": "−1",
+    "D": "1"
+   },
+   "answer": "A",
+   "explanation": "(1+i)/(1−i) = i ⇒ i⁵ = i."
+  },
+  {
+   "id": 85,
+   "section": "Complex Numbers",
+   "en": "As z varies over the circle |z| = 3, find the minimum value of |z − 3 − 4i|.",
+   "hi": "जैसे z वृत्त |z| = 3 पर बदलता है, |z − 3 − 4i| का न्यूनतम मान ज्ञात कीजिए।",
+   "options": {
+    "A": "5",
+    "B": "8",
+    "C": "2",
+    "D": "3"
+   },
+   "answer": "C",
+   "explanation": "Distance from (3,4) to origin is 5; min over the circle = 5 − 3 = 2."
+  },
+  {
+   "id": 86,
+   "section": "Complex Numbers",
+   "en": "If z·z̄ = 25 and Re(z) = 3, determine the complete set of possible values of Im(z).",
+   "hi": "यदि z·z̄ = 25 तथा Re(z) = 3, तो Im(z) के संभावित मानों का पूर्ण समुच्चय ज्ञात कीजिए।",
+   "options": {
+    "A": "{−4, 4}",
+    "B": "{4}",
+    "C": "{−3, 3}",
+    "D": "{−16, 16}"
+   },
+   "answer": "A",
+   "explanation": "|z| = 5 ⇒ Im(z)² = 25 − 9 = 16 ⇒ ±4."
+  },
+  {
+   "id": 87,
+   "section": "Complex Numbers",
+   "en": "Evaluate (cos θ + i sin θ)⁶ + (cos θ − i sin θ)⁶.",
+   "hi": "(cos θ + i sin θ)⁶ + (cos θ − i sin θ)⁶ का मान निकालिए।",
+   "options": {
+    "A": "2",
+    "B": "cos 6θ",
+    "C": "2 cos 6θ",
+    "D": "2 sin 6θ"
+   },
+   "answer": "C",
+   "explanation": "e^{6iθ} + e^{−6iθ} = 2 cos 6θ."
+  },
+  {
+   "id": 88,
+   "section": "Complex Numbers",
+   "en": "The angle of elevation of a cloud from a point 60 m above a lake is 30°, and the angle of depression of its reflection in the lake is 60°. Determine the height of the cloud above the lake.",
+   "hi": "झील के पृष्ठ से 60 मीटर ऊँचे बिंदु से बादल का उन्नयन कोण 30° तथा झील में उसके परावर्तन का अवनमन कोण 60° है। झील से बादल की ऊँचाई ज्ञात कीजिए।",
+   "options": {
+    "A": "60 m",
+    "B": "120 m",
+    "C": "90 m",
+    "D": "180 m"
+   },
+   "answer": "B",
+   "explanation": "(H+60)/(H−60) = tan60/tan30 = 3 ⇒ H + 60 = 3H − 180 ⇒ H = 120 m."
+  },
+  {
+   "id": 89,
+   "section": "Geometry",
+   "en": "The tangent from an external point P to a circle of radius 6 cm has length 8 cm. Find the distance of P from the centre.",
+   "hi": "त्रिज्या 6 सेमी के वृत्त पर बाह्य बिंदु P से खींची गई स्पर्शरेखा की लम्बाई 8 सेमी है। केन्द्र से P की दूरी ज्ञात कीजिए।",
+   "options": {
+    "A": "10 cm",
+    "B": "14 cm",
+    "C": "2 cm",
+    "D": "√28 cm"
+   },
+   "answer": "A",
+   "explanation": "OP = √(64 + 36) = 10 cm."
+  },
+  {
+   "id": 90,
+   "section": "Geometry",
+   "en": "Two parallel chords of lengths 10 cm and 24 cm lie on opposite sides of the centre of a circle, and the distance between them is 17 cm. Find the radius.",
+   "hi": "किसी वृत्त के केन्द्र के विपरीत ओर 10 सेमी तथा 24 सेमी की दो समान्तर जीवाएँ हैं और उनके बीच की दूरी 17 सेमी है। त्रिज्या ज्ञात कीजिए।",
+   "options": {
+    "A": "12 cm",
+    "B": "15 cm",
+    "C": "14 cm",
+    "D": "13 cm"
+   },
+   "answer": "D",
+   "explanation": "√(r²−25) + √(r²−144) = 17 ⇒ r = 13 (12 + 5)."
+  },
+  {
+   "id": 91,
+   "section": "Geometry",
+   "en": "Of all rectangles inscribed in a circle of radius 4, the one with maximum area has area:",
+   "hi": "त्रिज्या 4 के वृत्त में अंकित सभी आयतों में से अधिकतम क्षेत्रफल वाले आयत का क्षेत्रफल है:",
+   "options": {
+    "A": "8√2",
+    "B": "32",
+    "C": "16",
+    "D": "24"
+   },
+   "answer": "B",
+   "explanation": "Square with diagonal 8 ⇒ side 4√2 ⇒ area 32."
+  },
+  {
+   "id": 92,
+   "section": "Co-ordinate Geometry",
+   "en": "Find the acute angle between the lines x − y + 1 = 0 and √3x − y + 2 = 0.",
+   "hi": "रेखाओं x − y + 1 = 0 तथा √3x − y + 2 = 0 के बीच का न्यून कोण ज्ञात कीजिए।",
+   "options": {
+    "A": "45°",
+    "B": "15°",
+    "C": "60°",
+    "D": "30°"
+   },
+   "answer": "B",
+   "explanation": "Slopes 1 and √3 ⇒ tan θ = (√3 − 1)/(1 + √3) = 2 − √3 ⇒ θ = 15°."
+  },
+  {
+   "id": 93,
+   "section": "Co-ordinate Geometry",
+   "en": "For which value of a is the line ax + 2y = 4 parallel to 3x + 6y = 1?",
+   "hi": "a के किस मान के लिए रेखा ax + 2y = 4, रेखा 3x + 6y = 1 के समान्तर है?",
+   "options": {
+    "A": "a = 2",
+    "B": "a = 6",
+    "C": "a = 3",
+    "D": "a = 1"
+   },
+   "answer": "D",
+   "explanation": "−a/2 = −1/2 ⇒ a = 1."
+  },
+  {
+   "id": 94,
+   "section": "Co-ordinate Geometry",
+   "en": "For which values of k does kx² + 4xy + y² = 0 represent a pair of real and distinct straight lines?",
+   "hi": "k के किन मानों के लिए kx² + 4xy + y² = 0 वास्तविक एवं भिन्न रेखा-युग्म निरूपित करता है?",
+   "options": {
+    "A": "k = 4",
+    "B": "k < 4",
+    "C": "k > 4",
+    "D": "k < −4"
+   },
+   "answer": "B",
+   "explanation": "h² > ab ⇒ 4 − k > 0 ⇒ k < 4."
+  },
+  {
+   "id": 95,
+   "section": "Co-ordinate Geometry",
+   "en": "Among all straight lines passing through the point (3, 4), find the slope of the line whose distance from the origin is greatest.",
+   "hi": "बिंदु (3, 4) से जाने वाली सभी रेखाओं में से मूल बिंदु से अधिकतम दूरी वाली रेखा की प्रवणता ज्ञात कीजिए।",
+   "options": {
+    "A": "−4/3",
+    "B": "4/3",
+    "C": "−3/4",
+    "D": "3/4"
+   },
+   "answer": "C",
+   "explanation": "Max distance = |OP| = 5, attained when the line ⊥ OP ⇒ slope = −3/4."
+  },
+  {
+   "id": 96,
+   "section": "Co-ordinate Geometry",
+   "en": "Find the length of the tangent drawn from the point (5, 4) to the circle x² + y² = 25.",
+   "hi": "बिंदु (5, 4) से वृत्त x² + y² = 25 पर खींची गई स्पर्शरेखा की लम्बाई ज्ञात कीजिए।",
+   "options": {
+    "A": "5",
+    "B": "3",
+    "C": "√41",
+    "D": "4"
+   },
+   "answer": "D",
+   "explanation": "√(25 + 16 − 25) = 4."
+  },
+  {
+   "id": 97,
+   "section": "Co-ordinate Geometry",
+   "en": "For the ellipse 4x² + 9y² = 36, find the sum of the distances from any point on it to the two foci.",
+   "hi": "दीर्घवृत्त 4x² + 9y² = 36 के किसी बिंदु से दोनों नाभियों तक की दूरियों का योग बराबर है:",
+   "options": {
+    "A": "9",
+    "B": "3",
+    "C": "4",
+    "D": "6"
+   },
+   "answer": "D",
+   "explanation": "Sum of focal distances = 2a = 6."
+  },
+  {
+   "id": 98,
+   "section": "Co-ordinate Geometry",
+   "en": "The tangent to the curve y = x² − 4x + 5 at the point (1, 2) has what y-intercept?",
+   "hi": "वक्र y = x² − 4x + 5 के बिंदु (1, 2) पर स्पर्शरेखा का y-अंतःखंड क्या है?",
+   "options": {
+    "A": "5",
+    "B": "−2",
+    "C": "4",
+    "D": "2"
+   },
+   "answer": "C",
+   "explanation": "Slope = −2 ⇒ y = −2x + 4 ⇒ intercept 4."
+  },
+  {
+   "id": 99,
+   "section": "Co-ordinate Geometry",
+   "en": "For the hyperbola x²/16 − y²/9 = 1 with eccentricity e₁ and its conjugate hyperbola with eccentricity e₂, which relation holds?",
+   "hi": "अतिपरवलय x²/16 − y²/9 = 1 (उत्केन्द्रता e₁) तथा इसके संयुग्मी अतिपरवलय (उत्केन्द्रता e₂) के लिए कौन सा संबंध सत्य है?",
+   "options": {
+    "A": "e₁·e₂ = 1",
+    "B": "e₁ = e₂",
+    "C": "e₁ + e₂ = 1",
+    "D": "1/e₁² + 1/e₂² = 1"
+   },
+   "answer": "D",
+   "explanation": "e₁ = 5/4, e₂ = 5/3 ⇒ 1/e₁² + 1/e₂² = 16/25 + 9/25 = 1."
+  },
+  {
+   "id": 100,
+   "section": "Co-ordinate Geometry",
+   "en": "The plane 2x + 3y + 6z = 14 cuts the sphere x² + y² + z² = 49. Find the radius of the circle of section.",
+   "hi": "समतल 2x + 3y + 6z = 14 गोले x² + y² + z² = 49 को काटता है। प्रतिच्छेद-वृत्त की त्रिज्या ज्ञात कीजिए।",
+   "options": {
+    "A": "6",
+    "B": "3√5",
+    "C": "5√3",
+    "D": "2√11"
+   },
+   "answer": "B",
+   "explanation": "Distance = 14/7 = 2 ⇒ r = √(49 − 4) = √45 = 3√5."
+  },
+  {
+   "id": 101,
+   "section": "Calculus & Differential Equations",
+   "en": "If y = tan⁻¹x, evaluate d²y/dx² at x = 1.",
+   "hi": "यदि y = tan⁻¹x, तो x = 1 पर d²y/dx² का मान निकालिए।",
+   "options": {
+    "A": "−1/4",
+    "B": "1/2",
+    "C": "1/4",
+    "D": "−1/2"
+   },
+   "answer": "D",
+   "explanation": "y″ = −2x/(1 + x²)² = −2/4 = −1/2."
+  },
+  {
+   "id": 102,
+   "section": "Calculus & Differential Equations",
+   "en": "For which values of c does f(x) = x³ − 3cx + 4 possess both a local maximum and a local minimum?",
+   "hi": "c के किन मानों के लिए फलन f(x) = x³ − 3cx + 4 का स्थानीय उच्चिष्ठ और निम्निष्ठ दोनों हैं?",
+   "options": {
+    "A": "c > 0",
+    "B": "c < 0",
+    "C": "c ≥ 0",
+    "D": "Any real c"
+   },
+   "answer": "A",
+   "explanation": "f′ = 3x² − 3c needs two real roots ⇒ c > 0."
+  },
+  {
+   "id": 103,
+   "section": "Calculus & Differential Equations",
+   "en": "Evaluate ∫ x sin 2x dx.",
+   "hi": "∫ x sin 2x dx का मान निकालिए।",
+   "options": {
+    "A": "x sin 2x/2 + cos 2x/4 + C",
+    "B": "−x cos 2x/2 + sin 2x/4 + C",
+    "C": "−x cos 2x/2 − sin 2x/4 + C",
+    "D": "x cos 2x/2 + sin 2x/4 + C"
+   },
+   "answer": "B",
+   "explanation": "By parts ⇒ −x cos 2x/2 + sin 2x/4 + C."
+  },
+  {
+   "id": 104,
+   "section": "Calculus & Differential Equations",
+   "en": "The function f(x) = x³ − 9x² + 24x − 10 on [0, 4] attains its maximum value at:",
+   "hi": "अंतराल [0, 4] पर फलन f(x) = x³ − 9x² + 24x − 10 किस बिंदु पर अधिकतम प्राप्त करता है?",
+   "options": {
+    "A": "x = 2",
+    "B": "x = 3",
+    "C": "x = 4",
+    "D": "x = 0"
+   },
+   "answer": "A",
+   "explanation": "f′ = 3(x−2)(x−4) ⇒ x = 2 local max; f(2) = 10 > f(0) = −10 and f(4) = 6."
+  },
+  {
+   "id": 105,
+   "section": "Calculus & Differential Equations",
+   "en": "Evaluate ∫₀^{π/2} sin³x dx.",
+   "hi": "∫₀^{π/2} sin³x dx का मान निकालिए।",
+   "options": {
+    "A": "1",
+    "B": "π/4",
+    "C": "2/3",
+    "D": "1/3"
+   },
+   "answer": "C",
+   "explanation": "Wallis / direct ⇒ 2/3."
+  },
+  {
+   "id": 106,
+   "section": "Calculus & Differential Equations",
+   "en": "Find the area enclosed between the parabola y² = 4x and the line x = 4.",
+   "hi": "परवलय y² = 4x तथा रेखा x = 4 से घिरा क्षेत्रफल ज्ञात कीजिए।",
+   "options": {
+    "A": "8",
+    "B": "32/3",
+    "C": "16",
+    "D": "64/3"
+   },
+   "answer": "D",
+   "explanation": "∫₋₄⁴ (4 − y²/4) dy = 2(16 − 16/3) = 64/3."
+  },
+  {
+   "id": 107,
+   "section": "Calculus & Differential Equations",
+   "en": "Determine the order and degree of x·(d³y/dx³) + (dy/dx)⁴ + y⁵ = 0.",
+   "hi": "अवकल समीकरण x·(d³y/dx³) + (dy/dx)⁴ + y⁵ = 0 की कोटि तथा घात ज्ञात कीजिए।",
+   "options": {
+    "A": "Order 1, degree 5",
+    "B": "Order 3, degree 1",
+    "C": "Order 4, degree 1",
+    "D": "Order 3, degree 4"
+   },
+   "answer": "B",
+   "explanation": "Highest derivative y‴ appears to power 1 ⇒ order 3, degree 1."
+  },
+  {
+   "id": 108,
+   "section": "Calculus & Differential Equations",
+   "en": "The solution of dy/dx = y ln y with y(0) = e is y = exp(eˣ). On which maximal interval containing 0 does it exist?",
+   "hi": "y(0) = e के साथ dy/dx = y ln y का हल y = exp(eˣ) है। यह 0 को सम्मिलित करने वाले किस अधिकतम अंतराल पर विद्यमान है?",
+   "options": {
+    "A": "(0, 1)",
+    "B": "All of ℝ",
+    "C": "(−∞, 1)",
+    "D": "(0, ∞)"
+   },
+   "answer": "B",
+   "explanation": "exp(eˣ) is smooth and > 1 for all real x ⇒ exists on all of ℝ."
+  },
+  {
+   "id": 109,
+   "section": "Calculus & Differential Equations",
+   "en": "The solution of dy/dx = 2xy² with y(0) = 1 exists on the largest interval containing 0. Find it.",
+   "hi": "y(0) = 1 के साथ dy/dx = 2xy² का हल 0 को सम्मिलित करने वाले बड़े-से-बड़े अंतराल पर विद्यमान है। वह ज्ञात कीजिए।",
+   "options": {
+    "A": "(−∞, 1)",
+    "B": "All of ℝ",
+    "C": "(0, 1)",
+    "D": "(−1, 1)"
+   },
+   "answer": "D",
+   "explanation": "y = 1/(1 − x²) blows up at x = ±1 ⇒ (−1, 1)."
+  },
+  {
+   "id": 110,
+   "section": "Vector Analysis",
+   "en": "If |a| = 3, |b| = 4 and a·b = 6, evaluate |a × b|.",
+   "hi": "यदि |a| = 3, |b| = 4 तथा a·b = 6, तो |a × b| का मान निकालिए।",
+   "options": {
+    "A": "6",
+    "B": "3√3",
+    "C": "12",
+    "D": "6√3"
+   },
+   "answer": "D",
+   "explanation": "cos θ = 1/2 ⇒ sin θ = √3/2 ⇒ |a×b| = 12·√3/2 = 6√3."
+  },
+  {
+   "id": 111,
+   "section": "Vector Analysis",
+   "en": "Evaluate a × b for a = i + j and b = j + k.",
+   "hi": "a = i + j तथा b = j + k के लिए a × b का मान निकालिए।",
+   "options": {
+    "A": "i − j + k",
+    "B": "i + j − k",
+    "C": "−i + j − k",
+    "D": "i + j + k"
+   },
+   "answer": "A",
+   "explanation": "a×b = (1·1 − 0·1, 0·0 − 1·1, 1·1 − 0·0) = (1, −1, 1)."
+  },
+  {
+   "id": 112,
+   "section": "Vector Analysis",
+   "en": "A force F = i − j + 2k acts at the point with position vector r = 2i + j − k. Find its moment about the origin.",
+   "hi": "बल F = i − j + 2k उस बिंदु पर कार्यरत है जिसका स्थिति-सदिश r = 2i + j − k है। मूल बिंदु के परितः आघूर्ण ज्ञात कीजिए।",
+   "options": {
+    "A": "i − 5j − 3k",
+    "B": "i + 5j − 3k",
+    "C": "−i + 5j + 3k",
+    "D": "3i − j + k"
+   },
+   "answer": "A",
+   "explanation": "M = r × F = (1·2 − (−1)(−1), (−1)·1 − 2·2, 2·(−1) − 1·1) = (1, −5, −3)."
+  },
+  {
+   "id": 113,
+   "section": "Vector Analysis",
+   "en": "Find the volume of the parallelepiped whose edges are a = i + 2j, b = j + 2k and c = k + 2i.",
+   "hi": "उस समान्तर षट्फलकी का आयतन ज्ञात कीजिए जिसके किनारे a = i + 2j, b = j + 2k तथा c = k + 2i हैं।",
+   "options": {
+    "A": "12",
+    "B": "7",
+    "C": "9",
+    "D": "8"
+   },
+   "answer": "C",
+   "explanation": "det = 1(1) + 2(2·2) = 1 + 8 = 9."
+  },
+  {
+   "id": 114,
+   "section": "Statics",
+   "en": "A uniform rod AB of length 2 m and weight 20 N rests horizontally on supports at A and at C, 0.5 m from B. Find the reaction at C.",
+   "hi": "2 मीटर लम्बी और 20 N भार की एकसमान छड़ AB किनारे A तथा बिंदु C (B से 0.5 मीटर दूर) के आधारों पर क्षैतिज टिकी है। C पर प्रतिक्रिया ज्ञात कीजिए।",
+   "options": {
+    "A": "40/3 N",
+    "B": "20/3 N",
+    "C": "10 N",
+    "D": "15 N"
+   },
+   "answer": "A",
+   "explanation": "Moments about A: R_C·1.5 = 20·1 ⇒ 40/3 N."
+  },
+  {
+   "id": 115,
+   "section": "Statics",
+   "en": "Particles of masses 2 kg, 3 kg and 5 kg are placed at (1, 0), (0, 1) and (1, 1) respectively. Find their centre of gravity.",
+   "hi": "2 किग्रा, 3 किग्रा तथा 5 किग्रा द्रव्यमान के कण क्रमशः (1, 0), (0, 1) तथा (1, 1) पर रखे हैं। गुरुत्व केन्द्र ज्ञात कीजिए।",
+   "options": {
+    "A": "(1, 0.7)",
+    "B": "(0.7, 0.8)",
+    "C": "(0.7, 1)",
+    "D": "(0.5, 0.8)"
+   },
+   "answer": "B",
+   "explanation": "((2+0+5)/10, (0+3+5)/10) = (7/10, 4/5)."
+  },
+  {
+   "id": 116,
+   "section": "Statics",
+   "en": "A block of mass 10 kg rests on a rough horizontal plane with μ = 0.4. Taking g = 9.8 m/s², find the least horizontal force that will just move it.",
+   "hi": "10 किग्रा द्रव्यमान का गुटका μ = 0.4 वाले खुरदुरे क्षैतिज तल पर रखा है। g = 9.8 m/s² लेते हुए उसे चलाने वाला न्यूनतम क्षैतिज बल ज्ञात कीजिए।",
+   "options": {
+    "A": "98 N",
+    "B": "39.2 N",
+    "C": "40 N",
+    "D": "4 N"
+   },
+   "answer": "B",
+   "explanation": "F = μmg = 0.4·10·9.8 = 39.2 N."
+  },
+  {
+   "id": 117,
+   "section": "Statics",
+   "en": "Two like parallel forces of 6 N and 4 N act at points 10 cm apart on a rod. Locate the point where their resultant acts.",
+   "hi": "6 N तथा 4 N के दो सजातीय समान्तर बल छड़ पर 10 सेमी की दूरी पर कार्यरत हैं। उनके परिणामी की क्रिया-रेखा का स्थान ज्ञात कीजिए।",
+   "options": {
+    "A": "10 N at the midpoint",
+    "B": "10 N at 6 cm from the 6 N force",
+    "C": "10 N at 4 cm from the 6 N force",
+    "D": "2 N at 4 cm from the 6 N force"
+   },
+   "answer": "C",
+   "explanation": "R = 10 N; x from the 6 N force = 4·10/10 = 4 cm."
+  },
+  {
+   "id": 118,
+   "section": "Dynamics",
+   "en": "A particle is projected at 60° with speed 20 m/s (g = 10 m/s²). Find its height when the vertical component of velocity has fallen to half its initial value.",
+   "hi": "एक कण 60° कोण पर 20 मी/से चाल से प्रक्षेपित है (g = 10 मी/से²)। जब वेग का ऊर्ध्व घटक आधा रह जाए तब कण की ऊँचाई ज्ञात कीजिए।",
+   "options": {
+    "A": "11.25 m",
+    "B": "10 m",
+    "C": "7.5 m",
+    "D": "15 m"
+   },
+   "answer": "A",
+   "explanation": "u sin60° = 10√3; at half-speed v_y = 5√3: h = (300 − 75)/20 = 11.25 m."
+  },
+  {
+   "id": 119,
+   "section": "Dynamics",
+   "en": "A particle moves with constant speed 6 m/s on a circular path of radius 3 m. Find the magnitude of its acceleration.",
+   "hi": "एक कण 3 मीटर त्रिज्या के वृत्ताकार पथ पर 6 मी/से अचर चाल से गतिमान है। उसके त्वरण का परिमाण ज्ञात कीजिए।",
+   "options": {
+    "A": "2 m/s²",
+    "B": "12 m/s²",
+    "C": "72 m/s²",
+    "D": "18 m/s²"
+   },
+   "answer": "B",
+   "explanation": "a = v²/r = 36/3 = 12 m/s²."
+  },
+  {
+   "id": 120,
+   "section": "Dynamics",
+   "en": "A ball thrown vertically upward returns to the hand after time T. Express the maximum height reached in terms of T and g.",
+   "hi": "ऊर्ध्वाधर ऊपर फेंकी गई गेंद T समय बाद हाथ में लौटती है। महत्तम ऊँचाई को T तथा g के पदों में व्यक्त कीजिए।",
+   "options": {
+    "A": "gT²/4",
+    "B": "gT²/2",
+    "C": "gT²/8",
+    "D": "gT²/16"
+   },
+   "answer": "C",
+   "explanation": "Up-time T/2 ⇒ h = (1/2)g(T/2)² = gT²/8."
+  }
+ ],
+ "marksPerCorrect": 3,
+ "negativePerWrong": 1,
+ "durationMinutes": 120
+}
