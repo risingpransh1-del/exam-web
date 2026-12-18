@@ -162,6 +162,11 @@ Rules:
 4. Never include two options that are mathematically equivalent or simultaneously true.
 5. Numeric closeness: distractors should be *plausible magnitudes* (same denominator
    family, same surd family), so elimination by size alone fails.
+6. **Bilingual options:** any option containing words (not pure symbols) must carry the
+   inline `"English / हिंदी"` form used by the older papers — e.g.
+   `"Bal Gangadhar Tilak / बाल गंगाधर तिलक"`. Pure symbolic options (`3xyz`, `h² > ab`,
+   `gT²/4`) stay untranslated. Papers 15–19 shipped ~1,100 English-only options that
+   had to be retrofitted — write bilingual options at generation time, not later.
 
 ---
 
@@ -171,7 +176,7 @@ Real-paper distribution to reproduce:
 
 | Theme | Count | Style observed |
 |---|---|---|
-| Current affairs (last ~6 months before exam) | 8–10 | **Hyper-specific**: named programmes with exact month ("Semicon…", "IndiaAI models EKA-1, Dhir 2B, Dhir 5B — November 2026"), award ceremonies with city+date (Skytrax, London, 18 Sep 2026), Nobel laureates + their field (Halzen — neutrinos), conferences with venue (1st International Maize Conference, Visakhapatnam), corporate/institutional tie-ups (Tata Communications CoE in Tamil Nadu; Japanese bank stake) |
+| Current affairs (see date floor below) | 8–10 | **Hyper-specific**: named programmes with exact month ("Semicon…", "IndiaAI models EKA-1, Dhir 2B, Dhir 5B — November 2026"), award ceremonies with city+date (Skytrax, London, 18 Sep 2026), Nobel laureates + their field (Halzen — neutrinos), conferences with venue (1st International Maize Conference, Visakhapatnam), corporate/institutional tie-ups (Tata Communications CoE in Tamil Nadu; Japanese bank stake) |
 | Science & space | 5–6 | Reason-based, not name-based: *why* L1 halo orbit (continuous Sun view), *what capability* docking enables (modular station assembly), Chandrayaan-3 south pole, EDUSAT purpose, hormones (erythropoietin, Graves ↔ hyperthyroidism) |
 | History | 5 | **Primary-source depth**: Charter Act 1813 = ₹1 lakh for education; Uttaramerur inscriptions = election by lot; Rock Edict XIII names Antiochus II Theos; Dholavira = three-part city + reservoirs; Constituent Assembly chosen by provincial assemblies via single transferable vote |
 | Polity | 2–3 | Case-law chains: Preamble in Berubari (not part) vs Kesavananda (part); Article 21A = 86th Amendment 2002, ages 6–14 (distractors mix wrong amendment/wrong ages) |
@@ -188,6 +193,13 @@ GK rules:
   MOOC) — keep 3–4 education-flavoured GK items per paper.
 - Current-affairs items must be verifiable against official sources (PIB, prize
   announcements); include month+year in the stem.
+- **CA date floor:** this corpus's current-affairs questions cover only events after
+  **August 2026** — do not add questions about earlier events. Before writing a CA
+  item, grep the corpus for the same fact: host cities, medal tallies, scores and
+  results already established in other papers must not be re-asked under different
+  phrasing, and new facts must not contradict them (e.g. corpus canon: India 85
+  medals/4th at the 2026 Asian Games, 114 at the Para Games, hockey final 5–1 vs
+  Malaysia, ACT 6th title 4–1 vs Japan).
 - Distractors for amendments/acts = real neighbouring acts/amendments with plausibly
   confused numbers (42nd vs 86th vs 93rd).
 
@@ -220,7 +232,9 @@ Every generated question MUST pass all of these before it enters a paper:
    paper or across papers in the registry; and no structural clone (same template, new
    numbers) across papers.
 8. **Balance check (paper level):** topic counts within ±2 of the §2 blueprint;
-   answer letters ≈ balanced; ≥20 exact-form answers; pattern frequencies ≈ §3 table.
+   answer letters balanced (target exactly 30 each) with **no letter repeating more
+   than twice consecutively** (papers 15/16 shipped runs of 6 and 14); ≥20 exact-form
+   answers; pattern frequencies ≈ §3 table.
 
 **Fast pre-check (run before the full protocol):** audit every stem textually. Any maths
 stem ending in `is:` / `equals:` / `is equal to:` is a near-automatic §3 violation —
@@ -277,7 +291,7 @@ determinant, bisectors of a line-pair; hard — AP terms forming a GP, subgroup 
   "section": "<topic label from §2>",
   "en": "<English stem, LaTeX allowed as in existing papers>",
   "hi": "<faithful Hindi translation>",
-  "options": { "A": "...", "B": "...", "C": "...", "D": "..." },
+  "options": { "A": "<text or \"English / हिंदी\">", "B": "...", "C": "...", "D": "..." },
   "answer": "<letter>",
   "explanation": "<2–4 line derivation ending in the exact value>"
 }

@@ -329,6 +329,81 @@
    "categories": [
     "upcoming-tgt"
    ]
+  },
+  {
+   "id": "tgt-maths-full-20",
+   "title": "UP TGT Maths — Complete Model Paper 20 (Advt. 07/2026 — TGT Pattern)",
+   "subject": "General Studies + Mathematics (Subject Code 07)",
+   "subjectCode": "07",
+   "language": "bilingual",
+   "questions": 120,
+   "marksPerCorrect": 3,
+   "negativePerWrong": 1,
+   "durationMinutes": 120,
+   "file": "data/tgt-maths-full-20.json",
+   "categories": [
+    "upcoming-tgt"
+   ]
+  },
+  {
+   "id": "tgt-maths-full-21",
+   "title": "UP TGT Maths — Complete Model Paper 21 (Advt. 07/2026 — TGT Pattern)",
+   "subject": "General Studies + Mathematics (Subject Code 07)",
+   "subjectCode": "07",
+   "language": "bilingual",
+   "questions": 120,
+   "marksPerCorrect": 3,
+   "negativePerWrong": 1,
+   "durationMinutes": 120,
+   "file": "data/tgt-maths-full-21.json",
+   "categories": [
+    "upcoming-tgt"
+   ]
+  },
+  {
+   "id": "tgt-maths-full-22",
+   "title": "UP TGT Maths — Complete Model Paper 22 (Advt. 07/2026 — TGT Pattern)",
+   "subject": "General Studies + Mathematics (Subject Code 07)",
+   "subjectCode": "07",
+   "language": "bilingual",
+   "questions": 120,
+   "marksPerCorrect": 3,
+   "negativePerWrong": 1,
+   "durationMinutes": 120,
+   "file": "data/tgt-maths-full-22.json",
+   "categories": [
+    "upcoming-tgt"
+   ]
+  },
+  {
+   "id": "tgt-maths-full-23",
+   "title": "UP TGT Maths — Complete Model Paper 23 (Advt. 07/2026 — TGT Pattern)",
+   "subject": "General Studies + Mathematics (Subject Code 07)",
+   "subjectCode": "07",
+   "language": "bilingual",
+   "questions": 120,
+   "marksPerCorrect": 3,
+   "negativePerWrong": 1,
+   "durationMinutes": 120,
+   "file": "data/tgt-maths-full-23.json",
+   "categories": [
+    "upcoming-tgt"
+   ]
+  },
+  {
+   "id": "tgt-maths-full-24",
+   "title": "UP TGT Maths — Complete Model Paper 24 (Advt. 07/2026 — TGT Pattern)",
+   "subject": "General Studies + Mathematics (Subject Code 07)",
+   "subjectCode": "07",
+   "language": "bilingual",
+   "questions": 120,
+   "marksPerCorrect": 3,
+   "negativePerWrong": 1,
+   "durationMinutes": 120,
+   "file": "data/tgt-maths-full-24.json",
+   "categories": [
+    "upcoming-tgt"
+   ]
   }
  ]
 }

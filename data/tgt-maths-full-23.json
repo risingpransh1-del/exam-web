@@ -1,0 +1,1692 @@
+{
+ "id": "tgt-maths-full-23",
+ "title": "UP TGT Maths — Complete Model Paper 23 (Advt. 07/2026 — TGT Pattern)",
+ "subject": "General Studies + Mathematics (Subject Code 07)",
+ "subjectCode": "07",
+ "language": "bilingual",
+ "marksPerCorrect": 3,
+ "negativePerWrong": 1,
+ "durationMinutes": 120,
+ "questions": [
+  {
+   "id": 1,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "At Skytrax World Airline Awards 2026 (London, 18 September 2026), the airline named World's Best Airline was:",
+   "hi": "स्काईट्रैक्स वर्ल्ड एयरलाइन अवार्ड्स 2026 (लंदन, 18 सितंबर 2026) में विश्व की सर्वश्रेष्ठ एयरलाइन चुनी गई:",
+   "options": {
+    "A": "Qatar Airways / कतर एयरवेज",
+    "B": "Singapore Airlines / सिंगापुर एयरलाइंस",
+    "C": "Emirates / एमिरेट्स",
+    "D": "ANA / एएनए"
+   },
+   "answer": "A",
+   "explanation": "Qatar Airways was named World's Best Airline at the 2026 Skytrax awards in London."
+  },
+  {
+   "id": 2,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "COP31, the 2026 UN Climate Change Conference held in November 2026, was hosted by which country?",
+   "hi": "नवंबर 2026 में हुई COP31 — 2026 संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन — की मेजबानी किस देश ने की?",
+   "options": {
+    "A": "Brazil / ब्राजील",
+    "B": "India / भारत",
+    "C": "Australia / ऑस्ट्रेलिया",
+    "D": "Turkey / तुर्किये"
+   },
+   "answer": "D",
+   "explanation": "COP31 (November 2026) was hosted by Turkey (Antalya) after the Australia–Turkey arrangement."
+  },
+  {
+   "id": 3,
+   "section": "General Knowledge — Current Affairs & Sports",
+   "en": "The 2034 Asian Games have been awarded to which host city?",
+   "hi": "2034 एशियाई खेलों की मेजबानी किस शहर को मिली है?",
+   "options": {
+    "A": "Riyadh / रियाद",
+    "B": "Doha / दोहा",
+    "C": "Tashkent / ताशकंद",
+    "D": "Bangkok / बैंकॉक"
+   },
+   "answer": "A",
+   "explanation": "Riyadh, Saudi Arabia, was awarded the 2034 Asian Games."
+  },
+  {
+   "id": 4,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Wavell Plan (1945) and the Simla Conference failed mainly because:",
+   "hi": "वेवेल योजना (1945) और शिमला सम्मेलन मुख्यतः इसलिए विफल हुए क्योंकि:",
+   "options": {
+    "A": "The British wanted partition / अंग्रेज विभाजन चाहते थे",
+    "B": "Congress demanded immediate independence / कांग्रेस ने तुरंत स्वतंत्रता माँगी",
+    "C": "The Muslim League insisted on nominating all Muslim members / मुस्लिम लीग ने सभी मुस्लिम सदस्यों के नाम नामांकन पर अड़ी रही",
+    "D": "The princely states refused / देशी रियासतों ने मना कर दिया"
+   },
+   "answer": "C",
+   "explanation": "The Simla Conference broke down over Jinnah's demand that the League alone nominate Muslim members to the Executive Council."
+  },
+  {
+   "id": 5,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Ghadr (Ghadar) Party's newspaper 'Ghadar' was first published from which city in 1913?",
+   "hi": "गदर पार्टी का अखबार 'गदर' 1913 में पहली बार किस शहर से प्रकाशित हुआ?",
+   "options": {
+    "A": "Vancouver / वैंकूवर",
+    "B": "Berlin / बर्लिन",
+    "C": "San Francisco / सैन फ्रांसिस्को",
+    "D": "Calcutta / कलकत्ता"
+   },
+   "answer": "C",
+   "explanation": "The Ghadar weekly was launched from San Francisco in November 1913 by the Hindustan Association of the Pacific Coast."
+  },
+  {
+   "id": 6,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The Hunter Commission on education (1882) recommended that primary education should be entrusted to:",
+   "hi": "शिक्षा पर हंटर आयोग (1882) ने सिफारिश की कि प्राथमिक शिक्षा सौंपी जाए:",
+   "options": {
+    "A": "The Central Government / केंद्र सरकार को",
+    "B": "Private companies / निजी कंपनियों को",
+    "C": "Christian missionaries / ईसाई मिशनरियों को",
+    "D": "Local bodies (district and municipal boards) / स्थानीय निकायों (जिला और नगरपालिका बोर्ड) को"
+   },
+   "answer": "D",
+   "explanation": "The Hunter Commission recommended transferring elementary education control to local bodies."
+  },
+  {
+   "id": 7,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The 'Drain of Wealth' theory, arguing that Britain was draining India's resources, was propounded by:",
+   "hi": "'धन निस्स्यांदन' (Drain of Wealth) सिद्धांत — कि ब्रिटेन भारत के संसाधन सोख रहा था — किसने प्रतिपादित किया?",
+   "options": {
+    "A": "M.G. Ranade / एम.जी. रानडे",
+    "B": "R.C. Dutt / आर.सी. दत्त",
+    "C": "Gopal Krishna Gokhale / गोपाल कृष्ण गोखले",
+    "D": "Dadabhai Naoroji / दादाभाई नौरोजी"
+   },
+   "answer": "D",
+   "explanation": "Dadabhai Naoroji expounded the drain theory in 'Poverty and Un-British Rule in India' (1901)."
+  },
+  {
+   "id": 8,
+   "section": "General Knowledge — History & National Movement",
+   "en": "The first session of the Indian National Congress (1885, Bombay) was attended by how many delegates?",
+   "hi": "भारतीय राष्ट्रीय कांग्रेस के प्रथम अधिवेशन (1885, बॉम्बे) में कितने प्रतिनिधि उपस्थित हुए थे?",
+   "options": {
+    "A": "300",
+    "B": "100",
+    "C": "72",
+    "D": "54"
+   },
+   "answer": "C",
+   "explanation": "72 delegates attended the first Congress session at Gokuldas Tejpal Sanskrit College, Bombay."
+  },
+  {
+   "id": 9,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The Supreme Court's advisory jurisdiction is exercised under which Article?",
+   "hi": "सर्वोच्च न्यायालय की परामर्शदात्री क्षेत्राधिकार किस अनुच्छेद के अधीन प्रयोग होती है?",
+   "options": {
+    "A": "Article 131 / अनुच्छेद 131",
+    "B": "Article 32 / अनुच्छेद 32",
+    "C": "Article 143 / अनुच्छेद 143",
+    "D": "Article 226 / अनुच्छेद 226"
+   },
+   "answer": "C",
+   "explanation": "Article 143 empowers the President to refer questions of law to the Supreme Court for advisory opinion."
+  },
+  {
+   "id": 10,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The 73rd Constitutional Amendment (1992) added which new Part and Schedule to the Constitution?",
+   "hi": "73वें संवैधानिक संशोधन (1992) ने संविधान में कौन-सा नया भाग और अनुसूची जोड़ी?",
+   "options": {
+    "A": "Part IVA and Ninth Schedule / भाग IVA और नौवीं अनुसूची",
+    "B": "Part IXA and Twelfth Schedule / भाग IXA और बारहवीं अनुसूची",
+    "C": "Part VIII and Tenth Schedule / भाग VIII और दसवीं अनुसूची",
+    "D": "Part IX and Eleventh Schedule / भाग IX और ग्यारहवीं अनुसूची"
+   },
+   "answer": "D",
+   "explanation": "The 73rd Amendment inserted Part IX (Panchayats) and the Eleventh Schedule (29 subjects)."
+  },
+  {
+   "id": 11,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The 'Operation Blackboard' scheme (1987) aimed to provide:",
+   "hi": "'ऑपरेशन ब्लैकबोर्ड' योजना (1987) का लक्ष्य था प्रदान करना:",
+   "options": {
+    "A": "Free uniforms to all students / सभी विद्यार्थियों को निःशुल्क वर्दी",
+    "B": "Mid-day meals to all schools / सभी विद्यालयों में मध्याह्न भोजन",
+    "C": "Computers in every school / हर विद्यालय में कंप्यूटर",
+    "D": "Minimum essential facilities (rooms, blackboards, teachers) to every primary school / प्रत्येक प्राथमिक विद्यालय को न्यूनतम आवश्यक सुविधाएँ (कमरे, ब्लैकबोर्ड, शिक्षक)"
+   },
+   "answer": "D",
+   "explanation": "Operation Blackboard ensured minimum facilities — two rooms, two teachers, blackboards — in every primary school."
+  },
+  {
+   "id": 12,
+   "section": "General Knowledge — Polity & Education",
+   "en": "The Attorney General for India is appointed by the President under which Article?",
+   "hi": "भारत के महान्यायवादी (Attorney General) की नियुक्ति राष्ट्रपति किस अनुच्छेद के अधीन करता है?",
+   "options": {
+    "A": "Article 74 / अनुच्छेद 74",
+    "B": "Article 76 / अनुच्छेद 76",
+    "C": "Article 280 / अनुच्छेद 280",
+    "D": "Article 123 / अनुच्छेद 123"
+   },
+   "answer": "B",
+   "explanation": "Article 76 provides for the Attorney General, the highest law officer of the Union."
+  },
+  {
+   "id": 13,
+   "section": "General Knowledge — Polity & Education",
+   "en": "Under the Right to Education Act 2009, the teacher-pupil ratio prescribed for classes I–V is:",
+   "hi": "शिक्षा का अधिकार अधिनियम 2009 के तहत कक्षा I–V के लिए निर्धारित शिक्षक-छात्र अनुपात है:",
+   "options": {
+    "A": "1 : 35",
+    "B": "1 : 30",
+    "C": "1 : 40",
+    "D": "1 : 25"
+   },
+   "answer": "B",
+   "explanation": "RTE norms prescribe 1 teacher per 30 pupils for classes I–V and 1:35 for VI–VIII."
+  },
+  {
+   "id": 14,
+   "section": "General Knowledge — Economy",
+   "en": "The 'repo rate' is the rate at which:",
+   "hi": "'रेपो दर' वह दर है जिस पर:",
+   "options": {
+    "A": "Government borrows from RBI / सरकार RBI से उधार लेती है",
+    "B": "Commercial banks lend to RBI / व्यावसायिक बैंक RBI को ऋण देते हैं",
+    "C": "Banks lend to each other / बैंक आपस में ऋण देते हैं",
+    "D": "RBI lends to commercial banks / RBI व्यावसायिक बैंकों को ऋण देता है"
+   },
+   "answer": "D",
+   "explanation": "Repo rate = rate at which RBI lends short-term funds to banks against securities."
+  },
+  {
+   "id": 15,
+   "section": "General Knowledge — Economy",
+   "en": "The 'multiplier' in Keynesian economics equals:",
+   "hi": "कीन्सियन अर्थशास्त्र में 'गुणक' (multiplier) बराबर है:",
+   "options": {
+    "A": "1 − MPC",
+    "B": "1/MPC",
+    "C": "MPC/(1 − MPC)",
+    "D": "1/(1 − MPC)"
+   },
+   "answer": "D",
+   "explanation": "k = ΔY/ΔI = 1/(1 − MPC) = 1/MPS."
+  },
+  {
+   "id": 16,
+   "section": "General Knowledge — Economy",
+   "en": "Under the GST Council, decisions are taken by a majority of not less than:",
+   "hi": "GST परिषद में निर्णय किस न्यूनतम बहुमत से लिए जाते हैं?",
+   "options": {
+    "A": "Three-fourths of the weighted votes cast / डाले गए भारित मतों का तीन-चौथाई",
+    "B": "Simple majority of members present / उपस्थित सदस्यों का साधारण बहुमत",
+    "C": "Two-thirds of the weighted votes cast / डाले गए भारित मतों का दो-तिहाई",
+    "D": "Unanimity / सर्वसम्मति"
+   },
+   "answer": "A",
+   "explanation": "GST Council decisions need a majority of at least 3/4 of weighted votes (Centre 1/3, States 2/3)."
+  },
+  {
+   "id": 17,
+   "section": "General Knowledge — Economy",
+   "en": "The ' demographic dividend ' of India is expected to peak around:",
+   "hi": "भारत का 'जनांकिकीय लाभांश' (demographic dividend) कब के आसपास शिखर पर होने की उम्मीद है?",
+   "options": {
+    "A": "2030s / 2030 के दशक",
+    "B": "2020 / 2020",
+    "C": "2050 / 2050",
+    "D": "2041 / 2041"
+   },
+   "answer": "D",
+   "explanation": "India's working-age share is projected to peak around 2041, giving the largest demographic dividend window."
+  },
+  {
+   "id": 18,
+   "section": "General Knowledge — Economy",
+   "en": "Which of the following is a 'non-debt capital receipt' for the Government of India?",
+   "hi": "निम्न में से कौन-सी भारत सरकार के लिए 'गैर-ऋण पूंजीगत प्राप्ति' है?",
+   "options": {
+    "A": "Market borrowing / बाजार उधार",
+    "B": "Disinvestment proceeds / विनिवेश से प्राप्ति",
+    "C": "Small savings / छोटी बचत",
+    "D": "External assistance / बाह्य सहायता"
+   },
+   "answer": "B",
+   "explanation": "Disinvestment recovers capital (selling assets) without creating liability — a non-debt capital receipt."
+  },
+  {
+   "id": 19,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The 'Nallamala Hills', home to the Nagarjunasagar-Srisailam Tiger Reserve, are part of which range?",
+   "hi": "नागार्जुनसागर-श्रीशैलम बाघ अभयारण्य का घर 'नल्लमल्ला पहाड़ियाँ' किस पर्वतमाला का भाग हैं?",
+   "options": {
+    "A": "Eastern Ghats / पूर्वी घाट",
+    "B": "Western Ghats / पश्चिमी घाट",
+    "C": "Satpura / सतपुड़ा",
+    "D": "Vindhya / विंध्य"
+   },
+   "answer": "A",
+   "explanation": "Nallamala Hills are part of the Eastern Ghats in Andhra Pradesh/Telangana."
+  },
+  {
+   "id": 20,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The 'Zemindari' soil map of India shows which soil covers the maximum geographical area?",
+   "hi": "भारत के मिट्टी मानचित्र में कौन-सी मिट्टी अधिकतम भौगोलिक क्षेत्र को ढकती है?",
+   "options": {
+    "A": "Black soil / काली मिट्टी",
+    "B": "Alluvial soil / जलोड़ मिट्टी",
+    "C": "Red soil / लाल मिट्टी",
+    "D": "Laterite soil / लैटराइट मिट्टी"
+   },
+   "answer": "B",
+   "explanation": "Alluvial soil covers the largest area (Indo-Gangetic plains) — about 40% of India."
+  },
+  {
+   "id": 21,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The 'Godavari' is called 'Dakshin Ganga' or 'Vriddha Ganga' mainly because:",
+   "hi": "'गोदावरी' को 'दक्षिण गंगा' या 'वृद्ध गंगा' मुख्यतः इसलिए कहा जाता है क्योंकि:",
+   "options": {
+    "A": "It is the longest peninsular river / यह प्रायद्वीप की सबसे लंबी नदी है",
+    "B": "It is perennial like the Ganga / यह गंगा की तरह बरखा नदी है",
+    "C": "It originates in the Himalayas / यह हिमालय से निकलती है",
+    "D": "It is the oldest river geologically / यह भूवैज्ञानिक रूप से सबसे पुरानी नदी है"
+   },
+   "answer": "A",
+   "explanation": "Godavari (~1,465 km) is the longest peninsular river — hence 'Dakshin Ganga'."
+  },
+  {
+   "id": 22,
+   "section": "General Knowledge — Geography & Population",
+   "en": "Which state has the highest proportion of its geographical area under forest cover (ISFR 2021)?",
+   "hi": "किस राज्य का भौगोलिक क्षेत्र का सबसे अधिक अनुपात वन आवरण के अंतर्गत है (ISFR 2021)?",
+   "options": {
+    "A": "Mizoram / मिज़ोरम",
+    "B": "Madhya Pradesh / मध्य प्रदेश",
+    "C": "Arunachal Pradesh / अरुणाचल प्रदेश",
+    "D": "Chhattisgarh / छत्तीसगढ़"
+   },
+   "answer": "A",
+   "explanation": "Mizoram has the highest percentage forest cover (~84.5%); MP has the largest absolute forest area."
+  },
+  {
+   "id": 23,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The 'Malwa Plateau' of central India is located mainly in:",
+   "hi": "मध्य भारत का 'मालवा का पठार' मुख्यतः किसमें स्थित है?",
+   "options": {
+    "A": "Chhattisgarh / छत्तीसगढ़",
+    "B": "Maharashtra / महाराष्ट्र",
+    "C": "Gujarat / गुजरात",
+    "D": "Madhya Pradesh and Rajasthan / मध्य प्रदेश और राजस्थान"
+   },
+   "answer": "D",
+   "explanation": "The Malwa Plateau spans western MP and parts of Rajasthan, north of the Vindhyas."
+  },
+  {
+   "id": 24,
+   "section": "General Knowledge — Geography & Population",
+   "en": "The 'Kolkata-Chennai' east-coast stretch of railway passes through which river delta region?",
+   "hi": "'कोलकाता-चेन्नई' पूर्वी-तटीय रेल खंड किस नदी डेल्टा क्षेत्र से होकर गुजरता है?",
+   "options": {
+    "A": "Ganga / गंगा",
+    "B": "Godavari / गोदावरी",
+    "C": "All of the above / उपर्युक्त सभी",
+    "D": "Krishna / कृष्णा"
+   },
+   "answer": "C",
+   "explanation": "The coastal route crosses the Ganga (Hooghly), Godavari, Krishna and Mahanadi deltas."
+  },
+  {
+   "id": 25,
+   "section": "General Knowledge — Science & Health",
+   "en": "The 'powerhouse of the cell' is called so because mitochondria produce:",
+   "hi": "'कोशिका का पावरहाउस' इसलिए कहा जाता है क्योंकि माइटोकॉन्ड्रिया उत्पन्न करती है:",
+   "options": {
+    "A": "ATP (adenosine triphosphate) / ATP (एडेनोसिन ट्राइफॉस्फेट)",
+    "B": "DNA",
+    "C": "Haemoglobin / हीमोग्लोबिन",
+    "D": "Protein / प्रोटीन"
+   },
+   "answer": "A",
+   "explanation": "Mitochondria generate ATP via oxidative phosphorylation."
+  },
+  {
+   "id": 26,
+   "section": "General Knowledge — Science & Health",
+   "en": "Which hormone is called the 'stress hormone' and is secreted by the adrenal cortex?",
+   "hi": "किस हॉर्मोन को 'तनाव हॉर्मोन' कहा जाता है और यह अधिवृक्क कॉर्टेक्स से स्रावित होता है?",
+   "options": {
+    "A": "Insulin / इंसुलिन",
+    "B": "Thyroxine / थायरॉक्सिन",
+    "C": "Cortisol / कॉर्टिसोल",
+    "D": "Oxytocin / ऑक्सीटोसिन"
+   },
+   "answer": "C",
+   "explanation": "Cortisol (adrenal cortex) is the chief 'stress hormone'."
+  },
+  {
+   "id": 27,
+   "section": "General Knowledge — Science & Health",
+   "en": "The 'Ozone hole' over Antarctica is caused mainly by:",
+   "hi": "अंटार्कटिका के ऊपर 'ओज़ोन छिद्र' का मुख्य कारण है:",
+   "options": {
+    "A": "Carbon dioxide / कार्बन डाइऑक्साइड",
+    "B": "Sulphur dioxide / सल्फर डाइऑक्साइड",
+    "C": "Methane / मीथेन",
+    "D": "Chlorofluorocarbons (CFCs) / क्लोरोफ्लोरोकार्बन (CFCs)"
+   },
+   "answer": "D",
+   "explanation": "CFCs release chlorine radicals in the stratosphere that destroy ozone."
+  },
+  {
+   "id": 28,
+   "section": "General Knowledge — Science & Health",
+   "en": "The 'BAROMETER' measures atmospheric pressure. The unit of pressure in SI is:",
+   "hi": "वायुदाबमापी (BAROMETER) वायुमंडलीय दाब मापता है। SI में दाब की इकाई है:",
+   "options": {
+    "A": "Newton / न्यूटन",
+    "B": "Bar / बार",
+    "C": "Joule / जूल",
+    "D": "Pascal / पास्कल"
+   },
+   "answer": "D",
+   "explanation": "SI unit of pressure is the pascal (Pa = N/m²); bar is a non-SI unit."
+  },
+  {
+   "id": 29,
+   "section": "General Knowledge — ICT",
+   "en": "The 'MOOC' (Massive Open Online Course) platform 'SWAYAM' is an initiative of:",
+   "hi": "'MOOC' (मैसिव ओपन ऑनलाइन कोर्स) प्लेटफॉर्म 'स्वयं' (SWAYAM) किसकी पहल है?",
+   "options": {
+    "A": "Ministry of Education, Government of India / भारत सरकार का शिक्षा मंत्रालय",
+    "B": "UGC / यूजीसी",
+    "C": "NCERT / एनसीईआरटी",
+    "D": "AICTE / एआईसीटीई"
+   },
+   "answer": "A",
+   "explanation": "SWAYAM is the Government of India (Ministry of Education) MOOC platform launched in 2017."
+  },
+  {
+   "id": 30,
+   "section": "General Knowledge — ICT",
+   "en": "In the acronym 'URL', the 'U' stands for:",
+   "hi": "संक्षिप्त 'URL' में 'U' का अर्थ है:",
+   "options": {
+    "A": "Universal / यूनिवर्सल",
+    "B": "Uniform / यूनिफॉर्म",
+    "C": "Unique / यूनिक",
+    "D": "Unified / यूनिफाइड"
+   },
+   "answer": "B",
+   "explanation": "URL = Uniform Resource Locator."
+  },
+  {
+   "id": 31,
+   "section": "Commercial Mathematics",
+   "en": "A work is done by A in 10 days and B in 15 days. They work together for 4 days; the remaining work is done by A alone. How many days does A take to finish the rest?",
+   "hi": "A एक काम 10 दिनों में और B 15 दिनों में करता है। वे मिलकर 4 दिन काम करते हैं; शेष काम A अकेला करता है। शेष काम A कितने दिनों में पूरा करेगा?",
+   "options": {
+    "A": "10/3 days / 10/3 दिन",
+    "B": "5 days / 5 दिन",
+    "C": "4 days / 4 दिन",
+    "D": "20/3 days / 20/3 दिन"
+   },
+   "answer": "A",
+   "explanation": "4 days together complete 4(1/10+1/15) = 4(1/6) = 2/3; remaining 1/3 at 1/10 rate ⇒ 10/3 days."
+  },
+  {
+   "id": 32,
+   "section": "Commercial Mathematics",
+   "en": "The difference between the compound interest and simple interest on a sum for 2 years at 10% p.a. is ₹50. The sum is:",
+   "hi": "10% वार्षिक दर से 2 वर्ष के लिए किसी राशि पर चक्रवृद्धि और साधारण ब्याज का अंतर ₹50 है। वह राशि है:",
+   "options": {
+    "A": "₹2,500",
+    "B": "₹4,000",
+    "C": "₹10,000",
+    "D": "₹5,000"
+   },
+   "answer": "D",
+   "explanation": "CI − SI = P(r/100)² = P·(0.01) = 50 ⇒ P = ₹5,000."
+  },
+  {
+   "id": 33,
+   "section": "Commercial Mathematics",
+   "en": "A train moving at 60 km/h crosses a man standing on a platform in 6 seconds. The length of the train is:",
+   "hi": "60 कि.मी./घंटा से चलती रेलगाड़ी प्लेटफॉर्म पर खड़े व्यक्ति को 6 सेकंड में पार करती है। रेलगाड़ी की लंबाई है:",
+   "options": {
+    "A": "360 m",
+    "B": "100 m",
+    "C": "120 m",
+    "D": "90 m"
+   },
+   "answer": "B",
+   "explanation": "Speed = 60×5/18 = 50/3 m/s; length = 50/3 × 6 = 100 m."
+  },
+  {
+   "id": 34,
+   "section": "Statistics",
+   "en": "The mean of first n natural numbers is 50.5. Then n equals:",
+   "hi": "प्रथम n प्राकृत संख्याओं का माध्य 50.5 है। तब n बराबर है:",
+   "options": {
+    "A": "100",
+    "B": "99",
+    "C": "101",
+    "D": "50"
+   },
+   "answer": "A",
+   "explanation": "(n+1)/2 = 50.5 ⇒ n + 1 = 101 ⇒ n = 100."
+  },
+  {
+   "id": 35,
+   "section": "Statistics",
+   "en": "If the coefficient of variation of a data set is 40% and the standard deviation is 12, the mean is:",
+   "hi": "यदि किसी आँकड़ा समुच्चय का विचरण गुणांक 40% और मानक विचलन 12 है, तो माध्य है:",
+   "options": {
+    "A": "24",
+    "B": "48",
+    "C": "30",
+    "D": "60"
+   },
+   "answer": "C",
+   "explanation": "CV = σ/mean ⇒ 40/100 = 12/mean ⇒ mean = 30."
+  },
+  {
+   "id": 36,
+   "section": "Statistics",
+   "en": "If each observation of a data set is increased by 5, the standard deviation:",
+   "hi": "यदि आँकड़ों के प्रत्येक प्रेक्षण में 5 जोड़ दिया जाए, तो मानक विचलन:",
+   "options": {
+    "A": "Remains unchanged / अपरिवर्तित रहता है",
+    "B": "Increases by 5 / 5 बढ़ जाता है",
+    "C": "Increases by 25 / 25 बढ़ जाता है",
+    "D": "Decreases by 5 / 5 घट जाता है"
+   },
+   "answer": "A",
+   "explanation": "Adding a constant shifts the mean but leaves deviations — hence σ — unchanged."
+  },
+  {
+   "id": 37,
+   "section": "Algebra",
+   "en": "The value of √(5 + 2√6) is:",
+   "hi": "√(5 + 2√6) का मान है:",
+   "options": {
+    "A": "√3 + √2",
+    "B": "√6 − 1",
+    "C": "√5 + 1",
+    "D": "√3 − √2"
+   },
+   "answer": "A",
+   "explanation": "(√3 + √2)² = 3 + 2 + 2√6 = 5 + 2√6."
+  },
+  {
+   "id": 38,
+   "section": "Algebra",
+   "en": "If logₐ8 = 3/4, then a equals:",
+   "hi": "यदि logₐ8 = 3/4 हो, तो a बराबर है:",
+   "options": {
+    "A": "8",
+    "B": "32",
+    "C": "64",
+    "D": "16"
+   },
+   "answer": "D",
+   "explanation": "a^{3/4} = 8 = 2³ ⇒ a = 8^{4/3} = 2⁴ = 16."
+  },
+  {
+   "id": 39,
+   "section": "Algebra",
+   "en": "For which value of k does the polynomial x³ + kx² + x + 6 leave remainder 8 on division by x − 1?",
+   "hi": "k के किस मान के लिए बहुपद x³ + kx² + x + 6 को x − 1 से भाग देने पर शेषफल 8 आता है?",
+   "options": {
+    "A": "k = 1",
+    "B": "k = 0",
+    "C": "k = −1",
+    "D": "k = 8"
+   },
+   "answer": "B",
+   "explanation": "f(1) = 1 + k + 1 + 6 = 8 + k = 8 ⇒ k = 0."
+  },
+  {
+   "id": 40,
+   "section": "Algebra",
+   "en": "The system of equations 3x − y = 5 and 6x − 2y = 10 has:",
+   "hi": "समीकरण निकाय 3x − y = 5 और 6x − 2y = 10 के हल हैं:",
+   "options": {
+    "A": "Infinitely many solutions / अनंत हल",
+    "B": "No solution / कोई हल नहीं",
+    "C": "A unique solution / अद्वितीय हल",
+    "D": "Exactly two solutions / ठीक दो हल"
+   },
+   "answer": "A",
+   "explanation": "Second equation is twice the first ⇒ the lines coincide ⇒ infinitely many solutions."
+  },
+  {
+   "id": 41,
+   "section": "Algebra",
+   "en": "If det A = 5 for a 3×3 matrix A, then det(2A) equals:",
+   "hi": "यदि 3×3 आव्यूह A के लिए det A = 5 हो, तो det(2A) बराबर है:",
+   "options": {
+    "A": "40",
+    "B": "10",
+    "C": "20",
+    "D": "80"
+   },
+   "answer": "A",
+   "explanation": "det(cA) = cⁿ det A for n×n; here n=3 ⇒ 8·5 = 40."
+  },
+  {
+   "id": 42,
+   "section": "Algebra",
+   "en": "If A = [[1, 2], [0, 1]], then A³ equals:",
+   "hi": "यदि A = [[1, 2], [0, 1]] हो, तो A³ बराबर है:",
+   "options": {
+    "A": "[[1, 4], [0, 1]]",
+    "B": "[[1, 8], [0, 1]]",
+    "C": "[[1, 2], [0, 1]]",
+    "D": "[[1, 6], [0, 1]]"
+   },
+   "answer": "D",
+   "explanation": "For shear matrix A, Aⁿ = [[1, 2n], [0, 1]] ⇒ A³ = [[1,6],[0,1]]."
+  },
+  {
+   "id": 43,
+   "section": "Algebra",
+   "en": "If α, β are roots of x² − px + q = 0, then α/β + β/α equals:",
+   "hi": "यदि α, β समीकरण x² − px + q = 0 के मूल हों, तो α/β + β/α बराबर है:",
+   "options": {
+    "A": "(p² − 2q)/q",
+    "B": "p²/q",
+    "C": "(p² − 2q)/p",
+    "D": "p/q"
+   },
+   "answer": "A",
+   "explanation": "α/β + β/α = (α²+β²)/αβ = (p² − 2q)/q."
+  },
+  {
+   "id": 44,
+   "section": "Algebra",
+   "en": "The sum of an infinite GP with first term a = 2 and common ratio r = 1/3 is:",
+   "hi": "प्रथम पद a = 2 और सार्व अनुपात r = 1/3 वाली अनंत गुणोत्तर श्रेढ़ी का योग है:",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "2",
+    "D": "3/2"
+   },
+   "answer": "B",
+   "explanation": "S∞ = a/(1−r) = 2/(1−1/3) = 3."
+  },
+  {
+   "id": 45,
+   "section": "Algebra",
+   "en": "The sum 1² + 2² + … + 20² equals:",
+   "hi": "योग 1² + 2² + … + 20² बराबर है:",
+   "options": {
+    "A": "2205",
+    "B": "2100",
+    "C": "2870",
+    "D": "1540"
+   },
+   "answer": "C",
+   "explanation": "n(n+1)(2n+1)/6 = 20·21·41/6 = 2870."
+  },
+  {
+   "id": 46,
+   "section": "Algebra",
+   "en": "In how many ways can 5 different books be arranged on a shelf if two particular books must never be together?",
+   "hi": "एक शेल्फ पर 5 विभिन्न पुस्तकों को कितने प्रकार से व्यवस्थित किया जा सकता है यदि दो विशेष पुस्तकें कभी साथ न हों?",
+   "options": {
+    "A": "48",
+    "B": "72",
+    "C": "96",
+    "D": "60"
+   },
+   "answer": "B",
+   "explanation": "Total = 5! = 120; together = 2·4! = 48 ⇒ never together = 120 − 48 = 72."
+  },
+  {
+   "id": 47,
+   "section": "Algebra",
+   "en": "The number of terms in the expansion of (a + b)¹² is:",
+   "hi": "(a + b)¹² के प्रसार में पदों की संख्या है:",
+   "options": {
+    "A": "12",
+    "B": "14",
+    "C": "13",
+    "D": "11"
+   },
+   "answer": "C",
+   "explanation": "The binomial expansion of (a+b)ⁿ has n+1 terms ⇒ 13."
+  },
+  {
+   "id": 48,
+   "section": "Algebra",
+   "en": "The coefficient of x⁰ (constant term) in (x² + 1/x)⁹ is:",
+   "hi": "(x² + 1/x)⁹ के प्रसार में x⁰ का (अचर) पद है:",
+   "options": {
+    "A": "0 (does not exist) / 0 (अस्तित्व नहीं)",
+    "B": "36",
+    "C": "126",
+    "D": "84"
+   },
+   "answer": "D",
+   "explanation": "General term C(9,r)x^{18−3r}; set 18−3r=0 ⇒ r=6 ⇒ C(9,6) = 84."
+  },
+  {
+   "id": 49,
+   "section": "Algebra",
+   "en": "The series 1 − x + x²/2! − x³/3! + … equals:",
+   "hi": "श्रेणी 1 − x + x²/2! − x³/3! + … बराबर है:",
+   "options": {
+    "A": "eˣ",
+    "B": "cos x",
+    "C": "ln(1 + x)",
+    "D": "e^{−x}"
+   },
+   "answer": "D",
+   "explanation": "It is the exponential series with −x: e^{−x}."
+  },
+  {
+   "id": 50,
+   "section": "Algebra",
+   "en": "For which complete set of real k do the equations x² + kx + 64 = 0 and x² − 8x + k = 0 both have real roots?",
+   "hi": "k के वास्तविक मानों के किस पूर्ण समुच्चय के लिए समीकरण x² + kx + 64 = 0 और x² − 8x + k = 0 दोनों के वास्तविक मूल होते हैं?",
+   "options": {
+    "A": "|k| ≥ 16",
+    "B": "k ≤ −16 or k = 16 / k ≤ −16 या k = 16",
+    "C": "−16 ≤ k ≤ 16",
+    "D": "k ≤ 16"
+   },
+   "answer": "B",
+   "explanation": "First equation needs k² ≥ 256 ⇒ |k| ≥ 16; second needs 64 − 4k ≥ 0 ⇒ k ≤ 16. Combined: k ≤ −16 or k = 16."
+  },
+  {
+   "id": 51,
+   "section": "Algebra",
+   "en": "The solution set of |3x − 2| ≤ 4 is:",
+   "hi": "|3x − 2| ≤ 4 का हल समुच्चय है:",
+   "options": {
+    "A": "(−2/3, 2)",
+    "B": "[−2, 2/3]",
+    "C": "[−2/3, 2]",
+    "D": "[2, ∞)"
+   },
+   "answer": "C",
+   "explanation": "−4 ≤ 3x − 2 ≤ 4 ⇒ −2 ≤ 3x ≤ 6 ⇒ x ∈ [−2/3, 2]."
+  },
+  {
+   "id": 52,
+   "section": "Algebra",
+   "en": "If the roots of ax² + bx + c = 0 are in the ratio 2:3, then b²/ac equals:",
+   "hi": "यदि ax² + bx + c = 0 के मूलों का अनुपात 2:3 है, तो b²/ac बराबर है:",
+   "options": {
+    "A": "25/6",
+    "B": "6/25",
+    "C": "5/6",
+    "D": "25/3"
+   },
+   "answer": "A",
+   "explanation": "Roots 2t, 3t: sum 5t = −b/a, product 6t² = c/a ⇒ b²/a² = 25t², ac/a² = 6t² ⇒ b²/(ac) = 25t²/(6t²) = 25/6."
+  },
+  {
+   "id": 53,
+   "section": "Algebra",
+   "en": "If a^x = b, b^y = c and c^z = a, then xyz equals:",
+   "hi": "यदि a^x = b, b^y = c और c^z = a हों, तो xyz बराबर है:",
+   "options": {
+    "A": "1",
+    "B": "0",
+    "C": "abc",
+    "D": "x + y + z"
+   },
+   "answer": "A",
+   "explanation": "a^{xyz} = c^z = a ⇒ xyz = 1 (classical result)."
+  },
+  {
+   "id": 54,
+   "section": "Algebra",
+   "en": "If x + 1/x = 3, the value of x³ + 1/x³ is:",
+   "hi": "यदि x + 1/x = 3 हो, तो x³ + 1/x³ का मान है:",
+   "options": {
+    "A": "36",
+    "B": "27",
+    "C": "9",
+    "D": "18"
+   },
+   "answer": "D",
+   "explanation": "(x + 1/x)³ = x³ + 1/x³ + 3(x + 1/x) ⇒ 27 = x³ + 1/x³ + 9 ⇒ = 18."
+  },
+  {
+   "id": 55,
+   "section": "Algebra",
+   "en": "By Pascal's identity, ⁶C₃ + ⁶C₄ equals:",
+   "hi": "पास्कल सर्वसमिका से, ⁶C₃ + ⁶C₄ बराबर है:",
+   "options": {
+    "A": "⁶C₃ + ⁶C₂",
+    "B": "⁶C₅",
+    "C": "⁷C₄",
+    "D": "⁸C₄"
+   },
+   "answer": "C",
+   "explanation": "Pascal's rule: C(n,r) + C(n,r+1) = C(n+1,r+1) ⇒ C(6,3) + C(6,4) = C(7,4) = 35."
+  },
+  {
+   "id": 56,
+   "section": "Probability",
+   "en": "A card is drawn at random from a well-shuffled pack. The probability that it is a face card (king, queen or jack) is:",
+   "hi": "अच्छी तरह फेंटी गई गड्डी से यादृच्छया एक पत्ता निकाला जाता है। उसके फेस कार्ड (बादशाह, बेगम या गुलाम) होने की प्रायिकता है:",
+   "options": {
+    "A": "4/13",
+    "B": "3/13",
+    "C": "12/52",
+    "D": "1/13"
+   },
+   "answer": "B",
+   "explanation": "12 face cards out of 52 ⇒ 12/52 = 3/13."
+  },
+  {
+   "id": 57,
+   "section": "Probability",
+   "en": "If P(A) = 0.4 and P(B | A) = 0.5, then P(A ∩ B) equals:",
+   "hi": "यदि P(A) = 0.4 और P(B | A) = 0.5 हों, तो P(A ∩ B) बराबर है:",
+   "options": {
+    "A": "0.9",
+    "B": "0.1",
+    "C": "0.8",
+    "D": "0.2"
+   },
+   "answer": "D",
+   "explanation": "P(A ∩ B) = P(A)·P(B|A) = 0.4 × 0.5 = 0.2."
+  },
+  {
+   "id": 58,
+   "section": "Probability",
+   "en": "Three unbiased coins are tossed. The probability of getting at least one tail is:",
+   "hi": "तीन अनभिनत सिक्के उछाले जाते हैं। कम से कम एक टेल आने की प्रायिकता है:",
+   "options": {
+    "A": "1/8",
+    "B": "3/8",
+    "C": "7/8",
+    "D": "1/2"
+   },
+   "answer": "C",
+   "explanation": "1 − P(no tail) = 1 − 1/8 = 7/8."
+  },
+  {
+   "id": 59,
+   "section": "Set Theory & Groups",
+   "en": "If A = {x : x² − 3x + 2 = 0} and B = {x : x² − 5x + 6 = 0}, then A ∩ B equals:",
+   "hi": "यदि A = {x : x² − 3x + 2 = 0} और B = {x : x² − 5x + 6 = 0} हों, तो A ∩ B बराबर है:",
+   "options": {
+    "A": "{1, 2, 3}",
+    "B": "{2}",
+    "C": "{1, 2}",
+    "D": "∅"
+   },
+   "answer": "B",
+   "explanation": "A = {1,2}, B = {2,3} ⇒ A ∩ B = {2}."
+  },
+  {
+   "id": 60,
+   "section": "Set Theory & Groups",
+   "en": "A relation R on set A is symmetric and transitive but not reflexive. Which statement is possible?",
+   "hi": "समुच्चय A पर एक संबंध R सममित और संक्रमक है परंतु स्वतुल्य नहीं। कौन-सा कथन संभव है?",
+   "options": {
+    "A": "R may be empty or partial (some elements unrelated) / R रिक्त या आंशिक हो सकता है (कुछ अवयव असंबंधित)",
+    "B": "R must be an equivalence relation / R अवश्य तुल्यता संबंध होगा",
+    "C": "R must equal A×A / R अवश्य A×A होगा",
+    "D": "No such R exists / ऐसा कोई R अस्तित्व में नहीं है"
+   },
+   "answer": "A",
+   "explanation": "Symmetry + transitivity do not force reflexivity; e.g. R = ∅, or R relates only a proper subset."
+  },
+  {
+   "id": 61,
+   "section": "Set Theory & Groups",
+   "en": "If f: ℝ → ℝ is defined by f(x) = |x|, which statement is correct?",
+   "hi": "यदि f: ℝ → ℝ, f(x) = |x| द्वारा परिभाषित हो, तो कौन-सा कथन सही है?",
+   "options": {
+    "A": "f is neither injective nor surjective / f न एकैकी न आच्छादक है",
+    "B": "f is surjective / f आच्छादक है",
+    "C": "f is injective / f एकैकी है",
+    "D": "f is bijective / f द्वैकी है"
+   },
+   "answer": "A",
+   "explanation": "|x| = |−x| (not injective) and range [0,∞) ⊊ ℝ (not surjective)."
+  },
+  {
+   "id": 62,
+   "section": "Set Theory & Groups",
+   "en": "If f(x) = 2x + 5 and (f ∘ g)(x) = 4x + 9, then g(x) equals:",
+   "hi": "यदि f(x) = 2x + 5 और (f ∘ g)(x) = 4x + 9 हों, तो g(x) बराबर है:",
+   "options": {
+    "A": "4x + 4",
+    "B": "2x + 4",
+    "C": "2x + 2",
+    "D": "x + 2"
+   },
+   "answer": "C",
+   "explanation": "f(g(x)) = 2g(x) + 5 = 4x + 9 ⇒ g(x) = (4x + 4)/2 = 2x + 2."
+  },
+  {
+   "id": 63,
+   "section": "Set Theory & Groups",
+   "en": "In the group (ℤ₅*, ×) = {1,2,3,4} under multiplication mod 5, the inverse of 3 is:",
+   "hi": "गुणन (mod 5) समूह (ℤ₅*, ×) = {1,2,3,4} में 3 का प्रतिलोम (inverse) है:",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "1",
+    "D": "2"
+   },
+   "answer": "D",
+   "explanation": "3 × 2 = 6 ≡ 1 (mod 5) ⇒ 3⁻¹ = 2."
+  },
+  {
+   "id": 64,
+   "section": "Set Theory & Groups",
+   "en": "The number of elements of order 2 in the group (S₃, ∘) is:",
+   "hi": "समूह (S₃, ∘) में कोटि 2 के अवयवों की संख्या है:",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "2",
+    "D": "5"
+   },
+   "answer": "A",
+   "explanation": "S₃ has 3 transpositions (12), (13), (23) — each of order 2; 3-cycles have order 3, identity order 1."
+  },
+  {
+   "id": 65,
+   "section": "Set Theory & Groups",
+   "en": "If H and K are subgroups of G with |H| = 8 and |K| = 12, then |H ∩ K| can possibly be:",
+   "hi": "यदि H और K समूह G के उपसमूह हैं, |H| = 8 और |K| = 12, तो |H ∩ K| संभवतः हो सकता है:",
+   "options": {
+    "A": "12",
+    "B": "8",
+    "C": "6",
+    "D": "4"
+   },
+   "answer": "D",
+   "explanation": "H ∩ K is a subgroup of both, so its order divides gcd(8,12) = 4; possible orders are 1, 2, 4."
+  },
+  {
+   "id": 66,
+   "section": "Set Theory & Groups",
+   "en": "The image of the homomorphism φ: (ℤ,+) → (ℤₙ,+), φ(m) = m mod n, is:",
+   "hi": "समाकारता φ: (ℤ,+) → (ℤₙ,+), φ(m) = m mod n का प्रतिबिंब (image) है:",
+   "options": {
+    "A": "All of ℤₙ / पूरा ℤₙ",
+    "B": "{0}",
+    "C": "nℤ",
+    "D": "{0, 1}"
+   },
+   "answer": "A",
+   "explanation": "Every residue class is hit ⇒ φ is onto; image = ℤₙ."
+  },
+  {
+   "id": 67,
+   "section": "Set Theory & Groups",
+   "en": "Which of the following is NOT a subgroup of (ℝ*, ·)?",
+   "hi": "निम्न में से कौन-सा (ℝ*, ·) का उपसमूह नहीं है?",
+   "options": {
+    "A": "(ℝ⁻, ·) / (ℝ⁻, ·)",
+    "B": "({1, −1}, ·) / ({1, −1}, ·)",
+    "C": "(ℝ⁺, ·) / (ℝ⁺, ·)",
+    "D": "(ℚ*, ·) / (ℚ*, ·)"
+   },
+   "answer": "A",
+   "explanation": "ℝ⁻ (negative reals) is not closed under multiplication (−·− = +) ⇒ not a subgroup."
+  },
+  {
+   "id": 68,
+   "section": "Real Analysis",
+   "en": "The closure of the set (0, 1) in ℝ is:",
+   "hi": "ℝ में समुच्चय (0, 1) का संवरण (closure) है:",
+   "options": {
+    "A": "(0, 1)",
+    "B": "[0, 1)",
+    "C": "[0, 1]",
+    "D": "(0, 1]"
+   },
+   "answer": "C",
+   "explanation": "The closure adds both limit points 0 and 1: [0,1]."
+  },
+  {
+   "id": 69,
+   "section": "Real Analysis",
+   "en": "Which of the following subsets of ℝ is bounded but has no maximum?",
+   "hi": "ℝ का निम्न में से कौन-सा उपसमुच्चय परिबद्ध है परंतु उसका उच्चतम मान नहीं है?",
+   "options": {
+    "A": "[0, 1]",
+    "B": "(0, 1)",
+    "C": "{0, 1}",
+    "D": "ℕ"
+   },
+   "answer": "B",
+   "explanation": "(0,1) is bounded with sup = 1 not attained ⇒ no maximum."
+  },
+  {
+   "id": 70,
+   "section": "Real Analysis",
+   "en": "Evaluate limₙ→∞ (5n³ + n)/(n³ + 1).",
+   "hi": "limₙ→∞ (5n³ + n)/(n³ + 1) का मान ज्ञात कीजिए।",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "5",
+    "D": "∞"
+   },
+   "answer": "C",
+   "explanation": "Dividing by n³: (5 + 1/n²)/(1 + 1/n³) → 5."
+  },
+  {
+   "id": 71,
+   "section": "Real Analysis",
+   "en": "Which sequence is a Cauchy sequence?",
+   "hi": "कौन-सा अनुक्रम कौशी अनुक्रम है?",
+   "options": {
+    "A": "aₙ = (−1)ⁿ",
+    "B": "aₙ = n²",
+    "C": "aₙ = 1/n",
+    "D": "aₙ = sin n"
+   },
+   "answer": "C",
+   "explanation": "1/n → 0 is convergent, hence Cauchy; (−1)ⁿ and sin n oscillate, n² is unbounded."
+  },
+  {
+   "id": 72,
+   "section": "Real Analysis",
+   "en": "The function f(x) = x sin(1/x) for x ≠ 0, f(0) = 0, is at x = 0:",
+   "hi": "फलन f(x) = x sin(1/x) (x ≠ 0), f(0) = 0, x = 0 पर है:",
+   "options": {
+    "A": "Discontinuous / असंतत",
+    "B": "Not defined / परिभाषित नहीं",
+    "C": "Differentiable / अवकलनीय",
+    "D": "Continuous but not differentiable / संतत परंतु अवकलनीय नहीं"
+   },
+   "answer": "D",
+   "explanation": "|x sin(1/x)| ≤ |x| → 0 = f(0) (continuous); but f′(0) needs lim sin(1/x) which fails to exist ⇒ not differentiable."
+  },
+  {
+   "id": 73,
+   "section": "Real Analysis",
+   "en": "The Intermediate Value Theorem applied to f(x) = x³ − x − 1 on [1, 2] guarantees a root because:",
+   "hi": "मध्यमान प्रमेय f(x) = x³ − x − 1 पर [1, 2] में एक मूल सुनिश्चित करती है क्योंकि:",
+   "options": {
+    "A": "f(1) = f(2) / f(1) = f(2)",
+    "B": "f is differentiable / f अवकलनीय है",
+    "C": "f′ is positive / f′ धनात्मक है",
+    "D": "f(1) = −1 < 0 and f(2) = 5 > 0 / f(1) = −1 < 0 तथा f(2) = 5 > 0"
+   },
+   "answer": "D",
+   "explanation": "f is continuous, f(1) = −1 < 0 < 5 = f(2) ⇒ by IVT there is c ∈ (1,2) with f(c) = 0."
+  },
+  {
+   "id": 74,
+   "section": "Real Analysis",
+   "en": "The series Σ (−1)ⁿ⁻¹/n (alternating harmonic series) is:",
+   "hi": "श्रेणी Σ (−1)ⁿ⁻¹/n (प्रत्यावर्ती हार्मोनिक श्रेणी) है:",
+   "options": {
+    "A": "Absolutely convergent / निरपेक्ष अभिसरणी",
+    "B": "Conditionally convergent / सप्रतिबंध अभिसरणी",
+    "C": "Divergent / अपसरणी",
+    "D": "Convergent to 0 / 0 को अभिसरित"
+   },
+   "answer": "B",
+   "explanation": "It converges (to ln 2) by Leibniz test but Σ1/n diverges ⇒ conditionally convergent."
+  },
+  {
+   "id": 75,
+   "section": "Real Analysis",
+   "en": "Which statement correctly describes a convergent sequence in ℝ?",
+   "hi": "ℝ में अभिसरणी अनुक्रम का सही वर्णन कौन-सा है?",
+   "options": {
+    "A": "It must be monotone / यह अवश्य एकदिष्ट होगा",
+    "B": "It is bounded and has exactly one limit point / यह परिबद्ध है और उसका ठीक एक सीमा बिंदु है",
+    "C": "It has no convergent subsequence / उसका कोई अभिसरणी उप-अनुक्रम नहीं है",
+    "D": "Its terms are eventually equal / उसके पद अंततः बराबर हैं"
+   },
+   "answer": "B",
+   "explanation": "Convergent ⇒ bounded with a unique limit (= limit point); monotonicity is not required."
+  },
+  {
+   "id": 76,
+   "section": "Trigonometry",
+   "en": "If tan θ + cot θ = 2, then tan²θ + cot²θ equals:",
+   "hi": "यदि tan θ + cot θ = 2 हो, तो tan²θ + cot²θ बराबर है:",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "0",
+    "D": "1"
+   },
+   "answer": "A",
+   "explanation": "(t + 1/t)² = 4 ⇒ t² + 1/t² = 4 − 2 = 2."
+  },
+  {
+   "id": 77,
+   "section": "Trigonometry",
+   "en": "The general solution of sin x + cos x = 1 is:",
+   "hi": "समीकरण sin x + cos x = 1 का व्यापक हल है:",
+   "options": {
+    "A": "x = 2nπ ± π/4",
+    "B": "x = nπ + π/4",
+    "C": "x = 2nπ or x = 2nπ + π/2 / x = 2nπ या x = 2nπ + π/2",
+    "D": "x = nπ"
+   },
+   "answer": "C",
+   "explanation": "√2 sin(x + π/4) = 1 ⇒ x + π/4 = π/4 or 3π/4 (+2nπ) ⇒ x = 2nπ or 2nπ + π/2."
+  },
+  {
+   "id": 78,
+   "section": "Trigonometry",
+   "en": "In triangle ABC, if a = 7, b = 24, c = 25, the value of sin A is:",
+   "hi": "त्रिभुज ABC में यदि a = 7, b = 24, c = 25 हों, तो sin A का मान है:",
+   "options": {
+    "A": "1",
+    "B": "24/25",
+    "C": "7/25",
+    "D": "7/24"
+   },
+   "answer": "C",
+   "explanation": "7²+24² = 625 = 25² ⇒ C = 90°; sin A = a/c = 7/25."
+  },
+  {
+   "id": 79,
+   "section": "Trigonometry",
+   "en": "How many solutions does sin x = 1/√2 have in [0, 2π]?",
+   "hi": "समीकरण sin x = 1/√2 के [0, 2π] में कितने हल हैं?",
+   "options": {
+    "A": "2",
+    "B": "1",
+    "C": "4",
+    "D": "3"
+   },
+   "answer": "A",
+   "explanation": "x = π/4 and 3π/4 — two solutions."
+  },
+  {
+   "id": 80,
+   "section": "Trigonometry",
+   "en": "arctan(1/2) + arctan(1/3) equals:",
+   "hi": "arctan(1/2) + arctan(1/3) बराबर है:",
+   "options": {
+    "A": "π/6",
+    "B": "π/4",
+    "C": "π/3",
+    "D": "π/2"
+   },
+   "answer": "B",
+   "explanation": "arctan a + arctan b = arctan((a+b)/(1−ab)) = arctan(1) = π/4."
+  },
+  {
+   "id": 81,
+   "section": "Trigonometry",
+   "en": "For which x does arccos x = arcsin x hold?",
+   "hi": "किस x के लिए arccos x = arcsin x होता है?",
+   "options": {
+    "A": "x = 0",
+    "B": "x = 1/√2",
+    "C": "x = 1",
+    "D": "x = −1/√2"
+   },
+   "answer": "B",
+   "explanation": "arcsin x + arccos x = π/2 and equality ⇒ each = π/4 ⇒ x = 1/√2."
+  },
+  {
+   "id": 82,
+   "section": "Trigonometry",
+   "en": "The value of sin 15° is:",
+   "hi": "sin 15° का मान है:",
+   "options": {
+    "A": "(√6 − √2)/4",
+    "B": "(√6 + √2)/4",
+    "C": "√3/4",
+    "D": "(√3 − 1)/2"
+   },
+   "answer": "A",
+   "explanation": "sin 15° = sin(45°−30°) = (√2/2)(√3/2) − (√2/2)(1/2) = (√6 − √2)/4."
+  },
+  {
+   "id": 83,
+   "section": "Trigonometry",
+   "en": "In triangle ABC, the inradius r and circumradius R satisfy the identity (Euler): OI² = R(R − 2r). For an equilateral triangle of side a, R/r equals:",
+   "hi": "त्रिभुज ABC में अंतःत्रिज्या r और परित्रिज्या R के लिए (यूलर) OI² = R(R − 2r) होता है। भुजा a के समबाहु त्रिभुज के लिए R/r बराबर है:",
+   "options": {
+    "A": "1",
+    "B": "√3",
+    "C": "3",
+    "D": "2"
+   },
+   "answer": "D",
+   "explanation": "For equilateral triangle: R = a/√3, r = a/(2√3) ⇒ R/r = 2."
+  },
+  {
+   "id": 84,
+   "section": "Complex Numbers",
+   "en": "If ω is a non-real cube root of unity, then 1 + ωⁿ + ω²ⁿ equals 3 when:",
+   "hi": "यदि ω इकाई का अवास्तविक घनमूल हो, तो 1 + ωⁿ + ω²ⁿ तब 3 के बराबर होता है जब:",
+   "options": {
+    "A": "n is even / n सम है",
+    "B": "n is odd / n विषम है",
+    "C": "n is a multiple of 3 / n, 3 का गुणज है",
+    "D": "Any n / कोई भी n"
+   },
+   "answer": "C",
+   "explanation": "1 + ωⁿ + ω²ⁿ = 3 if 3|n, and 0 otherwise."
+  },
+  {
+   "id": 85,
+   "section": "Complex Numbers",
+   "en": "The modulus of z = (5 + 12i)/(3 − 4i) is:",
+   "hi": "z = (5 + 12i)/(3 − 4i) का मापांक है:",
+   "options": {
+    "A": "13",
+    "B": "√13/5",
+    "C": "5/13",
+    "D": "13/5"
+   },
+   "answer": "D",
+   "explanation": "|z| = |5+12i|/|3−4i| = 13/5."
+  },
+  {
+   "id": 86,
+   "section": "Complex Numbers",
+   "en": "The principal argument of z = −√3 + i is:",
+   "hi": "z = −√3 + i का मुख्य कोणांक है:",
+   "options": {
+    "A": "π/6",
+    "B": "5π/6",
+    "C": "−π/6",
+    "D": "2π/3"
+   },
+   "answer": "B",
+   "explanation": "Second quadrant: arg = π − arctan(1/√3) = π − π/6 = 5π/6."
+  },
+  {
+   "id": 87,
+   "section": "Complex Numbers",
+   "en": "If z = cos θ + i sin θ, then z + 1/z equals:",
+   "hi": "यदि z = cos θ + i sin θ हो, तो z + 1/z बराबर है:",
+   "options": {
+    "A": "2",
+    "B": "2 i sin θ",
+    "C": "2 cos θ",
+    "D": "cos 2θ"
+   },
+   "answer": "C",
+   "explanation": "1/z = z̄ = cos θ − i sin θ ⇒ z + 1/z = 2 cos θ."
+  },
+  {
+   "id": 88,
+   "section": "Complex Numbers",
+   "en": "The imaginary part of (1 + i)²/(1 − i) is:",
+   "hi": "(1 + i)²/(1 − i) का काल्पनिक भाग है:",
+   "options": {
+    "A": "1",
+    "B": "−1",
+    "C": "2",
+    "D": "0"
+   },
+   "answer": "A",
+   "explanation": "(1+i)² = 2i ⇒ 2i/(1−i) = 2i(1+i)/2 = i + i² = −1 + i ⇒ Im = 1."
+  },
+  {
+   "id": 89,
+   "section": "Geometry",
+   "en": "Two concentric circles have radii 5 and 13. A chord of the outer circle tangent to the inner circle has length:",
+   "hi": "दो संकेंद्रीय वृत्तों की त्रिज्याएँ 5 और 13 हैं। बाहरी वृत्त की एक जीवा जो आंतरिक वृत्त को स्पर्श करती है, उसकी लंबाई है:",
+   "options": {
+    "A": "12",
+    "B": "26",
+    "C": "24",
+    "D": "10"
+   },
+   "answer": "C",
+   "explanation": "Chord at distance 5 from centre of circle of radius 13: length = 2√(169−25) = 24."
+  },
+  {
+   "id": 90,
+   "section": "Geometry",
+   "en": "In a circle of radius 10, two parallel chords have lengths 12 and 16 and lie on opposite sides of the centre. The distance between them is:",
+   "hi": "त्रिज्या 10 के वृत्त में लंबाई 12 और 16 की दो समांतर जीवाएँ केंद्र के विपरीत ओर हैं। उनके बीच की दूरी है:",
+   "options": {
+    "A": "2",
+    "B": "6",
+    "C": "8",
+    "D": "14"
+   },
+   "answer": "D",
+   "explanation": "Distances from centre: √(100−36)=8 and √(100−64)=6; opposite sides ⇒ total 14."
+  },
+  {
+   "id": 91,
+   "section": "Geometry",
+   "en": "The angle between a chord and the tangent at one of its endpoints equals the angle in the alternate segment; if the inscribed angle in that segment is 65°, the tangent-chord angle is:",
+   "hi": "एक जीवा और उसके एक सिरे पर स्पर्श रेखा के बीच का कोण वैकल्पिक खंड के कोण के बराबर होता है; यदि उस खंड का परिलिखित कोण 65° है, तो स्पर्श-जीवा कोण है:",
+   "options": {
+    "A": "25°",
+    "B": "115°",
+    "C": "65°",
+    "D": "32.5°"
+   },
+   "answer": "C",
+   "explanation": "By the alternate segment theorem, the tangent-chord angle equals the inscribed angle: 65°."
+  },
+  {
+   "id": 92,
+   "section": "Co-ordinate Geometry",
+   "en": "For which value of λ are the lines λx + 3y = 6 and 2x + λy = 4 coincident?",
+   "hi": "λ के किस मान के लिए रेखाएँ λx + 3y = 6 और 2x + λy = 4 संपाती होती हैं?",
+   "options": {
+    "A": "λ = √6",
+    "B": "λ = 3",
+    "C": "λ = 6",
+    "D": "No such λ exists / ऐसा कोई λ नहीं है"
+   },
+   "answer": "B",
+   "explanation": "Coincidence needs λ/2 = 3/λ = 6/4 ⇒ λ = 3 satisfies all three (λ/2 = 3/λ = 3/2)."
+  },
+  {
+   "id": 93,
+   "section": "Co-ordinate Geometry",
+   "en": "The acute angle between the lines x² − xy − 6y² = 0 is:",
+   "hi": "रेखा युग्म x² − xy − 6y² = 0 के बीच का न्यून कोण है:",
+   "options": {
+    "A": "arctan(1/5)",
+    "B": "45°",
+    "C": "30°",
+    "D": "60°"
+   },
+   "answer": "B",
+   "explanation": "h²−ab = 1/4+6 = 25/4; tanθ = 2√(h²−ab)/|a+b| = 2·(5/2)/5 = 1 ⇒ θ = 45°."
+  },
+  {
+   "id": 94,
+   "section": "Co-ordinate Geometry",
+   "en": "The distance from the centre of the ellipse x²/25 + y²/16 = 1 to either focus is:",
+   "hi": "दीर्घवृत्त x²/25 + y²/16 = 1 के केंद्र से किसी भी नाभि की दूरी है:",
+   "options": {
+    "A": "5",
+    "B": "√41",
+    "C": "3",
+    "D": "4"
+   },
+   "answer": "C",
+   "explanation": "ae = √(a²−b²) = √(25−16) = 3."
+  },
+  {
+   "id": 95,
+   "section": "Co-ordinate Geometry",
+   "en": "The length of the latus rectum of the hyperbola x²/9 − y²/16 = 1 is:",
+   "hi": "अतिपरवलय x²/9 − y²/16 = 1 के नाभिलंब की लंबाई है:",
+   "options": {
+    "A": "8/3",
+    "B": "6",
+    "C": "16/3",
+    "D": "32/3"
+   },
+   "answer": "D",
+   "explanation": "Latus rectum = 2b²/a = 2·16/3 = 32/3."
+  },
+  {
+   "id": 96,
+   "section": "Co-ordinate Geometry",
+   "en": "The equation of the tangent to y² = 4x at the point (1, 2) is:",
+   "hi": "परवलय y² = 4x पर बिंदु (1, 2) पर स्पर्श रेखा का समीकरण है:",
+   "options": {
+    "A": "y = x + 1",
+    "B": "y = 2x",
+    "C": "x + y = 3",
+    "D": "y = x − 1"
+   },
+   "answer": "A",
+   "explanation": "yy₁ = 2a(x+x₁) ⇒ 2y = 2(x+1) ⇒ y = x + 1."
+  },
+  {
+   "id": 97,
+   "section": "Co-ordinate Geometry",
+   "en": "The pole of the line 3x + 4y = 12 with respect to the circle x² + y² = 4 is:",
+   "hi": "वृत्त x² + y² = 4 के सापेक्ष रेखा 3x + 4y = 12 का ध्रुव (pole) है:",
+   "options": {
+    "A": "(3, 4)",
+    "B": "(1, 4/3)",
+    "C": "(4/3, 1)",
+    "D": "(1, 1)"
+   },
+   "answer": "B",
+   "explanation": "Polar of (x₁,y₁): xx₁ + yy₁ = 4 matches 3x+4y=12 ⇒ x₁/3 = y₁/4 = 4/12 = 1/3 ⇒ (1, 4/3)."
+  },
+  {
+   "id": 98,
+   "section": "Co-ordinate Geometry",
+   "en": "The angle between the planes x + y + z = 0 and 2x − y + z = 0 satisfies cos θ equal to:",
+   "hi": "तलों x + y + z = 0 और 2x − y + z = 0 के बीच के कोण θ के लिए cos θ बराबर है:",
+   "options": {
+    "A": "1/3",
+    "B": "√2/3",
+    "C": "1/√18",
+    "D": "1/2"
+   },
+   "answer": "B",
+   "explanation": "cos θ = |n₁·n₂|/(|n₁||n₂|) = |2 − 1 + 1|/(√3·√6) = 2/√18 = 2/(3√2) = √2/3."
+  },
+  {
+   "id": 99,
+   "section": "Co-ordinate Geometry",
+   "en": "The sphere x² + y² + z² = 49 and the plane x + y + z = 7√3 intersect in:",
+   "hi": "गोला x² + y² + z² = 49 और तल x + y + z = 7√3 का प्रतिच्छेदन है:",
+   "options": {
+    "A": "A circle of radius 7/√3 / त्रिज्या 7/√3 का वृत्त",
+    "B": "A circle of radius 7√3 / त्रिज्या 7√3 का वृत्त",
+    "C": "A point (the plane is tangent) / एक बिंदु (तल स्पर्शी है)",
+    "D": "No intersection / कोई प्रतिच्छेदन नहीं"
+   },
+   "answer": "C",
+   "explanation": "Distance of plane from centre = |−7√3|/√3 = 7 = radius ⇒ the plane is tangent (single contact point)."
+  },
+  {
+   "id": 100,
+   "section": "Co-ordinate Geometry",
+   "en": "The generator of the cone x² + y² = z² tan²α makes with the z-axis the constant angle:",
+   "hi": "शंकु x² + y² = z² tan²α की जनक रेखा z-अक्ष से अचर कोण बनाती है:",
+   "options": {
+    "A": "π/2 − α",
+    "B": "α",
+    "C": "2α",
+    "D": "π − α"
+   },
+   "answer": "B",
+   "explanation": "The cone has semi-vertical angle α by construction (x²+y² = (z tan α)²)."
+  },
+  {
+   "id": 101,
+   "section": "Calculus & Differential Equations",
+   "en": "If y = xˣ, then dy/dx at x = 1 is:",
+   "hi": "यदि y = xˣ हो, तो x = 1 पर dy/dx है:",
+   "options": {
+    "A": "2",
+    "B": "0",
+    "C": "e",
+    "D": "1"
+   },
+   "answer": "D",
+   "explanation": "y′ = xˣ(ln x + 1); at x = 1: 1·(0 + 1) = 1."
+  },
+  {
+   "id": 102,
+   "section": "Calculus & Differential Equations",
+   "en": "The minimum value of f(x) = x + 9/x for x > 0 is:",
+   "hi": "x > 0 के लिए f(x) = x + 9/x का निम्निष्ठ मान है:",
+   "options": {
+    "A": "10",
+    "B": "9",
+    "C": "3",
+    "D": "6"
+   },
+   "answer": "D",
+   "explanation": "f′ = 1 − 9/x² = 0 ⇒ x = 3 ⇒ f(3) = 3 + 3 = 6 (AM–GM confirms)."
+  },
+  {
+   "id": 103,
+   "section": "Calculus & Differential Equations",
+   "en": "∫₀^{π/2} cos²x dx equals:",
+   "hi": "∫₀^{π/2} cos²x dx बराबर है:",
+   "options": {
+    "A": "1/2",
+    "B": "π/2",
+    "C": "π/4",
+    "D": "π"
+   },
+   "answer": "C",
+   "explanation": "∫cos²x dx over half-period = π/4 (or [x/2 + sin2x/4]₀^{π/2} = π/4)."
+  },
+  {
+   "id": 104,
+   "section": "Calculus & Differential Equations",
+   "en": "∫ eˣ(sin x + cos x) dx equals:",
+   "hi": "∫ eˣ(sin x + cos x) dx बराबर है:",
+   "options": {
+    "A": "eˣ cos x + C",
+    "B": "eˣ sin x + C",
+    "C": "eˣ(sin x − cos x) + C",
+    "D": "eˣ(sin x + cos x) + C"
+   },
+   "answer": "B",
+   "explanation": "Using ∫eˣ(f + f′)dx = eˣf: f = sin x, f′ = cos x ⇒ eˣ sin x + C."
+  },
+  {
+   "id": 105,
+   "section": "Calculus & Differential Equations",
+   "en": "The area of the region bounded by y = x³, y = 0 and x = 2 is:",
+   "hi": "y = x³, y = 0 और x = 2 से घिरे क्षेत्र का क्षेत्रफल है:",
+   "options": {
+    "A": "16/3",
+    "B": "8",
+    "C": "4",
+    "D": "2"
+   },
+   "answer": "C",
+   "explanation": "∫₀² x³ dx = 16/4 = 4."
+  },
+  {
+   "id": 106,
+   "section": "Calculus & Differential Equations",
+   "en": "The order and degree of (d²y/dx²)³ + x(dy/dx) + y = 0 are:",
+   "hi": "अवकल समीकरण (d²y/dx²)³ + x(dy/dx) + y = 0 की कोटि और घात हैं:",
+   "options": {
+    "A": "2, 3",
+    "B": "3, 2",
+    "C": "2, 1",
+    "D": "1, 3"
+   },
+   "answer": "A",
+   "explanation": "Order 2 (highest derivative y″), degree 3 (power of y″)."
+  },
+  {
+   "id": 107,
+   "section": "Calculus & Differential Equations",
+   "en": "The general solution of dy/dx = x/y is:",
+   "hi": "dy/dx = x/y का व्यापक हल है:",
+   "options": {
+    "A": "x² − y² = C",
+    "B": "y² − x² = C",
+    "C": "y = Cx",
+    "D": "xy = C"
+   },
+   "answer": "B",
+   "explanation": "y dy = x dx ⇒ y² − x² = C (family of hyperbolas)."
+  },
+  {
+   "id": 108,
+   "section": "Calculus & Differential Equations",
+   "en": "The solution of dy/dx + y = e^{−x} with y(0) = 1 is:",
+   "hi": "dy/dx + y = e^{−x}, y(0) = 1 का हल है:",
+   "options": {
+    "A": "y = x e^{−x}",
+    "B": "y = e^{−x}",
+    "C": "y = (x + 1)e^{−x}",
+    "D": "y = (x + 1)eˣ"
+   },
+   "answer": "C",
+   "explanation": "IF = eˣ ⇒ (yeˣ)′ = 1 ⇒ y = (x + C)e^{−x}; y(0) = 1 ⇒ C = 1 ⇒ y = (x+1)e^{−x}."
+  },
+  {
+   "id": 109,
+   "section": "Calculus & Differential Equations",
+   "en": "The maximal interval containing 0 on which the solution of y′ = 2√y, y(0) = 1 exists is:",
+   "hi": "y′ = 2√y, y(0) = 1 के हल का अस्तित्व अधिकतम अंतराल (जिसमें 0 सम्मिलित है) है:",
+   "options": {
+    "A": "(−∞, ∞)",
+    "B": "(0, ∞)",
+    "C": "(−1, ∞)",
+    "D": "[0, ∞)"
+   },
+   "answer": "C",
+   "explanation": "√y = x + 1 ⇒ y = (x+1)² requires x + 1 ≥ 0 for y ≥ 0… actually √y = x+C needs x ≥ −1 for real solution through (0,1) ⇒ maximal interval (−1, ∞)."
+  },
+  {
+   "id": 110,
+   "section": "Calculus & Differential Equations",
+   "en": "Which of the following differential equations is linear?",
+   "hi": "निम्न में से कौन-सा अवकल समीकरण रैखिक है?",
+   "options": {
+    "A": "dy/dx + y² = x / dy/dx + y² = x",
+    "B": "dy/dx + x²y = x / dy/dx + x²y = x",
+    "C": "y dy/dx = x / y dy/dx = x",
+    "D": "dy/dx = e^{y} / dy/dx = e^{y}"
+   },
+   "answer": "B",
+   "explanation": "Only dy/dx + x²y = x is linear (y and y′ appear to first degree, no products)."
+  },
+  {
+   "id": 111,
+   "section": "Vector Analysis",
+   "en": "If a = î + ĵ + k̂ and b = 2î − ĵ + k̂, then a · b equals:",
+   "hi": "यदि a = î + ĵ + k̂ और b = 2î − ĵ + k̂ हों, तो a · b बराबर है:",
+   "options": {
+    "A": "2",
+    "B": "0",
+    "C": "4",
+    "D": "−2"
+   },
+   "answer": "A",
+   "explanation": "a·b = 2 − 1 + 1 = 2."
+  },
+  {
+   "id": 112,
+   "section": "Vector Analysis",
+   "en": "The unit vector perpendicular to both î and ĵ is:",
+   "hi": "î और ĵ दोनों पर लंब मात्रक सदिश है:",
+   "options": {
+    "A": "(î + ĵ)/√2",
+    "B": "î + ĵ",
+    "C": "î − ĵ",
+    "D": "±k̂"
+   },
+   "answer": "D",
+   "explanation": "î × ĵ = k̂ ⇒ the unit vectors perpendicular to both are ±k̂."
+  },
+  {
+   "id": 113,
+   "section": "Vector Analysis",
+   "en": "If a = 2î + 3ĵ + 4k̂ and b = î + ĵ + k̂, then the component of a along b is:",
+   "hi": "यदि a = 2î + 3ĵ + 4k̂ और b = î + ĵ + k̂ हों, तो b के अनुदिश a का घटक है:",
+   "options": {
+    "A": "9",
+    "B": "3√3",
+    "C": "9√3",
+    "D": "3"
+   },
+   "answer": "B",
+   "explanation": "Scalar projection = a·b/|b| = (2+3+4)/√3 = 9/√3 = 3√3."
+  },
+  {
+   "id": 114,
+   "section": "Vector Analysis",
+   "en": "The vector triple product a × (b × c) equals:",
+   "hi": "सदिश त्रिक गुणनफल a × (b × c) बराबर है:",
+   "options": {
+    "A": "(a·b)a − c",
+    "B": "(a·b)c − (a·c)b",
+    "C": "(b·c)a − (a·c)b",
+    "D": "(a·c)b − (a·b)c"
+   },
+   "answer": "D",
+   "explanation": "Lagrange formula: a × (b × c) = (a·c)b − (a·b)c."
+  },
+  {
+   "id": 115,
+   "section": "Statics",
+   "en": "The resultant of two forces 8 N and 6 N is 10 N. The angle between the forces is:",
+   "hi": "8 N और 6 N के दो बलों का परिणामी 10 N है। बलों के बीच का कोण है:",
+   "options": {
+    "A": "60°",
+    "B": "90°",
+    "C": "45°",
+    "D": "120°"
+   },
+   "answer": "B",
+   "explanation": "R² = P² + Q² + 2PQ cos θ ⇒ 100 = 64 + 36 + 96 cos θ ⇒ cos θ = 0 ⇒ θ = 90°."
+  },
+  {
+   "id": 116,
+   "section": "Statics",
+   "en": "The centre of gravity of a uniform semicircular lamina of radius r lies on the axis of symmetry at distance from the centre equal to:",
+   "hi": "त्रिज्या r की एकसमान अर्धवृत्ताकार पट्टिका का गुरुत्वकेंद्र सममिति अक्ष पर केंद्र से कितनी दूरी पर स्थित है?",
+   "options": {
+    "A": "3r/4",
+    "B": "r/2",
+    "C": "4r/3π",
+    "D": "2r/π"
+   },
+   "answer": "C",
+   "explanation": "The CG of a uniform semicircular lamina is at 4r/(3π) from the centre along the symmetry axis."
+  },
+  {
+   "id": 117,
+   "section": "Statics",
+   "en": "Lami's theorem applies to a particle in equilibrium under:",
+   "hi": "लामी प्रमेय किस कण पर लागू होता है जो संतुलन में है और जिस पर कार्यरत हैं:",
+   "options": {
+    "A": "Any number of coplanar forces / कोई भी संख्या में समतलीय बल",
+    "B": "Two equal forces / दो बराबर बल",
+    "C": "Exactly three concurrent coplanar forces / ठीक तीन संगामी समतलीय बल",
+    "D": "Only perpendicular forces / केवल लंबवत बल"
+   },
+   "answer": "C",
+   "explanation": "Lami's theorem: three coplanar concurrent forces in equilibrium are each proportional to the sine of the angle between the other two."
+  },
+  {
+   "id": 118,
+   "section": "Statics",
+   "en": "A uniform beam of length 4 m and weight 100 N is supported at its ends. A weight of 200 N rests 1 m from one end. The reaction at the nearer support is:",
+   "hi": "4 m लंबी और 100 N भार की एकसमान बीम को उसके सिरों पर टेकाया गया है। एक सिरे से 1 m दूर 200 N भार रखा है। निकटतम टेक की प्रतिक्रिया है:",
+   "options": {
+    "A": "250 N",
+    "B": "200 N",
+    "C": "150 N",
+    "D": "100 N"
+   },
+   "answer": "B",
+   "explanation": "Let the 200 N load be 1 m from support A. Moments about B: R_A·4 = 100·2 + 200·3 = 800 ⇒ R_A = 200 N (the nearer support)."
+  },
+  {
+   "id": 119,
+   "section": "Dynamics",
+   "en": "A projectile is fired at 40 m/s. The maximum horizontal range (g = 10 m/s²) is:",
+   "hi": "एक प्रक्षेप्य 40 m/s से फेंका जाता है। अधिकतम क्षैतिज परास (g = 10 m/s²) है:",
+   "options": {
+    "A": "80 m",
+    "B": "160 m",
+    "C": "40 m",
+    "D": "100 m"
+   },
+   "answer": "B",
+   "explanation": "R_max = u²/g = 1600/10 = 160 m."
+  },
+  {
+   "id": 120,
+   "section": "Dynamics",
+   "en": "A particle describes a circle of radius 5 m with uniform speed 10 m/s. The magnitude of its acceleration is:",
+   "hi": "एक कण 5 m त्रिज्या के वृत्त पर 10 m/s की एकसमान चाल से चलता है। उसके त्वरण का परिमाण है:",
+   "options": {
+    "A": "20 m/s²",
+    "B": "2 m/s²",
+    "C": "50 m/s²",
+    "D": "10 m/s²"
+   },
+   "answer": "A",
+   "explanation": "Centripetal acceleration = v²/r = 100/5 = 20 m/s²."
+  }
+ ]
+}
