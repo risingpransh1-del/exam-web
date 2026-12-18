@@ -8,44 +8,44 @@
   {
    "id": 1,
    "section": "General Knowledge — Current Affairs & Sports",
-   "en": "In the ICC Champions Trophy final played at Dubai on 9 March 2025, India lifted the title by defeating:",
-   "hi": "9 मार्च 2025 को दुबई में खेले गए आईसीसी चैंपियंस ट्रॉफी के फाइनल में भारत ने किस टीम को हराकर खिताब जीता?",
+   "en": "Which country topped the medal table at the 2026 Asian Para Games in Japan?",
+   "hi": "जापान में हुए 2026 एशियाई पैरा खेलों में किस देश ने पदक तालिका में शीर्ष स्थान पाया?",
    "options": {
-    "A": "South Africa",
-    "B": "Australia",
-    "C": "Pakistan",
-    "D": "New Zealand"
+    "A": "India / भारत",
+    "B": "Japan / जापान",
+    "C": "Iran / ईरान",
+    "D": "China / चीन"
    },
    "answer": "D",
-   "explanation": "India beat New Zealand by 4 wickets in the 2025 Champions Trophy final at Dubai."
+   "explanation": "China topped the Asian Para Games medal table, as at every edition since 2010."
   },
   {
    "id": 2,
    "section": "General Knowledge — Current Affairs & Sports",
-   "en": "In May 2025, Neeraj Chopra became the first Indian to cross 90 metres in the javelin throw, recording 90.23 m at which event?",
-   "hi": "मई 2025 में नीरज चोपड़ा 90.23 मीटर थ्रो के साथ भाला फेंक में 90 मीटर का आंकड़ा पार करने वाले पहले भारतीय बने; यह किस प्रतियोगिता में हुआ?",
+   "en": "The BRICS Summit of 2026 was chaired by which member country?",
+   "hi": "2026 के ब्रिक्स सम्मिट की अध्यक्षता किस सदस्य देश ने की?",
    "options": {
-    "A": "Doha Diamond League",
-    "B": "World Athletics Championships",
-    "C": "Asian Games",
-    "D": "Paris Olympics"
+    "A": "India / भारत",
+    "B": "Russia / रूस",
+    "C": "Brazil / ब्राज़ील",
+    "D": "China / चीन"
    },
    "answer": "A",
-   "explanation": "He crossed 90 m at the Doha Diamond League on 16 May 2025."
+   "explanation": "India held the BRICS chairmanship for 2026 (it last chaired in 2021)."
   },
   {
    "id": 3,
    "section": "General Knowledge — Current Affairs & Sports",
-   "en": "In May 2025, Virat Kohli announced his retirement from which format of international cricket?",
-   "hi": "मई 2025 में विराट कोहली ने अंतरराष्ट्रीय क्रिकेट के किस प्रारूप से संन्यास की घोषणा की?",
+   "en": "Who captained India's gold-medal-winning men's hockey team at the 2026 Asian Games?",
+   "hi": "2026 एशियाई खेलों में भारत की स्वर्ण-विजेता पुरुष हॉकी टीम के कप्तान कौन थे?",
    "options": {
-    "A": "ODI cricket",
-    "B": "T20 International",
-    "C": "All international cricket",
-    "D": "Test cricket"
+    "A": "Amit Rohidas / अमित रोहिदास",
+    "B": "Manpreet Singh / मनप्रीत सिंह",
+    "C": "Hardik Singh / हार्दिक सिंह",
+    "D": "Harmanpreet Singh / हरमनप्रीत सिंह"
    },
    "answer": "D",
-   "explanation": "Kohli retired from Test cricket in May 2025 (9,230 runs in 123 Tests)."
+   "explanation": "Harmanpreet Singh captained India to a second successive Asian Games hockey gold."
   },
   {
    "id": 4,
@@ -53,10 +53,10 @@
    "en": "The Rowlatt Satyagraha of 1919 was launched by Mahatma Gandhi because the Rowlatt Act authorised the government to:",
    "hi": "1919 की रौलेट सत्याग्रह गाँधीजी द्वारा इसलिए शुरू की गई क्योंकि रौलेट अधिनियम सरकार को किसकी शक्ति देता था?",
    "options": {
-    "A": "Levy salt tax",
-    "B": "Partition Bengal",
-    "C": "Detain political suspects without trial",
-    "D": "Restrict vernacular press"
+    "A": "Levy salt tax / नमक कर लगाना",
+    "B": "Partition Bengal / बंगाल का विभाजन",
+    "C": "Detain political suspects without trial / बिना मुकदमा राजनीतिक संदिग्धों को हिरासत में रखना",
+    "D": "Restrict vernacular press / देशी प्रेस पर प्रतिबंध"
    },
    "answer": "C",
    "explanation": "The Rowlatt Act allowed detention of political suspects without trial."
@@ -67,10 +67,10 @@
    "en": "The Cripps Mission of 1942 failed primarily because its offer of dominion status to India was:",
    "hi": "1942 का क्रिप्स मिशन मुख्यतः इसलिए असफल रहा क्योंकि भारत को दिया गया डोमिनियन स्तर का प्रस्ताव:",
    "options": {
-    "A": "Deferred until after the Second World War",
-    "B": "Limited to princely states only",
-    "C": "Conditional on accepting Partition",
-    "D": "Withdrawn by the Viceroy"
+    "A": "Deferred until after the Second World War / द्वितीय विश्व युद्ध के बाद तक स्थगित",
+    "B": "Limited to princely states only / केवल रियासतों तक सीमित",
+    "C": "Conditional on accepting Partition / विभाजन स्वीकारने की शर्त पर",
+    "D": "Withdrawn by the Viceroy / वायसराय द्वारा वापस लिया गया"
    },
    "answer": "A",
    "explanation": "Dominion status was promised only after the war — a 'post-dated cheque' as Gandhi put it."
@@ -81,10 +81,10 @@
    "en": "The Poona Pact of 1932 between Mahatma Gandhi and Dr. B.R. Ambedkar concerned:",
    "hi": "1932 का पूना पैक्ट महात्मा गाँधी तथा डॉ. बी.आर. अम्बेडकर के बीच किस विषय पर था?",
    "options": {
-    "A": "Separate electorates for Muslims",
-    "B": "Reserved seats for the Depressed Classes within joint electorates",
-    "C": "Participation in Round Table Conferences",
-    "D": "Division of Bengal"
+    "A": "Separate electorates for Muslims / मुसलमानों के लिए पृथक निर्वाचन क्षेत्र",
+    "B": "Reserved seats for the Depressed Classes within joint electorates / संयुक्त निर्वाचन क्षेत्रों में दलित वर्गों के लिए आरक्षित सीटें",
+    "C": "Participation in Round Table Conferences / गोलमेज सम्मेलनों में भागीदारी",
+    "D": "Division of Bengal / बंगाल का विभाजन"
    },
    "answer": "B",
    "explanation": "It replaced separate electorates for Depressed Classes with reserved seats in joint electorates."
@@ -95,10 +95,10 @@
    "en": "The Ghadar Party, founded in 1913 at San Francisco by Lala Har Dayal and Indian expatriates, aimed at:",
    "hi": "1913 में सैन फ्रांसिस्को में लाला हरदयाल तथा भारतीय प्रवासियों द्वारा स्थापित ग़दर पार्टी का लक्ष्य था:",
    "options": {
-    "A": "Armed overthrow of British rule in India",
-    "B": "Separate Sikh homeland",
-    "C": "Social reform within India",
-    "D": "Dominion status through negotiations"
+    "A": "Armed overthrow of British rule in India / भारत में ब्रिटिश शासन का सशस्त्र उलटफेर",
+    "B": "Separate Sikh homeland / अलग सिख मातृभूमि",
+    "C": "Social reform within India / भारत में सामाजिक सुधार",
+    "D": "Dominion status through negotiations / वार्ता द्वारा डोमिनियन स्तर"
    },
    "answer": "A",
    "explanation": "It aimed to overthrow British rule in India through armed revolt."
@@ -109,10 +109,10 @@
    "en": "The Moplah Rebellion of 1921, linked with the Khilafat and agrarian grievances, erupted in which region?",
    "hi": "खिलाफत तथा कृषक शिकायतों से जुड़ा 1921 का मोपला विद्रोह किस क्षेत्र में भड़का?",
    "options": {
-    "A": "Punjab",
-    "B": "Malabar region of Kerala",
-    "C": "Bengal",
-    "D": "Hyderabad"
+    "A": "Punjab / पंजाब",
+    "B": "Malabar region of Kerala / केरल का मालाबार क्षेत्र",
+    "C": "Bengal / बंगाल",
+    "D": "Hyderabad / हैदराबाद"
    },
    "answer": "B",
    "explanation": "It broke out in the Malabar region of present-day Kerala."
@@ -123,10 +123,10 @@
    "en": "Article 46 of the Directive Principles of State Policy directs the State to promote with special care the educational and economic interests of:",
    "hi": "राज्य के नीति-निर्देशक तत्वों का अनुच्छेद 46 राज्य को किनकी शैक्षिक व आर्थिक हितों की विशेष देखभाल से प्रोत्साहन करने का निर्देश देता है?",
    "options": {
-    "A": "Women and children only",
-    "B": "Urban poor only",
-    "C": "The weaker sections, in particular the Scheduled Castes and Scheduled Tribes",
-    "D": "Religious minorities only"
+    "A": "Women and children only / केवल महिलाएँ और बच्चे",
+    "B": "Urban poor only / केवल शहरी ग़रीब",
+    "C": "The weaker sections, in particular the Scheduled Castes and Scheduled Tribes / कमज़ोर वर्ग, विशेषकर अनुसूचित जातियाँ और अनुसूचित जनजातियाँ",
+    "D": "Religious minorities only / केवल धार्मिक अल्पसंख्यक"
    },
    "answer": "C",
    "explanation": "Article 46 concerns the weaker sections, particularly SCs and STs."
@@ -151,10 +151,10 @@
    "en": "The power of Parliament to amend the Constitution by way of addition, variation or repeal is laid down in:",
    "hi": "जोड़, परिवर्तन या निरसन द्वारा संविधान में संशोधन करने की संसद की शक्ति किस अनुच्छेद में निहित है?",
    "options": {
-    "A": "Article 368",
-    "B": "Article 370",
-    "C": "Article 356",
-    "D": "Article 32"
+    "A": "Article 368 / अनुच्छेद 368",
+    "B": "Article 370 / अनुच्छेद 370",
+    "C": "Article 356 / अनुच्छेद 356",
+    "D": "Article 32 / अनुच्छेद 32"
    },
    "answer": "A",
    "explanation": "Article 368 provides the procedure for constitutional amendment."
@@ -165,10 +165,10 @@
    "en": "The original jurisdiction of the Supreme Court, covering disputes between the Union and States, is conferred by:",
    "hi": "संघ और राज्यों के बीच विवादों से जुड़ा सर्वोच्च न्यायालय का मूल क्षेत्राधिकार किस अनुच्छेद से प्राप्त होता है?",
    "options": {
-    "A": "Article 32",
-    "B": "Article 131",
-    "C": "Article 143",
-    "D": "Article 226"
+    "A": "Article 32 / अनुच्छेद 32",
+    "B": "Article 131 / अनुच्छेद 131",
+    "C": "Article 143 / अनुच्छेद 143",
+    "D": "Article 226 / अनुच्छेद 226"
    },
    "answer": "B",
    "explanation": "Article 131 confers original jurisdiction for Union–State disputes."
@@ -179,10 +179,10 @@
    "en": "Operation Blackboard, launched in 1987–88, aimed at:",
    "hi": "1987–88 में शुरू की गई 'ऑपरेशन ब्लैकबोर्ड' का लक्ष्य था:",
    "options": {
-    "A": "Midday meals in all districts",
-    "B": "Computer literacy in schools",
-    "C": "Free secondary education for all",
-    "D": "Providing minimum essential facilities to primary schools"
+    "A": "Midday meals in all districts / सभी जिलों में मध्याह्न भोजन",
+    "B": "Computer literacy in schools / विद्यालयों में कंप्यूटर साक्षरता",
+    "C": "Free secondary education for all / सभी के लिए निःशुल्क माध्यमिक शिक्षा",
+    "D": "Providing minimum essential facilities to primary schools / प्राथमिक विद्यालयों को न्यूनतम आवश्यक सुविधाएँ उपलब्ध कराना"
    },
    "answer": "D",
    "explanation": "It aimed at providing minimum essential facilities — rooms, teachers, teaching aids — to every primary school."
@@ -193,10 +193,10 @@
    "en": "Under India's flexible inflation-targeting framework, the RBI is required to target CPI (combined) inflation at:",
    "hi": "भारत की लचीली मुद्रास्फीति-लक्ष्यीकरण व्यवस्था में RBI को CPI (संयुक्त) मुद्रास्फीति का लक्ष्य रखना है:",
    "options": {
-    "A": "4% with a band of ±2%",
-    "B": "6% with a band of ±2%",
-    "C": "2% with a band of ±1%",
-    "D": "5% flat"
+    "A": "4% with a band of ±2% / 4% जिसमें ±2% की मार्जिन",
+    "B": "6% with a band of ±2% / 6% जिसमें ±2% की मार्जिन",
+    "C": "2% with a band of ±1% / 2% जिसमें ±1% की मार्जिन",
+    "D": "5% flat / समतल 5%"
    },
    "answer": "A",
    "explanation": "Target: 4% with a tolerance band of ±2%."
@@ -207,10 +207,10 @@
    "en": "Which of the following is an example of a direct tax in India?",
    "hi": "निम्न में से कौन सा भारत में प्रत्यक्ष कर का उदाहरण है?",
    "options": {
-    "A": "GST",
-    "B": "Excise duty",
-    "C": "Corporation tax",
-    "D": "Customs duty"
+    "A": "GST / जीएसटी",
+    "B": "Excise duty / उत्पाद शुल्क",
+    "C": "Corporation tax / निगम कर",
+    "D": "Customs duty / सीमा शुल्क"
    },
    "answer": "C",
    "explanation": "Corporation tax is levied directly on company income; GST, customs and excise are indirect."
@@ -221,10 +221,10 @@
    "en": "The primary deficit of the government is obtained by subtracting which component from the fiscal deficit?",
    "hi": "सरकार का प्राथमिक घाटा राजकोषीय घाटे में से किस घटक को घटाकर प्राप्त होता है?",
    "options": {
-    "A": "Interest payments",
-    "B": "Capital expenditure",
-    "C": "Tax revenue",
-    "D": "Revenue deficit"
+    "A": "Interest payments / ब्याज भुगतान",
+    "B": "Capital expenditure / पूंजीगत व्यय",
+    "C": "Tax revenue / कर राजस्व",
+    "D": "Revenue deficit / राजस्व घाटा"
    },
    "answer": "A",
    "explanation": "Primary deficit = fiscal deficit − interest payments."
@@ -235,10 +235,10 @@
    "en": "The difference between 'devaluation' and 'depreciation' of a currency is that depreciation refers to:",
    "hi": "'मूल्यह्रास' (devaluation) और 'अवमूल्यन' (depreciation) में अंतर यह है कि depreciation का अर्थ है:",
    "options": {
-    "A": "A rise in value under any regime",
-    "B": "A fall in value under a floating, market-determined exchange rate",
-    "C": "A change caused only by inflation",
-    "D": "A deliberate official reduction under a fixed rate"
+    "A": "A rise in value under any regime / किसी भी व्यवस्था में मूल्य में वृद्धि",
+    "B": "A fall in value under a floating, market-determined exchange rate / तैरती, बाज़ार-निर्धारित विनिमय दर में मूल्य का पतन",
+    "C": "A change caused only by inflation / केवल मुद्रास्फीति से उत्पन्न परिवर्तन",
+    "D": "A deliberate official reduction under a fixed rate / स्थिर दर व्यवस्था में जानबूझकर की गई आधिकारिक कमी"
    },
    "answer": "B",
    "explanation": "Depreciation is a fall in value under a market-determined (floating) exchange-rate regime."
@@ -249,10 +249,10 @@
    "en": "The Tendulkar Committee, appointed by the Planning Commission, is associated with the estimation of:",
    "hi": "योजना आयोग द्वारा नियुक्त तेंदुलकर समिति का संबंध किसके आकलन से है?",
    "options": {
-    "A": "Agricultural subsidies",
-    "B": "The poverty line in India",
-    "C": "Non-performing assets",
-    "D": "Foreign direct investment caps"
+    "A": "Agricultural subsidies / कृषि सब्सिडी",
+    "B": "The poverty line in India / भारत में गरीबी रेखा",
+    "C": "Non-performing assets / नॉन-परफ़ॉर्मिंग एसेट्स (NPA)",
+    "D": "Foreign direct investment caps / प्रत्यक्ष विदेशी निवेश की सीमाएँ"
    },
    "answer": "B",
    "explanation": "The Suresh Tendulkar Committee (2005) revised the methodology for estimating poverty."
@@ -263,10 +263,10 @@
    "en": "The longest river of peninsular India, also called the 'Dakshin Ganga', is:",
    "hi": "प्रायद्वीपीय भारत की सबसे लंबी नदी, जिसे 'दक्षिण गंगा' भी कहा जाता है:",
    "options": {
-    "A": "Narmada",
-    "B": "Krishna",
-    "C": "Kaveri",
-    "D": "Godavari"
+    "A": "Narmada / नर्मदा",
+    "B": "Krishna / कृष्णा",
+    "C": "Kaveri / कावेरी",
+    "D": "Godavari / गोदावरी"
    },
    "answer": "D",
    "explanation": "The Godavari (~1465 km) is the longest peninsular river."
@@ -277,10 +277,10 @@
    "en": "Duncan Passage in the Andaman and Nicobar Islands separates:",
    "hi": "अंडमान-निकोबार में डंकन जलसंधि किन्हें अलग करती है?",
    "options": {
-    "A": "South Andaman and Barren Island",
-    "B": "Little Andaman and Car Nicobar",
-    "C": "Great Andaman and Little Andaman",
-    "D": "North Andaman and Middle Andaman"
+    "A": "South Andaman and Barren Island / दक्षिणी अंडमान तथा बैरेन द्वीप",
+    "B": "Little Andaman and Car Nicobar / लिटिल अंडमान तथा कार निकोबार",
+    "C": "Great Andaman and Little Andaman / ग्रेट अंडमान तथा लिटिल अंडमान",
+    "D": "North Andaman and Middle Andaman / उत्तरी अंडमान तथा मध्य अंडमान"
    },
    "answer": "C",
    "explanation": "Duncan Passage lies between Great Andaman and Little Andaman."
@@ -291,10 +291,10 @@
    "en": "Nathu La, a major Himalayan pass on the old Silk Route connecting India with Tibet, is located in:",
    "hi": "भारत को तिब्बत से जोड़ने वाला प्राचीन रेशम मार्ग का प्रमुख हिमालयी दर्रा नाथू ला कहाँ स्थित है?",
    "options": {
-    "A": "Sikkim",
-    "B": "Ladakh",
-    "C": "Arunachal Pradesh",
-    "D": "Himachal Pradesh"
+    "A": "Sikkim / सिक्किम",
+    "B": "Ladakh / लद्दाख",
+    "C": "Arunachal Pradesh / अरुणाचल प्रदेश",
+    "D": "Himachal Pradesh / हिमाचल प्रदेश"
    },
    "answer": "A",
    "explanation": "Nathu La is in Sikkim."
@@ -305,10 +305,10 @@
    "en": "Barren Island, the only confirmed active volcano of India, lies in:",
    "hi": "भारत का एकमात्र सक्रिय ज्वालामुखी 'बैरेन द्वीप' कहाँ स्थित है?",
    "options": {
-    "A": "Lakshadweep",
-    "B": "The Bay of Bengal, off Odisha",
-    "C": "The Andaman Sea",
-    "D": "The Arabian Sea"
+    "A": "Lakshadweep / लक्षद्वीप",
+    "B": "The Bay of Bengal, off Odisha / बंगाल की खाड़ी, ओडिशा के तट पर",
+    "C": "The Andaman Sea / अंडमान सागर",
+    "D": "The Arabian Sea / अरब सागर"
    },
    "answer": "C",
    "explanation": "It lies in the Andaman Sea, east of Great Andaman."
@@ -319,10 +319,10 @@
    "en": "As per India State of Forest Report assessments, the state with the largest area under forest cover is:",
    "hi": "वन आवरण क्षेत्र के अनुसार सबसे अधिक वन क्षेत्र वाला राज्य कौन सा है?",
    "options": {
-    "A": "Chhattisgarh",
-    "B": "Arunachal Pradesh",
-    "C": "Madhya Pradesh",
-    "D": "Maharashtra"
+    "A": "Chhattisgarh / छत्तीसगढ़",
+    "B": "Arunachal Pradesh / अरुणाचल प्रदेश",
+    "C": "Madhya Pradesh / मध्य प्रदेश",
+    "D": "Maharashtra / महाराष्ट्र"
    },
    "answer": "C",
    "explanation": "Madhya Pradesh has the largest forest cover by area."
@@ -333,10 +333,10 @@
    "en": "The state bird of Uttar Pradesh, a tall wetland crane, is:",
    "hi": "उत्तर प्रदेश का राज्य पक्षी, एक लंबी आर्द्रभूमि-क्रेन, कौन सा है?",
    "options": {
-    "A": "Indian peafowl",
-    "B": "Sarus crane",
-    "C": "Painted stork",
-    "D": "Great Indian bustard"
+    "A": "Indian peafowl / भारतीय मोर",
+    "B": "Sarus crane / सारस क्रेन",
+    "C": "Painted stork / पेंटेड स्टॉर्क",
+    "D": "Great Indian bustard / महाभारतिय गोड़ावन (बस्टर्ड)"
    },
    "answer": "B",
    "explanation": "The Sarus crane is the state bird of UP."
@@ -347,10 +347,10 @@
    "en": "Atmospheric pressure is measured with which instrument?",
    "hi": "वायुमंडलीय दाब किस यंत्र से मापा जाता है?",
    "options": {
-    "A": "Seismograph",
-    "B": "Barometer",
-    "C": "Hygrometer",
-    "D": "Anemometer"
+    "A": "Seismograph / सीस्मोग्राफ़",
+    "B": "Barometer / बैरोमीटर",
+    "C": "Hygrometer / हाइग्रोमीटर",
+    "D": "Anemometer / एनीमोमीटर"
    },
    "answer": "B",
    "explanation": "A barometer measures atmospheric pressure."
@@ -361,10 +361,10 @@
    "en": "Antibodies in the human immune system are produced primarily by which cells?",
    "hi": "मानव प्रतिरक्षा तंत्र में एंटीबॉडी मुख्यतः किन कोशिकाओं द्वारा बनाई जाती हैं?",
    "options": {
-    "A": "Red blood cells",
-    "B": "Neutrophils",
-    "C": "B-lymphocytes",
-    "D": "Platelets"
+    "A": "Red blood cells / लाल रक्त कोशिकाएँ",
+    "B": "Neutrophils / न्यूट्रोफ़िल",
+    "C": "B-lymphocytes / B-लसीकाणु",
+    "D": "Platelets / प्लेटलेट"
    },
    "answer": "C",
    "explanation": "B-lymphocytes (plasma cells) produce antibodies."
@@ -375,10 +375,10 @@
    "en": "The Chandrayaan-1 mission (2008) is celebrated scientifically chiefly for:",
    "hi": "चंद्रयान-1 मिशन (2008) वैज्ञानिक रूप से मुख्यतः किसके लिए प्रसिद्ध है?",
    "options": {
-    "A": "Returning lunar soil samples",
-    "B": "Mapping Mars's moons",
-    "C": "Soft-landing a rover on the far side",
-    "D": "Detecting evidence of water molecules on the Moon"
+    "A": "Returning lunar soil samples / चंद्र मिट्टी के नमूने वापस लाना",
+    "B": "Mapping Mars's moons / मंगल के उपग्रहों का मानचित्रण",
+    "C": "Soft-landing a rover on the far side / दूरस्थ पृष्ठ पर रोवर की सॉफ्ट-लैंडिंग",
+    "D": "Detecting evidence of water molecules on the Moon / चंद्रमा पर जल अणुओं के प्रमाण का पता लगाना"
    },
    "answer": "D",
    "explanation": "Its Moon Impact Probe/M3 detected water molecules on the lunar surface."
@@ -389,10 +389,10 @@
    "en": "The Richter scale is used to measure:",
    "hi": "रिक्टर स्केल किसे मापने के लिए प्रयुक्त होता है?",
    "options": {
-    "A": "The magnitude of earthquakes",
-    "B": "Wind speed",
-    "C": "Ocean depth",
-    "D": "Sound intensity"
+    "A": "The magnitude of earthquakes / भूकंप का परिमाण",
+    "B": "Wind speed / पवन की गति",
+    "C": "Ocean depth / महासागर की गहराई",
+    "D": "Sound intensity / ध्वनि की तीव्रता"
    },
    "answer": "A",
    "explanation": "It measures the magnitude of earthquakes."
@@ -403,10 +403,10 @@
    "en": "In digital banking and two-factor authentication, 'OTP' stands for:",
    "hi": "डिजिटल बैंकिंग तथा दो-कारक प्रमाणीकरण में 'OTP' का अर्थ है:",
    "options": {
-    "A": "Official Token Password",
-    "B": "Open Transfer Process",
-    "C": "One-Time Password",
-    "D": "Online Transaction Protocol"
+    "A": "Official Token Password / ऑफ़िशियल टोकन पासवर्ड",
+    "B": "Open Transfer Process / ओपन ट्रांसफ़र प्रोसेस",
+    "C": "One-Time Password / वन-टाइम पासवर्ड",
+    "D": "Online Transaction Protocol / ऑनलाइन ट्रांज़ैक्शन प्रोटोकॉल"
    },
    "answer": "C",
    "explanation": "OTP = One-Time Password."
@@ -417,10 +417,10 @@
    "en": "In the context of email and messaging, 'spam' refers to:",
    "hi": "ईमेल तथा मैसेजिंग के संदर्भ में 'स्पैम' का अर्थ है:",
    "options": {
-    "A": "Messages sorted into folders",
-    "B": "Drafts saved for later",
-    "C": "Encrypted private messages",
-    "D": "Unsolicited bulk messages sent indiscriminately"
+    "A": "Messages sorted into folders / फ़ोल्डरों में क्रमबद्ध संदेश",
+    "B": "Drafts saved for later / बाद के लिए सहेजे गए ड्राफ्ट",
+    "C": "Encrypted private messages / एन्क्रिप्टेड निजी संदेश",
+    "D": "Unsolicited bulk messages sent indiscriminately / बिना माँगे अंधाधुंध भेजे गए बड़े पैमाने पर संदेश"
    },
    "answer": "D",
    "explanation": "Spam is unsolicited bulk messages, often commercial or malicious."
@@ -572,8 +572,8 @@
    "hi": "t के किन मानों के लिए रेखाएँ tx + 3y = 6 तथा x + ty = 2 समान्तर हैं (कोई हल नहीं)?",
    "options": {
     "A": "t = ±√3",
-    "B": "t = 3 only",
-    "C": "t = √3 only",
+    "B": "t = 3 only / केवल t = 3",
+    "C": "t = √3 only / केवल t = √3",
     "D": "t = ±3"
    },
    "answer": "A",
@@ -613,10 +613,10 @@
    "en": "For which value of k do the three numbers k − 1, k + 2 and 2k + 4 form a geometric progression?",
    "hi": "k के किस मान के लिए तीन संख्याएँ k − 1, k + 2 तथा 2k + 4 गुणोत्तर श्रेणी में हैं?",
    "options": {
-    "A": "k = 4 or −2",
-    "B": "k = 4 only",
-    "C": "k = −2 only",
-    "D": "No real k"
+    "A": "k = 4 or −2 / k = 4 या −2",
+    "B": "k = 4 only / केवल k = 4",
+    "C": "k = −2 only / केवल k = −2",
+    "D": "No real k / कोई वास्तविक k नहीं"
    },
    "answer": "B",
    "explanation": "(k+2)² = (k−1)(2k+4) ⇒ k = 4 or −2; k = −2 gives (−3, 0, 0), not a GP ⇒ k = 4."
@@ -851,10 +851,10 @@
    "en": "On ℤ, define a R b iff |a − b| ≤ 1. Which statement correctly classifies the relation R?",
    "hi": "ℤ पर संबंध a R b यदि और केवल यदि |a − b| ≤ 1 है। यह संबंध है:",
    "options": {
-    "A": "An equivalence relation",
-    "B": "Reflexive only",
-    "C": "Transitive but not symmetric",
-    "D": "Reflexive and symmetric but not transitive"
+    "A": "An equivalence relation / तुल्यता संबंध",
+    "B": "Reflexive only / केवल स्वतुल्य",
+    "C": "Transitive but not symmetric / संक्रामक परंतु सममित नहीं",
+    "D": "Reflexive and symmetric but not transitive / स्वतुल्य और सममित परंतु संक्रामक नहीं"
    },
    "answer": "D",
    "explanation": "Reflexive and symmetric; not transitive (0R1, 1R2 but not 0R2)."
@@ -1020,7 +1020,7 @@
    "hi": "अन्तराल [−1, 1] पर f(x) = x³ − x हेतु रोले प्रमेय द्वारा सुनिश्चित c के मानों का समुच्चय ज्ञात कीजिए।",
    "options": {
     "A": "{1/√3}",
-    "B": "Rolle's theorem does not apply",
+    "B": "Rolle's theorem does not apply / रोले प्रमेय लागू नहीं होता",
     "C": "{0}",
     "D": "{−1/√3, 1/√3}"
    },
@@ -1033,10 +1033,10 @@
    "en": "Every real-valued function continuous on the closed interval [0, 1] is necessarily:",
    "hi": "बंद अन्तराल [0, 1] पर प्रत्येक सतत वास्तविक-मान फलन अनिवार्यतः है:",
    "options": {
-    "A": "Bounded and attains both its maximum and minimum",
-    "B": "Monotone on [0, 1]",
-    "C": "Differentiable on (0, 1)",
-    "D": "Constant on some subinterval"
+    "A": "Bounded and attains both its maximum and minimum / परिबद्ध तथा अपना उच्चिष्ठ और निम्निष्ठ दोनों प्राप्त करता है",
+    "B": "Monotone on [0, 1] / [0, 1] पर एकदिष्ट",
+    "C": "Differentiable on (0, 1) / (0, 1) पर अवकलनीय",
+    "D": "Constant on some subinterval / किसी उप-अंतराल पर अचर"
    },
    "answer": "A",
    "explanation": "Extreme value theorem: bounded and attains its maximum and minimum."
@@ -1047,7 +1047,7 @@
    "en": "Find the supremum of the set {1 − 1/n² : n ∈ ℕ}.",
    "hi": "समुच्चय {1 − 1/n² : n ∈ ℕ} का उपरी बंध (supremum) ज्ञात कीजिए।",
    "options": {
-    "A": "The set has no supremum",
+    "A": "The set has no supremum / समुच्चय का कोई उपरी बंध नहीं",
     "B": "1/2",
     "C": "1",
     "D": "0"
@@ -1428,7 +1428,7 @@
     "A": "c > 0",
     "B": "c < 0",
     "C": "c ≥ 0",
-    "D": "Any real c"
+    "D": "Any real c / कोई भी वास्तविक c"
    },
    "answer": "A",
    "explanation": "f′ = 3x² − 3c needs two real roots ⇒ c > 0."
@@ -1495,10 +1495,10 @@
    "en": "Determine the order and degree of x·(d³y/dx³) + (dy/dx)⁴ + y⁵ = 0.",
    "hi": "अवकल समीकरण x·(d³y/dx³) + (dy/dx)⁴ + y⁵ = 0 की कोटि तथा घात ज्ञात कीजिए।",
    "options": {
-    "A": "Order 1, degree 5",
-    "B": "Order 3, degree 1",
-    "C": "Order 4, degree 1",
-    "D": "Order 3, degree 4"
+    "A": "Order 1, degree 5 / कोटि 1, घात 5",
+    "B": "Order 3, degree 1 / कोटि 3, घात 1",
+    "C": "Order 4, degree 1 / कोटि 4, घात 1",
+    "D": "Order 3, degree 4 / कोटि 3, घात 4"
    },
    "answer": "B",
    "explanation": "Highest derivative y‴ appears to power 1 ⇒ order 3, degree 1."
@@ -1510,7 +1510,7 @@
    "hi": "y(0) = e के साथ dy/dx = y ln y का हल y = exp(eˣ) है। यह 0 को सम्मिलित करने वाले किस अधिकतम अंतराल पर विद्यमान है?",
    "options": {
     "A": "(0, 1)",
-    "B": "All of ℝ",
+    "B": "All of ℝ / सम्पूर्ण ℝ",
     "C": "(−∞, 1)",
     "D": "(0, ∞)"
    },
@@ -1524,7 +1524,7 @@
    "hi": "y(0) = 1 के साथ dy/dx = 2xy² का हल 0 को सम्मिलित करने वाले बड़े-से-बड़े अंतराल पर विद्यमान है। वह ज्ञात कीजिए।",
    "options": {
     "A": "(−∞, 1)",
-    "B": "All of ℝ",
+    "B": "All of ℝ / सम्पूर्ण ℝ",
     "C": "(0, 1)",
     "D": "(−1, 1)"
    },
@@ -1635,10 +1635,10 @@
    "en": "Two like parallel forces of 6 N and 4 N act at points 10 cm apart on a rod. Locate the point where their resultant acts.",
    "hi": "6 N तथा 4 N के दो सजातीय समान्तर बल छड़ पर 10 सेमी की दूरी पर कार्यरत हैं। उनके परिणामी की क्रिया-रेखा का स्थान ज्ञात कीजिए।",
    "options": {
-    "A": "10 N at the midpoint",
-    "B": "10 N at 6 cm from the 6 N force",
-    "C": "10 N at 4 cm from the 6 N force",
-    "D": "2 N at 4 cm from the 6 N force"
+    "A": "10 N at the midpoint / 10 N मध्य बिंदु पर",
+    "B": "10 N at 6 cm from the 6 N force / 10 N, 6 N वाले बल से 6 सेमी दूर",
+    "C": "10 N at 4 cm from the 6 N force / 10 N, 6 N वाले बल से 4 सेमी दूर",
+    "D": "2 N at 4 cm from the 6 N force / 2 N, 6 N वाले बल से 4 सेमी दूर"
    },
    "answer": "C",
    "explanation": "R = 10 N; x from the 6 N force = 4·10/10 = 4 cm."

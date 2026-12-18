@@ -11,44 +11,44 @@
   {
    "id": 1,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "The 'Maha Kumbh' held at Prayagraj in January–February 2025 is called 'Maha' because, according to the traditional cycle, it occurs once every:",
-   "hi": "प्रयागराज में जनवरी–फरवरी 2025 में आयोजित 'महा कुंभ' पारम्परिक चक्र के अनुसार 'महा' इसलिए कहलाता है क्योंकि यह एक बार प्रत्येक:",
+   "en": "At the 2026 Asian Games in Aichi–Nagoya, host nation Japan finished in which position on the medal table?",
+   "hi": "ऐची-नागोया में हुए 2026 एशियाई खेलों में मेज़बान देश जापान पदक तालिका में किस स्थान पर रहा?",
    "options": {
-    "A": "60 years",
-    "B": "6 years",
-    "C": "12 years",
-    "D": "144 years"
+    "A": "First / प्रथम",
+    "B": "Third / तृतीय",
+    "C": "Fourth / चतुर्थ",
+    "D": "Second / द्वितीय"
    },
    "answer": "D",
-   "explanation": "A Maha Kumbh follows 12 Purna Kumbh cycles = 144 years."
+   "explanation": "Japan finished second behind China on home soil."
   },
   {
    "id": 2,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "At the 45th Chess Olympiad (Budapest, September 2024), India's teams achieved which unprecedented result?",
-   "hi": "45वें शतरंज ओलंपियाड (बुडापेस्ट, सितंबर 2024) में भारत की टीमों ने कौन सा अभूतपूर्व परिणाम हासिल किया?",
+   "en": "At the 2026 Asian Para Games in Japan, which country finished second behind China on the medal table?",
+   "hi": "जापान में हुए 2026 एशियाई पैरा खेलों में चीन के बाद पदक तालिका में कौन-सा देश दूसरे स्थान पर रहा?",
    "options": {
-    "A": "Silver medals in both sections",
-    "B": "Gold medals in both the Open and Women's sections",
-    "C": "Gold medal in the Open section only",
-    "D": "Gold in Women's section, bronze in Open"
+    "A": "South Korea / दक्षिण कोरिया",
+    "B": "Japan / जापान",
+    "C": "Uzbekistan / उज़बेकिस्तान",
+    "D": "Iran / ईरान"
    },
    "answer": "B",
-   "explanation": "India won gold medals in BOTH the Open and the Women's sections — a first for any Indian team."
+   "explanation": "Host nation Japan finished runner-up to China at the Aichi–Nagoya Asian Para Games."
   },
   {
    "id": 3,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "In April 2025, 14-year-old Vaibhav Suryavanshi became the youngest centurion in men's T20 cricket while playing in the IPL for:",
-   "hi": "अप्रैल 2025 में, 14 वर्षीय वैभव सूर्यवंशी पुरुष T20 क्रिकेट में शतक बनाने वाले सबसे युवा खिलाड़ी बने; वे IPL में किस टीम के लिए खेल रहे थे?",
+   "en": "The G20 Leaders' Summit of 2026 was hosted by which member country?",
+   "hi": "2026 की G20 नेताओं की बैठक (सम्मिट) की मेज़बानी किस सदस्य देश ने की?",
    "options": {
-    "A": "Delhi Capitals",
-    "B": "Mumbai Indians",
-    "C": "Rajasthan Royals",
-    "D": "Chennai Super Kings"
+    "A": "Brazil / ब्राज़ील",
+    "B": "South Africa / दक्षिण अफ्रीका",
+    "C": "The United States / संयुक्त राज्य अमेरिका",
+    "D": "India / भारत"
    },
    "answer": "C",
-   "explanation": "He scored a 35-ball century for Rajasthan Royals against Gujarat Titans in April 2025."
+   "explanation": "The United States held the 2026 G20 presidency (after South Africa's 2025 summit)."
   },
   {
    "id": 4,
@@ -56,10 +56,10 @@
    "en": "The Uttaramerur inscriptions of the Chola period are significant in administrative history mainly because they describe:",
    "hi": "चोलकालीन उत्तरमेरूर शिलालेख प्रशासनिक इतिहास में मुख्यतः इसलिए महत्वपूर्ण हैं क्योंकि वे वर्णन करते हैं:",
    "options": {
-    "A": "Rules for temple construction",
-    "B": "Land-revenue rates fixed by the king",
-    "C": "Routes of overseas naval expeditions",
-    "D": "A system of choosing village committee members by lot"
+    "A": "Rules for temple construction / मंदिर निर्माण के नियम",
+    "B": "Land-revenue rates fixed by the king / राजा द्वारा निर्धारित भूमि-राजस्व दरें",
+    "C": "Routes of overseas naval expeditions / समुद्र पार नौसैनिक अभियानों के मार्ग",
+    "D": "A system of choosing village committee members by lot / ग्राम समिति सदस्यों को चिट्ठी (lot) द्वारा चुनने की प्रणाली"
    },
    "answer": "D",
    "explanation": "They record the 'kudavolai' system — selection of village committee members by drawing lots."
@@ -70,10 +70,10 @@
    "en": "Dholavira, the Harappan site inscribed on the UNESCO World Heritage List in 2021, is distinguished from other Harappan cities by:",
    "hi": "दौलावीरा — जो 2021 में यूनेस्को विश्व धरोहर सूची में सम्मिलित हरप्पा स्थल है — अन्य हरप्पा नगरों से किस कारण विशिष्ट है?",
    "options": {
-    "A": "Its division into three parts and its sophisticated water reservoirs",
-    "B": "Having the largest granary of the Indus civilisation",
-    "C": "Being the first site where iron tools were found",
-    "D": "Being the only walled Harappan site"
+    "A": "Its division into three parts and its sophisticated water reservoirs / इसका तीन भागों में विभाजन तथा इसके परिष्कृत जलाशय",
+    "B": "Having the largest granary of the Indus civilisation / सिंधु सभ्यता का सबसे बड़ा अन्न भंडार होना",
+    "C": "Being the first site where iron tools were found / लौह औज़ार मिलने वाला पहला स्थल होना",
+    "D": "Being the only walled Harappan site / इकलौती प्राचीरयुक्त हड़प्पा स्थल होना"
    },
    "answer": "A",
    "explanation": "Dholavira had a unique three-part city division (citadel, middle town, lower town) and elaborate water reservoirs."
@@ -84,10 +84,10 @@
    "en": "Ashoka's Rock Edict XIII records his remorse and change of heart after which event?",
    "hi": "अशोक के शिलालेख XIII में किस घटना के बाद उनका पश्चाताप एवम् मनःपरिवर्तन दर्ज है?",
    "options": {
-    "A": "The death of his father Bindusara",
-    "B": "The Kalinga war",
-    "C": "A Greek embassy to his court",
-    "D": "A famine in Magadha"
+    "A": "The death of his father Bindusara / उसके पिता बिंदुसार की मृत्यु",
+    "B": "The Kalinga war / कलिंग युद्ध",
+    "C": "A Greek embassy to his court / उसके दरबार में एक यूनानी दूतावास",
+    "D": "A famine in Magadha / मगध में अकाल"
    },
    "answer": "B",
    "explanation": "Rock Edict XIII describes the suffering caused by the Kalinga war and Ashoka's turn to Dhamma."
@@ -98,10 +98,10 @@
    "en": "Who was the only Indian to serve as Governor-General of India?",
    "hi": "भारत का गवर्नर-जनरल बनने वाला एकमात्र भारतीय कौन था?",
    "options": {
-    "A": "Dr. Rajendra Prasad",
-    "B": "C. Rajagopalachari",
-    "C": "Lord Mountbatten",
-    "D": "Dr. S. Radhakrishnan"
+    "A": "Dr. Rajendra Prasad / डॉ. राजेन्द्र प्रसाद",
+    "B": "C. Rajagopalachari / सी. राजगोपालाचारी",
+    "C": "Lord Mountbatten / लॉर्ड माउंटबेटन",
+    "D": "Dr. S. Radhakrishnan / डॉ. एस. राधाकृष्णन"
    },
    "answer": "B",
    "explanation": "C. Rajagopalachari succeeded Mountbatten as Governor-General (1948–1950)."
@@ -112,10 +112,10 @@
    "en": "The Hunter Commission appointed in 1882 under Lord Ripon was constituted to review which field?",
    "hi": "लॉर्ड रिपन के समय 1882 में नियुक्त हंटर आयोग किस क्षेत्र की समीक्षा हेतु बनाया गया था?",
    "options": {
-    "A": "Famine relief policy",
-    "B": "Military reorganisation",
-    "C": "Police administration",
-    "D": "Education"
+    "A": "Famine relief policy / अकाल राहत नीति",
+    "B": "Military reorganisation / सैन्य पुनर्गठन",
+    "C": "Police administration / पुलिस प्रशासन",
+    "D": "Education / शिक्षा"
    },
    "answer": "D",
    "explanation": "The Hunter Commission (1882) reviewed the state of education in India."
@@ -126,10 +126,10 @@
    "en": "In which case did the Supreme Court hold that the Preamble is a part of the Constitution of India?",
    "hi": "सर्वोच्च न्यायालय ने किस वाद में निर्णय दिया कि संविधान की प्रस्तावना संविधान का भाग है?",
    "options": {
-    "A": "Kesavananda Bharati v. State of Kerala (1973)",
-    "B": "Berubari Union case (1960)",
-    "C": "A.K. Gopalan v. State of Madras (1950)",
-    "D": "Golaknath v. State of Punjab (1967)"
+    "A": "Kesavananda Bharati v. State of Kerala (1973) / केशवानंद भारती बनाम केरल राज्य (1973)",
+    "B": "Berubari Union case (1960) / बेरूबारी यूनियन वाद (1960)",
+    "C": "A.K. Gopalan v. State of Madras (1950) / ए.के. गोपालन बनाम मद्रास राज्य (1950)",
+    "D": "Golaknath v. State of Punjab (1967) / गोलकनाथ बनाम पंजाब राज्य (1967)"
    },
    "answer": "A",
    "explanation": "Berubari Union (1960) held the Preamble was NOT part; Kesavananda Bharati (1973) reversed this."
@@ -168,10 +168,10 @@
    "en": "The Tenth Schedule of the Constitution, dealing with disqualification on grounds of defection, was inserted by which amendment?",
    "hi": "दल-बदल के आधार पर अयोग्यता से सम्बन्धित संविधान की दसवीं अनुसूची किस संशोधन द्वारा जोड़ी गई?",
    "options": {
-    "A": "61st Amendment (1989)",
-    "B": "52nd Amendment (1985)",
-    "C": "44th Amendment (1978)",
-    "D": "42nd Amendment (1976)"
+    "A": "61st Amendment (1989) / 61वाँ संशोधन (1989)",
+    "B": "52nd Amendment (1985) / 52वाँ संशोधन (1985)",
+    "C": "44th Amendment (1978) / 44वाँ संशोधन (1978)",
+    "D": "42nd Amendment (1976) / 42वाँ संशोधन (1976)"
    },
    "answer": "B",
    "explanation": "The Anti-Defection Law (Tenth Schedule) was added by the 52nd Amendment, 1985."
@@ -182,10 +182,10 @@
    "en": "Which Schedule of the Indian Constitution lists the recognised official (scheduled) languages?",
    "hi": "भारतीय संविधान की कौन सी अनुसूची मान्यता प्राप्त (अनुसूचित) भाषाओं की सूची देती है?",
    "options": {
-    "A": "Tenth Schedule",
-    "B": "Seventh Schedule",
-    "C": "Eighth Schedule",
-    "D": "Ninth Schedule"
+    "A": "Tenth Schedule / दसवीं अनुसूची",
+    "B": "Seventh Schedule / सप्तम अनुसूची",
+    "C": "Eighth Schedule / अष्टम अनुसूची",
+    "D": "Ninth Schedule / नवम अनुसूची"
    },
    "answer": "C",
    "explanation": "The Eighth Schedule lists the scheduled languages (currently 22)."
@@ -196,10 +196,10 @@
    "en": "National Income at factor cost equals NNP at market prices:",
    "hi": "साधन लागत पर राष्ट्रीय आय बराबर होती है बाज़ार मूल्य पर NNP के:",
    "options": {
-    "A": "Plus net indirect taxes",
-    "B": "Minus net indirect taxes",
-    "C": "Minus net factor income from abroad",
-    "D": "Minus depreciation"
+    "A": "Plus net indirect taxes / जमा निवल अप्रत्यक्ष कर",
+    "B": "Minus net indirect taxes / घटा निवल अप्रत्यक्ष कर",
+    "C": "Minus net factor income from abroad / घटा विदेशों से निवल साधन आय",
+    "D": "Minus depreciation / घटा मूल्यह्रास"
    },
    "answer": "B",
    "explanation": "NI = NNP at market prices − net indirect taxes."
@@ -210,10 +210,10 @@
    "en": "For an economy, Gross National Product minus Gross Domestic Product equals:",
    "hi": "किसी अर्थव्यवस्था के लिए सकल राष्ट्रीय उत्पाद (GNP) घटा सकल घरेलू उत्पाद (GDP) बराबर होता है:",
    "options": {
-    "A": "Depreciation (capital consumption)",
-    "B": "Net exports of goods and services",
-    "C": "Net indirect taxes",
-    "D": "Net factor income from abroad"
+    "A": "Depreciation (capital consumption) / मूल्यह्रास (पूंजी उपभोग)",
+    "B": "Net exports of goods and services / वस्तुओं और सेवाओं का निवल निर्यात",
+    "C": "Net indirect taxes / निवल अप्रत्यक्ष कर",
+    "D": "Net factor income from abroad / विदेशों से निवल साधन आय"
    },
    "answer": "D",
    "explanation": "GNP − GDP = net factor income earned from abroad."
@@ -224,10 +224,10 @@
    "en": "If the Reserve Bank of India wants to reduce the money supply through open market operations, it should:",
    "hi": "यदि भारतीय रिजर्व बैंक खुले बाज़ार की क्रियाओं (OMO) द्वारा मुद्रा आपूर्ति घटाना चाहे तो उसे चाहिए:",
    "options": {
-    "A": "Lower the repo rate",
-    "B": "Lower the cash reserve ratio",
-    "C": "Buy government securities from the market",
-    "D": "Sell government securities in the market"
+    "A": "Lower the repo rate / रेपो दर घटाए",
+    "B": "Lower the cash reserve ratio / नकद आरक्षित अनुपात घटाए",
+    "C": "Buy government securities from the market / बाज़ार से सरकारी प्रतिभूतियाँ खरीदे",
+    "D": "Sell government securities in the market / बाज़ार में सरकारी प्रतिभूतियाँ बेचे"
    },
    "answer": "D",
    "explanation": "Selling government securities withdraws money from the system."
@@ -252,10 +252,10 @@
    "en": "Under the GST Compensation to States Act, states' revenue loss after the July 2017 rollout was originally guaranteed for a period of:",
    "hi": "GST क्षतिपूर्ति (राज्य) अधिनियम के अंतर्गत जुलाई 2017 के कार्यान्वयन के बाद राज्यों के राजस्व हानि की गारंटी मूलतः कितने वर्षों के लिए दी गई थी?",
    "options": {
-    "A": "10 years",
-    "B": "7 years",
-    "C": "5 years",
-    "D": "3 years"
+    "A": "10 years / 10 वर्ष",
+    "B": "7 years / 7 वर्ष",
+    "C": "5 years / 5 वर्ष",
+    "D": "3 years / 3 वर्ष"
    },
    "answer": "C",
    "explanation": "Compensation at 14% growth was guaranteed for five years, up to June 2022."
@@ -266,10 +266,10 @@
    "en": "Which Indian state shares its border with the maximum number of other Indian states?",
    "hi": "भारत का कौन सा राज्य सर्वाधिक अन्य भारतीय राज्यों के साथ सीमा बनाता है?",
    "options": {
-    "A": "Assam",
-    "B": "Maharashtra",
-    "C": "Uttar Pradesh",
-    "D": "Madhya Pradesh"
+    "A": "Assam / असम",
+    "B": "Maharashtra / महाराष्ट्र",
+    "C": "Uttar Pradesh / उत्तर प्रदेश",
+    "D": "Madhya Pradesh / मध्य प्रदेश"
    },
    "answer": "C",
    "explanation": "Uttar Pradesh touches 8 states plus Delhi — more than any other state."
@@ -280,10 +280,10 @@
    "en": "Indian Standard Time (taken from the 82°30′E meridian) is ahead of Greenwich Mean Time by:",
    "hi": "भारतीय मानक समय (82°30′पू० देशांतर से) ग्रीनविच माध्य समय से कितना आगे है?",
    "options": {
-    "A": "5 hours 30 minutes",
-    "B": "4 hours 30 minutes",
-    "C": "6 hours",
-    "D": "5 hours"
+    "A": "5 hours 30 minutes / 5 घंटे 30 मिनट",
+    "B": "4 hours 30 minutes / 4 घंटे 30 मिनट",
+    "C": "6 hours / 6 घंटे",
+    "D": "5 hours / 5 घंटे"
    },
    "answer": "A",
    "explanation": "IST = GMT + 5 hours 30 minutes."
@@ -294,10 +294,10 @@
    "en": "The western coastal plain of India receives heavy rainfall during the south-west monsoon mainly because it:",
    "hi": "भारत का पश्चिमी तटीय मैदान दक्षिण-पश्चिम मानसून में मुख्यतः इसलिए भारी वर्षा प्राप्त करता है क्योंकि यह:",
    "options": {
-    "A": "Is surrounded by warm ocean currents",
-    "B": "Receives retreating monsoon winds from the north-east",
-    "C": "Lies on the windward side of the Western Ghats",
-    "D": "Lies in the rain-shadow of the Eastern Ghats"
+    "A": "Is surrounded by warm ocean currents / गर्म महासागरीय धाराओं से घिरा है",
+    "B": "Receives retreating monsoon winds from the north-east / उत्तर-पूर्व से लौटती मानसूनी हवाएँ प्राप्त करता है",
+    "C": "Lies on the windward side of the Western Ghats / पश्चिमी घाट की पवनाभिमुख तरफ स्थित है",
+    "D": "Lies in the rain-shadow of the Eastern Ghats / पूर्वी घाट की वर्षा-छाया में स्थित है"
    },
    "answer": "C",
    "explanation": "The plain lies on the windward side of the Western Ghats, forcing moist air to rise."
@@ -308,10 +308,10 @@
    "en": "As per Census 2011, which state of India has the highest population density?",
    "hi": "जनगणना 2011 के अनुसार भारत का किस राज्य का जनसंख्या घनत्व सर्वाधिक है?",
    "options": {
-    "A": "West Bengal",
-    "B": "Uttar Pradesh",
-    "C": "Kerala",
-    "D": "Bihar"
+    "A": "West Bengal / पश्चिम बंगाल",
+    "B": "Uttar Pradesh / उत्तर प्रदेश",
+    "C": "Kerala / केरल",
+    "D": "Bihar / बिहार"
    },
    "answer": "D",
    "explanation": "Bihar recorded ~1106 persons/km², the highest among states."
@@ -322,10 +322,10 @@
    "en": "The black (regur) soil of the Deccan plateau, ideal for cotton cultivation, is derived mainly from:",
    "hi": "कपास की खेती हेतु उपयुक्त डेक्कन पठार की काली (रेगुर) मिट्टी मुख्यतः किससे बनी है?",
    "options": {
-    "A": "Granitic and gneissic rocks",
-    "B": "Alluvium deposited by rivers",
-    "C": "Basaltic lava rock (Deccan trap)",
-    "D": "Weathered sandstone"
+    "A": "Granitic and gneissic rocks / ग्रेनाइट तथा नीस शैलें",
+    "B": "Alluvium deposited by rivers / नदियों द्वारा जमाया गया जलोढ़क",
+    "C": "Basaltic lava rock (Deccan trap) / बेसाल्टिक लावा शैल (डेक्कन ट्रैप)",
+    "D": "Weathered sandstone / अपक्षित बलुआ पत्थर"
    },
    "answer": "C",
    "explanation": "Regur soil is formed from the weathering of Deccan trap basaltic lava rock."
@@ -336,10 +336,10 @@
    "en": "The Ten Degree Channel in the Indian Ocean separates:",
    "hi": "भारतीय महासागर में दस डिग्री चैनल किसे किससे अलग करता है?",
    "options": {
-    "A": "India from Sri Lanka",
-    "B": "Minicoy from the rest of Lakshadweep",
-    "C": "The Andaman Islands from the Nicobar Islands",
-    "D": "India from the Maldives"
+    "A": "India from Sri Lanka / भारत से श्रीलंका",
+    "B": "Minicoy from the rest of Lakshadweep / मिनिकॉय को शेष लक्षद्वीप से",
+    "C": "The Andaman Islands from the Nicobar Islands / अंडमान द्वीपसमूह से निकोबार द्वीपसमूह",
+    "D": "India from the Maldives / भारत से मालदीव"
    },
    "answer": "C",
    "explanation": "The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands."
@@ -350,10 +350,10 @@
    "en": "Erythropoietin, the hormone that stimulates the production of red blood cells, is produced mainly in the:",
    "hi": "लाल रक्त कोशिकाओं के उत्पादन को उत्तेजित करने वाला हार्मोन एरिथ्रोपोइटिन मुख्यतः कहाँ बनता है?",
    "options": {
-    "A": "Kidneys",
-    "B": "Bone marrow",
-    "C": "Liver",
-    "D": "Spleen"
+    "A": "Kidneys / वृक्क (किडनी)",
+    "B": "Bone marrow / अस्थि मज्जा",
+    "C": "Liver / यकृत (लिवर)",
+    "D": "Spleen / प्लीहा"
    },
    "answer": "A",
    "explanation": "Erythropoietin is secreted mainly by the kidneys; it acts on bone marrow."
@@ -364,10 +364,10 @@
    "en": "Graves' disease, an autoimmune disorder, causes:",
    "hi": "ग्रेव्स रोग, एक स्व-प्रतिरक्षी विकार, किस कारण उत्पन्न होता है:",
    "options": {
-    "A": "Pernicious anaemia",
-    "B": "Hyperthyroidism (overactive thyroid)",
-    "C": "Hypothyroidism (underactive thyroid)",
-    "D": "Type 1 diabetes mellitus"
+    "A": "Pernicious anaemia / घातक अरक्तता (pernicious anaemia)",
+    "B": "Hyperthyroidism (overactive thyroid) / हाइपरथायरॉइडिज़्म (अत्यधिक सक्रिय थायरॉइड)",
+    "C": "Hypothyroidism (underactive thyroid) / हाइपोथायरॉइडिज़्म (कम सक्रिय थायरॉइड)",
+    "D": "Type 1 diabetes mellitus / टाइप 1 डायबिटीज़ मेलिटस"
    },
    "answer": "B",
    "explanation": "Graves' disease causes hyperthyroidism (excess thyroid hormone)."
@@ -378,10 +378,10 @@
    "en": "The '10 per cent law' in ecology states that:",
    "hi": "पारिस्थितिकी में '10 प्रतिशत नियम' बताता है कि:",
    "options": {
-    "A": "10% of solar energy is fixed by producers",
-    "B": "10% of water absorbed by roots is used in photosynthesis",
-    "C": "About 10% of energy is transferred from one trophic level to the next",
-    "D": "10% of species vanish per decade"
+    "A": "10% of solar energy is fixed by producers / सौर ऊर्जा का 10% उत्पादक द्वारा स्थिर किया जाता है",
+    "B": "10% of water absorbed by roots is used in photosynthesis / जड़ों द्वारा अवशोषित जल का 10% प्रकाश-संश्लेषण में प्रयुक्त होता है",
+    "C": "About 10% of energy is transferred from one trophic level to the next / लगभग 10% ऊर्जा एक पोषी स्तर से अगले में स्थानांतरित होती है",
+    "D": "10% of species vanish per decade / प्रत्येक दशक में 10% प्रजातियाँ विलुप्त होती हैं"
    },
    "answer": "C",
    "explanation": "Only about 10% of the energy at one trophic level passes to the next."
@@ -392,10 +392,10 @@
    "en": "Aditya-L1 is placed in a halo orbit around the Sun–Earth Lagrange point L1 mainly because a spacecraft at L1:",
    "hi": "आदित्य-L1 को सूर्य-पृथ्वी लैग्रांज बिंदु L1 के चारों ओर हेलो कक्षा में इसलिए रखा गया है क्योंकि L1 पर अंतरिक्ष यान:",
    "options": {
-    "A": "Can shield Earth from solar wind",
-    "B": "Gets a continuous, uninterrupted view of the Sun",
-    "C": "Can observe the far side of the Moon",
-    "D": "Experiences zero gravitational force"
+    "A": "Can shield Earth from solar wind / पृथ्वी को सौर पवन से बचा सकता है",
+    "B": "Gets a continuous, uninterrupted view of the Sun / सूर्य का निरंतर, बाधाहीन दृश्य मिलता है",
+    "C": "Can observe the far side of the Moon / चंद्रमा का दूरस्थ पृष्ठ देख सकता है",
+    "D": "Experiences zero gravitational force / शून्य गुरुत्व बल अनुभव करता है"
    },
    "answer": "B",
    "explanation": "L1 offers a continuous, unobstructed view of the Sun for solar observation."
@@ -406,10 +406,10 @@
    "en": "In a web address beginning with https://, the final 's' indicates that:",
    "hi": "https:// से शुरू होने वाले वेब पते में अंतिम अक्षर 's' क्या दर्शाता है?",
    "options": {
-    "A": "The page loads faster",
-    "B": "The site is run by the government",
-    "C": "The connection between browser and server is encrypted",
-    "D": "The site requires a paid subscription"
+    "A": "The page loads faster / पृष्ठ तेज़ी से लोड होता है",
+    "B": "The site is run by the government / साइट सरकार द्वारा चलाई जाती है",
+    "C": "The connection between browser and server is encrypted / ब्राउज़र और सर्वर के बीच कनेक्शन एन्क्रिप्टेड है",
+    "D": "The site requires a paid subscription / साइट के लिए सशुल्क सदस्यता चाहिए"
    },
    "answer": "C",
    "explanation": "HTTPS = HTTP Secure — the connection is encrypted using SSL/TLS."
@@ -420,10 +420,10 @@
    "en": "DigiLocker, a platform under the Digital India programme, allows citizens to:",
    "hi": "डिजिटल इंडिया कार्यक्रम के अंतर्गत मंच 'डिजिलॉकर' नागरिकों को किसकी अनुमति देता है?",
    "options": {
-    "A": "Attend video conferences",
-    "B": "Store and share authentic digital copies of documents and certificates",
-    "C": "Make instant UPI payments",
-    "D": "File income-tax returns directly"
+    "A": "Attend video conferences / वीडियो कॉन्फ्रेंस में भाग लेना",
+    "B": "Store and share authentic digital copies of documents and certificates / दस्तावेज़ों व प्रमाणपत्रों की प्रामाणिक डिजिटल प्रतियाँ सहेजना व साझा करना",
+    "C": "Make instant UPI payments / तुरंत UPI भुगतान करना",
+    "D": "File income-tax returns directly / सीधे आयकर रिटर्न दाखिल करना"
    },
    "answer": "B",
    "explanation": "DigiLocker provides cloud storage and sharing of authentic digital documents/certificates."
@@ -462,10 +462,10 @@
    "en": "A sum of money doubles in 6 years at a certain rate of simple interest. At the same rate compounded annually, the sum doubles in a time lying in which interval?",
    "hi": "एक धनराशि साधारण ब्याज की एक दर पर 6 वर्ष में दोगुनी होती है। वार्षिक चक्रवृद्धि की उसी दर पर वह राशि किस समय-अंतराल में दोगुनी होगी?",
    "options": {
-    "A": "Between 4 and 5 years",
-    "B": "Exactly 6 years",
-    "C": "Between 3 and 4 years",
-    "D": "Between 5 and 6 years"
+    "A": "Between 4 and 5 years / 4 और 5 वर्ष के बीच",
+    "B": "Exactly 6 years / ठीक 6 वर्ष",
+    "C": "Between 3 and 4 years / 3 और 4 वर्ष के बीच",
+    "D": "Between 5 and 6 years / 5 और 6 वर्ष के बीच"
    },
    "answer": "A",
    "explanation": "SI rate = 100/6% ≈ 16.67%. For CI, n = ln 2/ln(7/6) ≈ 4.49 years."
@@ -476,10 +476,10 @@
    "en": "The mean of 50 observations was computed as 36. It was later found that the observation 23 had been misrecorded as 32. How does the corrected mean compare with the computed mean?",
    "hi": "50 प्रेक्षणों का माध्य 36 निकाला गया। बाद में पता चला कि प्रेक्षण 23 को गलती से 32 लिखा गया था। संशोधित माध्य की गणना-कृत माध्य से तुलना कीजिए।",
    "options": {
-    "A": "It is unchanged",
-    "B": "It decreases by 0.18",
-    "C": "It decreases by 0.36",
-    "D": "It increases by 0.18"
+    "A": "It is unchanged / यह अपरिवर्तित रहता है",
+    "B": "It decreases by 0.18 / यह 0.18 घटता है",
+    "C": "It decreases by 0.36 / यह 0.36 घटता है",
+    "D": "It increases by 0.18 / यह 0.18 बढ़ता है"
    },
    "answer": "B",
    "explanation": "Corrected sum = 1800 − 32 + 23 = 1791 ⇒ new mean 35.82 ⇒ decreases by 0.18."
@@ -744,7 +744,7 @@
    "options": {
     "A": "r < 1",
     "B": "[−1, 1]",
-    "C": "r > 1 only",
+    "C": "r > 1 only / केवल r > 1",
     "D": "(−1, 1)"
    },
    "answer": "D",
@@ -841,7 +841,7 @@
    "hi": "पूर्णांकों के समुच्चय ℤ पर संबंध a ~ b यदि और केवल यदि a − b सम हो, दिया है। ~ के कितने तुल्यता वर्ग हैं?",
    "options": {
     "A": "1",
-    "B": "Infinitely many",
+    "B": "Infinitely many / अनंत संख्या में",
     "C": "3",
     "D": "2"
    },
@@ -924,10 +924,10 @@
    "en": "Let φ: ℤ → ℤ₆ be the homomorphism φ(n) = n mod 6. Which statement correctly gives ker φ and the image of φ?",
    "hi": "माना समूह समाकारण φ: ℤ → ℤ₆, φ(n) = n mod 6 है। ker φ तथा φ का प्रतिबिम्ब कौन सा कथन सही बताता है?",
    "options": {
-    "A": "ker φ = {0} and image = ℤ₆",
-    "B": "ker φ = ℤ and image = ℤ₆",
-    "C": "ker φ = 6ℤ and image = ℤ₆",
-    "D": "ker φ = 6ℤ and image = {0, 1, 2}"
+    "A": "ker φ = {0} and image = ℤ₆ / ker φ = {0} तथा प्रतिबिम्ब = ℤ₆",
+    "B": "ker φ = ℤ and image = ℤ₆ / ker φ = ℤ तथा प्रतिबिम्ब = ℤ₆",
+    "C": "ker φ = 6ℤ and image = ℤ₆ / ker φ = 6ℤ तथा प्रतिबिम्ब = ℤ₆",
+    "D": "ker φ = 6ℤ and image = {0, 1, 2} / ker φ = 6ℤ तथा प्रतिबिम्ब = {0, 1, 2}"
    },
    "answer": "C",
    "explanation": "φ(n)=0 ⇔ 6|n ⇒ ker = 6ℤ; φ is onto ⇒ image = ℤ₆."
@@ -952,10 +952,10 @@
    "en": "In ℝ equipped with the discrete metric (d(x, y) = 1 if x ≠ y, 0 if x = y), which subsets of ℝ are open?",
    "hi": "विच्छिन्न दूरी (d(x, y) = 1 यदि x ≠ y, 0 यदि x = y) से युक्त ℝ में ℝ के कौन से उपसमुच्चय खुले हैं?",
    "options": {
-    "A": "Only the bounded subsets",
-    "B": "Every subset of ℝ is open",
-    "C": "Only ∅ and ℝ",
-    "D": "Only the singletons"
+    "A": "Only the bounded subsets / केवल परिबद्ध उपसमुच्चय",
+    "B": "Every subset of ℝ is open / ℝ का प्रत्येक उपसमुच्चय खुला है",
+    "C": "Only ∅ and ℝ / केवल ∅ और ℝ",
+    "D": "Only the singletons / केवल एकल समुच्चय (singletons)"
    },
    "answer": "B",
    "explanation": "Every singleton is open (ball of radius 1/2); unions of opens are open ⇒ all subsets open."
@@ -980,10 +980,10 @@
    "en": "Which statement correctly expresses the Bolzano–Weierstrass theorem for sequences in ℝ?",
    "hi": "ℝ में अनुक्रमों के लिए बोल्ज़ानो–वायरस्ट्रास प्रमेय को कौन सा कथन सही अभिव्यक्त करता है?",
    "options": {
-    "A": "Every bounded sequence converges",
-    "B": "Every monotone sequence converges",
-    "C": "Every convergent sequence is monotone",
-    "D": "Every bounded sequence has a convergent subsequence"
+    "A": "Every bounded sequence converges / प्रत्येक परिबद्ध अनुक्रम अभिसरित होता है",
+    "B": "Every monotone sequence converges / प्रत्येक एकदिष्ट अनुक्रम अभिसरित होता है",
+    "C": "Every convergent sequence is monotone / प्रत्येक अभिसरित अनुक्रम एकदिष्ट होता है",
+    "D": "Every bounded sequence has a convergent subsequence / प्रत्येक परिबद्ध अनुक्रम का एक अभिसरित उप-अनुक्रम होता है"
    },
    "answer": "D",
    "explanation": "Every bounded sequence in ℝ has a convergent subsequence."
@@ -994,10 +994,10 @@
    "en": "Consider xₙ = 1 + 1/2 + 1/4 + … + 1/2ⁿ. Which of the following hold? I. (xₙ) is monotone increasing. II. (xₙ) is bounded. III. (xₙ) is a Cauchy sequence.",
    "hi": "अनुक्रम xₙ = 1 + 1/2 + 1/4 + … + 1/2ⁿ पर विचार कीजिए। कौन से कथन सत्य हैं? I. एकदिष्ट वर्धमान। II. परिबद्ध। III. कोशी अनुक्रम।",
    "options": {
-    "A": "I and II only",
-    "B": "I and III only",
-    "C": "I, II and III",
-    "D": "II and III only"
+    "A": "I and II only / केवल I और II",
+    "B": "I and III only / केवल I और III",
+    "C": "I, II and III / I, II और III",
+    "D": "II and III only / केवल II और III"
    },
    "answer": "C",
    "explanation": "xₙ = 2 − 1/2ⁿ: increasing, bounded ⇒ convergent ⇒ Cauchy; all hold."
@@ -1022,10 +1022,10 @@
    "en": "Classify the discontinuity of f(x) = 1/(x − 2)² (x ≠ 2) at x = 2.",
    "hi": "x = 2 पर फलन f(x) = 1/(x − 2)² (x ≠ 2) की असततता का वर्गीकरण कीजिए।",
    "options": {
-    "A": "An infinite discontinuity (second kind)",
-    "B": "A jump discontinuity",
-    "C": "A point of continuity",
-    "D": "A removable discontinuity"
+    "A": "An infinite discontinuity (second kind) / अनंत असततता (द्वितीय प्रकार)",
+    "B": "A jump discontinuity / छलाँग असततता (jump discontinuity)",
+    "C": "A point of continuity / सततता का बिंदु",
+    "D": "A removable discontinuity / विलोपनीय असततता"
    },
    "answer": "A",
    "explanation": "Both one-sided limits are +∞ ⇒ discontinuity of the second kind (infinite)."
@@ -1037,7 +1037,7 @@
    "hi": "अन्तराल [0, √3] पर फलन f(x) = x³ − 3x हेतु रोले प्रमेय द्वारा सुनिश्चित c का मान ज्ञात कीजिए।",
    "options": {
     "A": "√3/2",
-    "B": "Rolle's theorem does not apply",
+    "B": "Rolle's theorem does not apply / रोले प्रमेय लागू नहीं होता",
     "C": "3/2",
     "D": "1"
    },
@@ -1050,10 +1050,10 @@
    "en": "Which subset of ℝ is simultaneously countable and dense in ℝ?",
    "hi": "ℝ का कौन सा उपसमुच्चय एकसाथ गणनीय और ℝ में सघन है?",
    "options": {
-    "A": "ℝ ∖ ℚ (the irrationals)",
-    "B": "ℚ (the rationals)",
+    "A": "ℝ ∖ ℚ (the irrationals) / ℝ ∖ ℚ (अपरिमेय संख्याएँ)",
+    "B": "ℚ (the rationals) / ℚ (परिमेय संख्याएँ)",
     "C": "{1/n : n ∈ ℕ}",
-    "D": "ℤ (the integers)"
+    "D": "ℤ (the integers) / ℤ (पूर्णांक)"
    },
    "answer": "B",
    "explanation": "ℚ is countable and dense; ℤ is countable but not dense; ℝ∖ℚ is dense but uncountable."
@@ -1107,7 +1107,7 @@
    "hi": "λ के किन मानों के लिए समीकरण sin x = λ के अंतराल [0, π] में ठीक दो हल हैं?",
    "options": {
     "A": "0 ≤ λ < 1",
-    "B": "λ = 1 only",
+    "B": "λ = 1 only / केवल λ = 1",
     "C": "0 < λ < 1",
     "D": "0 ≤ λ ≤ 1"
    },
@@ -1207,7 +1207,7 @@
     "A": "z = (2n+1)π/2, n ∈ ℤ",
     "B": "z = nπ, n ∈ ℤ",
     "C": "z = inπ, n ∈ ℤ",
-    "D": "z = nπ + iy for any y"
+    "D": "z = nπ + iy for any y / z = nπ + iy (कोई भी y)"
    },
    "answer": "B",
    "explanation": "sin z = sin x cosh y + i cos x sinh y = 0 ⇒ y = 0, x = nπ."
@@ -1484,10 +1484,10 @@
    "en": "Determine the order and degree of the differential equation (d²y/dx²)³ + (dy/dx)² − y² = 0.",
    "hi": "अवकल समीकरण (d²y/dx²)³ + (dy/dx)² − y² = 0 की कोटि तथा घात ज्ञात कीजिए।",
    "options": {
-    "A": "Order 2, degree 3",
-    "B": "Order 3, degree 2",
-    "C": "Order 2, degree 6",
-    "D": "Order 2, degree 2"
+    "A": "Order 2, degree 3 / कोटि 2, घात 3",
+    "B": "Order 3, degree 2 / कोटि 3, घात 2",
+    "C": "Order 2, degree 6 / कोटि 2, घात 6",
+    "D": "Order 2, degree 2 / कोटि 2, घात 2"
    },
    "answer": "A",
    "explanation": "Highest derivative y″ at power 3 ⇒ order 2, degree 3."
@@ -1499,7 +1499,7 @@
    "hi": "y(0) = 1 के साथ dy/dx = y² का हल 0 को सम्मिलित करने वाले बड़े-से-बड़े अंतराल पर परिभाषित है। वह अंतराल ज्ञात कीजिए।",
    "options": {
     "A": "(−∞, 1)",
-    "B": "All of ℝ",
+    "B": "All of ℝ / सम्पूर्ण ℝ",
     "C": "(−1, 1)",
     "D": "(−1, ∞)"
    },
@@ -1512,7 +1512,7 @@
    "en": "For x > 0, the solution of dy/dx = −y/x with y(1) = 2 exists on which maximal interval containing 1?",
    "hi": "x > 0 के लिए dy/dx = −y/x तथा y(1) = 2 का हल 1 को सम्मिलित करने वाले अधिकतम अंतराल पर विद्यमान है; वह अंतराल कौन सा है?",
    "options": {
-    "A": "All of ℝ",
+    "A": "All of ℝ / सम्पूर्ण ℝ",
     "B": "(−∞, 0)",
     "C": "(0, 1)",
     "D": "(0, ∞)"
@@ -1610,10 +1610,10 @@
    "en": "Determine where the centre of gravity of a uniform semicircular lamina of radius a lies on its axis of symmetry.",
    "hi": "त्रिज्या a की एकसमान अर्धवृत्ताकार पट्टिका का गुरुत्व केन्द्र उसकी सममित अक्ष पर कहाँ स्थित है, ज्ञात कीजिए।",
    "options": {
-    "A": "At distance 3a/8 from the centre",
-    "B": "At distance 2a/π from the centre",
-    "C": "At distance a/2 from the centre",
-    "D": "At distance 4a/(3π) from the centre"
+    "A": "At distance 3a/8 from the centre / केन्द्र से 3a/8 दूरी पर",
+    "B": "At distance 2a/π from the centre / केन्द्र से 2a/π दूरी पर",
+    "C": "At distance a/2 from the centre / केन्द्र से a/2 दूरी पर",
+    "D": "At distance 4a/(3π) from the centre / केन्द्र से 4a/(3π) दूरी पर"
    },
    "answer": "D",
    "explanation": "CG is at 4a/(3π) from the centre along the bisector."

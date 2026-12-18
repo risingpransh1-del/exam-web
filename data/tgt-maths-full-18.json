@@ -11,44 +11,44 @@
   {
    "id": 1,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "In the ICC Women's ODI World Cup final (Navi Mumbai, 2 November 2025), India won its maiden title by defeating:",
-   "hi": "ICC महिला वनडे विश्व कप के फाइनल (नवी मुंबई, 2 नवंबर 2025) में भारत ने अपना पहला खिताब किसे हराकर जीता?",
+   "en": "In the men's hockey semi-finals at the 2026 Asian Games, India defeated which team to reach the final?",
+   "hi": "2026 एशियाई खेलों में पुरुष हॉकी सेमीफ़ाइनल में भारत ने फ़ाइनल में पहुँचने के लिए किस टीम को हराया?",
    "options": {
-    "A": "Australia",
-    "B": "South Africa",
-    "C": "New Zealand",
-    "D": "England"
+    "A": "Pakistan / पाकिस्तान",
+    "B": "South Korea / दक्षिण कोरिया",
+    "C": "Japan / जापान",
+    "D": "China / चीन"
    },
    "answer": "B",
-   "explanation": "India beat South Africa in the 2025 Women's World Cup final at Navi Mumbai."
+   "explanation": "India beat South Korea in the semi-final before defeating Malaysia 5–1 in the final."
   },
   {
    "id": 2,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "ISRO's 100th launch mission, GSLV-F15 (January 2025) from Sriharikota, carried which satellite?",
-   "hi": "श्रीहरिकोटा से इसरो की 100वीं लॉन्च मिशन GSLV-F15 (जनवरी 2025) कौन सा उपग्रह ले गई?",
+   "en": "The 2034 Asian Games have been awarded to which host city?",
+   "hi": "2034 के एशियाई खेलों की मेज़बानी किस नगर को दी गई है?",
    "options": {
-    "A": "Proba-3",
-    "B": "XPoSat",
-    "C": "NVS-02",
-    "D": "EOS-04"
+    "A": "Doha / दोहा",
+    "B": "Kuwait City / कुवैत सिटी",
+    "C": "Riyadh / रियाद",
+    "D": "Jeddah / जेद्दा"
    },
    "answer": "C",
-   "explanation": "GSLV-F15 carried the NVS-02 navigation satellite of the NavIC series."
+   "explanation": "Riyadh, Saudi Arabia, will host the 2034 Asian Games (Doha hosts 2030)."
   },
   {
    "id": 3,
    "section": "General Knowledge — Current Affairs, Personalities & Sports",
-   "en": "In December 2025, who won his first Formula 1 World Drivers' Championship at the Abu Dhabi Grand Prix, driving for McLaren?",
-   "hi": "दिसंबर 2025 में अबू धाबी ग्रां प्री में मैकलारेन के लिए ड्राइव करते हुए अपना पहला फॉर्मूला-1 विश्व ड्राइवर्स चैम्पियनशिप किसने जीता?",
+   "en": "At the 2026 Asian Para Games in Aichi–Nagoya, India's Sumit Antil retained his gold medal in which event?",
+   "hi": "ऐची-नागोया में 2026 एशियाई पैरा खेलों में भारत के सुमित अंतिल ने किस स्पर्धा में अपना स्वर्ण पदक बरकरार रखा?",
    "options": {
-    "A": "Lewis Hamilton",
-    "B": "Charles Leclerc",
-    "C": "Lando Norris",
-    "D": "Max Verstappen"
+    "A": "Men's high jump (T63) / पुरुष ऊँची कूद (T63)",
+    "B": "Men's 100 m (T44) / पुरुष 100 मीटर (T44)",
+    "C": "Men's javelin throw (F64) / पुरुष भाला फेंक (F64)",
+    "D": "Men's shot put (F55) / पुरुष गोला फेंक (F55)"
    },
    "answer": "C",
-   "explanation": "Lando Norris clinched the 2025 F1 drivers' title at Abu Dhabi for McLaren."
+   "explanation": "Sumit Antil again won the men's javelin throw (F64) gold."
   },
   {
    "id": 4,
@@ -56,10 +56,10 @@
    "en": "The Battle of Plassey (23 June 1757), which laid the foundation of British rule in India, was won by the English under:",
    "hi": "प्लासी का युद्ध (23 जून 1757), जिसने भारत में ब्रिटिश शासन की नींव रखी, अंग्रेज़ों ने किसके नेतृत्व में जीता?",
    "options": {
-    "A": "Robert Clive",
-    "B": "Warren Hastings",
-    "C": "Lord Wellesley",
-    "D": "Lord Cornwallis"
+    "A": "Robert Clive / रॉबर्ट क्लाइव",
+    "B": "Warren Hastings / वॉरेन हेस्टिंग्स",
+    "C": "Lord Wellesley / लॉर्ड वेलेज़ली",
+    "D": "Lord Cornwallis / लॉर्ड कॉर्नवालिस"
    },
    "answer": "A",
    "explanation": "Robert Clive defeated Siraj-ud-Daula at Plassey in 1757."
@@ -70,10 +70,10 @@
    "en": "After the Crown assumed direct rule under the Government of India Act 1858, who became the first Viceroy of India?",
    "hi": "भारत सरकार अधिनियम 1858 के अंतर्गत क्राउन द्वारा प्रत्यक्ष शासन अपनाए जाने के बाद भारत का प्रथम वायसराय कौन बना?",
    "options": {
-    "A": "Lord Dalhousie",
-    "B": "Lord Elgin",
-    "C": "Lord Lawrence",
-    "D": "Lord Canning"
+    "A": "Lord Dalhousie / लॉर्ड डलहौज़ी",
+    "B": "Lord Elgin / लॉर्ड एल्जिन",
+    "C": "Lord Lawrence / लॉर्ड लॉरेंस",
+    "D": "Lord Canning / लॉर्ड कैनिंग"
    },
    "answer": "D",
    "explanation": "Lord Canning, the last Governor-General, became the first Viceroy in 1858."
@@ -84,10 +84,10 @@
    "en": "Macaulay's Minute of 1835 is a landmark in Indian history because it recommended:",
    "hi": "1835 का मैकाले का मिनिट भारतीय इतिहास में एक मील का पत्थर है क्योंकि इसने सिफारिश की:",
    "options": {
-    "A": "Abolition of the caste system",
-    "B": "The partition of Bengal for better administration",
-    "C": "English as the medium of instruction for higher education in India",
-    "D": "Compulsory primary education in vernacular languages"
+    "A": "Abolition of the caste system / जाति प्रथा का उन्मूलन",
+    "B": "The partition of Bengal for better administration / बेहतर प्रशासन हेतु बंगाल का विभाजन",
+    "C": "English as the medium of instruction for higher education in India / भारत में उच्च शिक्षा का माध्यम के रूप में अंग्रेज़ी",
+    "D": "Compulsory primary education in vernacular languages / स्थानीय भाषाओं में अनिवार्य प्राथमिक शिक्षा"
    },
    "answer": "C",
    "explanation": "Macaulay's Minute recommended English as the medium of higher education in India."
@@ -98,10 +98,10 @@
    "en": "Who founded the Ramakrishna Mission in 1897 to carry forward the teachings of Ramakrishna Paramahamsa?",
    "hi": "रामकृष्ण परमहंस की शिक्षाओं को आगे बढ़ाने हेतु 1897 में रामकृष्ण मिशन की स्थापना किसने की?",
    "options": {
-    "A": "Swami Dayananda Saraswati",
-    "B": "Ishwar Chandra Vidyasagar",
-    "C": "Swami Vivekananda",
-    "D": "Raja Ram Mohan Roy"
+    "A": "Swami Dayananda Saraswati / स्वामी दयानंद सरस्वती",
+    "B": "Ishwar Chandra Vidyasagar / ईश्वर चंद्र विद्यासागर",
+    "C": "Swami Vivekananda / स्वामी विवेकानंद",
+    "D": "Raja Ram Mohan Roy / राजा राम मोहन राय"
    },
    "answer": "C",
    "explanation": "Swami Vivekananda founded the Ramakrishna Mission in May 1897."
@@ -112,10 +112,10 @@
    "en": "The famous declaration 'Swaraj is my birthright and I shall have it' was made by:",
    "hi": "प्रसिद्ध घोषणा 'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा' किसने की?",
    "options": {
-    "A": "Mahatma Gandhi",
-    "B": "Bal Gangadhar Tilak",
-    "C": "Bipin Chandra Pal",
-    "D": "Subhas Chandra Bose"
+    "A": "Mahatma Gandhi / महात्मा गाँधी",
+    "B": "Bal Gangadhar Tilak / बाल गंगाधर तिलक",
+    "C": "Bipin Chandra Pal / बिपिन चंद्र पाल",
+    "D": "Subhas Chandra Bose / सुभाष चन्द्र बोस"
    },
    "answer": "B",
    "explanation": "Bal Gangadhar Tilak made this declaration during the freedom struggle."
@@ -126,10 +126,10 @@
    "en": "Which Article of the Constitution — called by Dr. Ambedkar its 'heart and soul' — guarantees the Right to Constitutional Remedies?",
    "hi": "संविधान का कौन सा अनुच्छेद — जिसे डॉ. आम्बेडकर ने इसकी 'आत्मा एवं हृदय' कहा — संवैधानिक उपचार के अधिकार की गारंटी देता है?",
    "options": {
-    "A": "Article 32",
-    "B": "Article 21",
-    "C": "Article 226",
-    "D": "Article 14"
+    "A": "Article 32 / अनुच्छेद 32",
+    "B": "Article 21 / अनुच्छेद 21",
+    "C": "Article 226 / अनुच्छेद 226",
+    "D": "Article 14 / अनुच्छेद 14"
    },
    "answer": "A",
    "explanation": "Article 32 empowers one to move the Supreme Court directly for enforcement of Fundamental Rights."
@@ -140,10 +140,10 @@
    "en": "The minimum voting age in India was lowered from 21 years to 18 years by which Constitutional Amendment?",
    "hi": "भारत में मतदान की न्यूनतम आयु 21 वर्ष से घटाकर 18 वर्ष किस संविधानिक संशोधन द्वारा की गई?",
    "options": {
-    "A": "52nd Amendment",
-    "B": "73rd Amendment",
-    "C": "61st Amendment",
-    "D": "42nd Amendment"
+    "A": "52nd Amendment / 52वाँ संशोधन",
+    "B": "73rd Amendment / 73वाँ संशोधन",
+    "C": "61st Amendment / 61वाँ संशोधन",
+    "D": "42nd Amendment / 42वाँ संशोधन"
    },
    "answer": "C",
    "explanation": "The 61st Amendment (1989) reduced the voting age to 18 years."
@@ -154,10 +154,10 @@
    "en": "Under the Constitution of India, the residuary powers of legislation (matters in neither List) rest with:",
    "hi": "भारतीय संविधान के अंतर्गत विधायी शेष शक्तियाँ (किसी भी सूची में न आए विषय) किसके पास हैं?",
    "options": {
-    "A": "The State Legislatures",
-    "B": "Parliament (the Union)",
-    "C": "Both Union and States equally",
-    "D": "The President"
+    "A": "The State Legislatures / राज्य विधानमंडल",
+    "B": "Parliament (the Union) / संसद (संघ)",
+    "C": "Both Union and States equally / संघ और राज्य दोनों समान रूप से",
+    "D": "The President / राष्ट्रपति"
    },
    "answer": "B",
    "explanation": "By Article 248, residuary powers belong to Parliament (the Union)."
@@ -168,10 +168,10 @@
    "en": "National Education Day, observed on 11 November, commemorates the birth anniversary of India's first Education Minister:",
    "hi": "11 नवंबर को मनाया जाने वाला राष्ट्रीय शिक्षा दिवस भारत के प्रथम शिक्षा मंत्री की जयंती के सम्मान में है:",
    "options": {
-    "A": "Dr. Zakir Husain",
-    "B": "Maulana Abul Kalam Azad",
-    "C": "K.L. Shrimali",
-    "D": "Dr. S. Radhakrishnan"
+    "A": "Dr. Zakir Husain / डॉ. ज़ाकिर हुसैन",
+    "B": "Maulana Abul Kalam Azad / मौलाना अबुल कलाम आज़ाद",
+    "C": "K.L. Shrimali / के. एल. श्रीमाली",
+    "D": "Dr. S. Radhakrishnan / डॉ. एस. राधाकृष्णन"
    },
    "answer": "B",
    "explanation": "Maulana Abul Kalam Azad was India's first Minister of Education."
@@ -182,10 +182,10 @@
    "en": "Wood's Despatch (1854) is known as the 'Magna Carta of English Education in India' mainly because it:",
    "hi": "वुड का डेस्पैच (1854) 'भारत में अंग्रेज़ी शिक्षा का मैग्ना कार्टा' कहा जाता है मुख्यतः क्योंकि इसने:",
    "options": {
-    "A": "Recommended a complete, graded system of education from primary school to university",
-    "B": "Made education legally compulsory for all",
-    "C": "Reserved education only for British children",
-    "D": "Closed down all indigenous pathshalas"
+    "A": "Recommended a complete, graded system of education from primary school to university / प्राथमिक विद्यालय से विश्वविद्यालय तक पूर्ण, क्रमबद्ध शिक्षा-व्यवस्था की सिफ़ारिश की",
+    "B": "Made education legally compulsory for all / सभी के लिए शिक्षा को कानूनन अनिवार्य बनाया",
+    "C": "Reserved education only for British children / केवल ब्रिटिश बच्चों के लिए आरक्षित शिक्षा",
+    "D": "Closed down all indigenous pathshalas / सभी स्वदेशी पाठशालाएँ बंद कर दी"
    },
    "answer": "A",
    "explanation": "It proposed a graded system of education from primary schools to universities and promoted vernacular instruction at lower levels."
@@ -196,10 +196,10 @@
    "en": "Which sector contributes the largest share to India's Gross Value Added (GVA)?",
    "hi": "भारत के सकल मूल्य-वर्धित (GVA) में सबसे बड़ा योगदान किस क्षेत्र का है?",
    "options": {
-    "A": "Agriculture (primary) sector",
-    "B": "Services (tertiary) sector",
-    "C": "Mining and quarrying",
-    "D": "Manufacturing sector"
+    "A": "Agriculture (primary) sector / कृषि (प्राथमिक) क्षेत्र",
+    "B": "Services (tertiary) sector / सेवा (तृतीयक) क्षेत्र",
+    "C": "Mining and quarrying / खनन और उत्खनन",
+    "D": "Manufacturing sector / विनिर्माण क्षेत्र"
    },
    "answer": "B",
    "explanation": "The services (tertiary) sector contributes more than half of India's GVA."
@@ -210,10 +210,10 @@
    "en": "The term 'demographic dividend' refers to:",
    "hi": "'जनांकिकीय लाभांश' (demographic dividend) शब्द किसे संदर्भित करता है?",
    "options": {
-    "A": "The growth opportunity from a rising share of the working-age population",
-    "B": "A bonus paid to workers on population control",
-    "C": "The rise in per-capita income due to exports",
-    "D": "Government subsidy for large families"
+    "A": "The growth opportunity from a rising share of the working-age population / कार्यकारी-आयु जनसंख्या के बढ़ते अनुपात से उत्पन्न वृद्धि-अवसर",
+    "B": "A bonus paid to workers on population control / जनसंख्या नियंत्रण पर श्रमिकों को दिया जाने वाला बोनस",
+    "C": "The rise in per-capita income due to exports / निर्यात के कारण प्रति-व्यक्ति आय में वृद्धि",
+    "D": "Government subsidy for large families / बड़े परिवारों के लिए सरकारी सब्सिडी"
    },
    "answer": "A",
    "explanation": "It is the economic growth potential arising when the working-age population share rises above the dependent share."
@@ -224,10 +224,10 @@
    "en": "The phrase 'invisible hand' describing self-regulating market behaviour is associated with:",
    "hi": "स्व-नियामक बाज़ार व्यवहार का वर्णन करने वाला पद 'अदृश्य हाथ' (invisible hand) किससे सम्बन्धित है?",
    "options": {
-    "A": "Adam Smith",
-    "B": "Karl Marx",
-    "C": "John Maynard Keynes",
-    "D": "Amartya Sen"
+    "A": "Adam Smith / एडम स्मिथ",
+    "B": "Karl Marx / कार्ल मार्क्स",
+    "C": "John Maynard Keynes / जॉन मेनार्ड केंस",
+    "D": "Amartya Sen / अमर्त्य सेन"
    },
    "answer": "A",
    "explanation": "Adam Smith introduced the 'invisible hand' in The Wealth of Nations (1776)."
@@ -238,10 +238,10 @@
    "en": "A tax is called 'progressive' when:",
    "hi": "कोई कर 'प्रगतिशील' तब कहलाता है जब:",
    "options": {
-    "A": "Every citizen pays the same amount",
-    "B": "The average rate of tax increases as income increases",
-    "C": "It is levied only on goods and services",
-    "D": "The rate falls as income increases"
+    "A": "Every citizen pays the same amount / प्रत्येक नागरिक समान राशि चुकाता है",
+    "B": "The average rate of tax increases as income increases / कर की औसत दर आय बढ़ने पर बढ़ती है",
+    "C": "It is levied only on goods and services / यह केवल वस्तुओं और सेवाओं पर लगाया जाता है",
+    "D": "The rate falls as income increases / आय बढ़ने पर दर घटती है"
    },
    "answer": "B",
    "explanation": "In a progressive tax, the average tax rate rises as income rises."
@@ -252,10 +252,10 @@
    "en": "In India, 'disguised unemployment' — where marginal productivity of labour is nearly zero — is most commonly found in:",
    "hi": "भारत में 'प्रच्छन्न बेरोज़गारी' — जहाँ श्रम की सीमान्त उत्पादकता लगभग शून्य है — सर्वाधिक पाई जाती है:",
    "options": {
-    "A": "Banking",
-    "B": "Railways",
-    "C": "Information technology",
-    "D": "Agriculture"
+    "A": "Banking / बैंकिंग",
+    "B": "Railways / रेलवे",
+    "C": "Information technology / सूचना प्रौद्योगिकी",
+    "D": "Agriculture / कृषि"
    },
    "answer": "D",
    "explanation": "Disguised unemployment is a hallmark of Indian agriculture (more workers than needed)."
@@ -266,10 +266,10 @@
    "en": "Majuli, the world's largest river island, is located in which river?",
    "hi": "विश्व का सबसे बड़ा नदी-द्वीप माजुली किस नदी में स्थित है?",
    "options": {
-    "A": "Brahmaputra",
-    "B": "Godavari",
-    "C": "Narmada",
-    "D": "Ganga"
+    "A": "Brahmaputra / ब्रह्मपुत्र",
+    "B": "Godavari / गोदावरी",
+    "C": "Narmada / नर्मदा",
+    "D": "Ganga / गंगा"
    },
    "answer": "A",
    "explanation": "Majuli lies in the Brahmaputra river in Assam."
@@ -280,10 +280,10 @@
    "en": "India shares its longest international land border with:",
    "hi": "भारत की सबसे लम्बी अन्तर्राष्ट्रीय स्थलीय सीमा किस देश के साथ है?",
    "options": {
-    "A": "Nepal",
-    "B": "Pakistan",
-    "C": "China",
-    "D": "Bangladesh"
+    "A": "Nepal / नेपाल",
+    "B": "Pakistan / पाकिस्तान",
+    "C": "China / चीन",
+    "D": "Bangladesh / बांग्लादेश"
    },
    "answer": "D",
    "explanation": "The India–Bangladesh border (~4096 km) is India's longest land border."
@@ -294,10 +294,10 @@
    "en": "The Palk Strait separates:",
    "hi": "पाक जलडमरूमध्य किसे किससे अलग करता है?",
    "options": {
-    "A": "India and Myanmar",
-    "B": "India and Sri Lanka",
-    "C": "Andhra Pradesh and Odisha",
-    "D": "The two island groups of Lakshadweep"
+    "A": "India and Myanmar / भारत और म्यांमार",
+    "B": "India and Sri Lanka / भारत और श्रीलंका",
+    "C": "Andhra Pradesh and Odisha / आंध्र प्रदेश तथा ओडिशा",
+    "D": "The two island groups of Lakshadweep / लक्षद्वीप के दो द्वीप-समूह"
    },
    "answer": "B",
    "explanation": "The Palk Strait lies between India (Tamil Nadu) and Sri Lanka."
@@ -308,10 +308,10 @@
    "en": "Which river, because of its frequent devastating floods, is called the 'Sorrow of Bihar'?",
    "hi": "किस नदी को, अपनी विनाशकारी बाढ़ों के कारण, 'बिहार का शोक' कहा जाता है?",
    "options": {
-    "A": "Damodar",
-    "B": "Kosi",
-    "C": "Son",
-    "D": "Gandak"
+    "A": "Damodar / दामोदर",
+    "B": "Kosi / कोसी",
+    "C": "Son / पुत्र",
+    "D": "Gandak / गंडक"
    },
    "answer": "B",
    "explanation": "The Kosi river is called the Sorrow of Bihar."
@@ -322,10 +322,10 @@
    "en": "Jim Corbett National Park, the first national park of India (established 1936), is situated in:",
    "hi": "भारत का प्रथम राष्ट्रीय उद्यान (स्थापना 1936) जिम कॉर्बेट राष्ट्रीय उद्यान कहाँ स्थित है?",
    "options": {
-    "A": "Uttar Pradesh",
-    "B": "Madhya Pradesh",
-    "C": "Rajasthan",
-    "D": "Uttarakhand"
+    "A": "Uttar Pradesh / उत्तर प्रदेश",
+    "B": "Madhya Pradesh / मध्य प्रदेश",
+    "C": "Rajasthan / राजस्थान",
+    "D": "Uttarakhand / उत्तराखंड"
    },
    "answer": "D",
    "explanation": "Jim Corbett National Park is in Uttarakhand."
@@ -336,10 +336,10 @@
    "en": "Which state is the largest producer of sugarcane in India?",
    "hi": "भारत में गन्ने का सबसे बड़ा उत्पादक राज्य कौन सा है?",
    "options": {
-    "A": "Maharashtra",
-    "B": "Uttar Pradesh",
-    "C": "Karnataka",
-    "D": "Tamil Nadu"
+    "A": "Maharashtra / महाराष्ट्र",
+    "B": "Uttar Pradesh / उत्तर प्रदेश",
+    "C": "Karnataka / कर्नाटक",
+    "D": "Tamil Nadu / तमिलनाडु"
    },
    "answer": "B",
    "explanation": "Uttar Pradesh is India's largest sugarcane producer."
@@ -364,10 +364,10 @@
    "en": "Which blood group is called the 'universal donor' for red-cell transfusion?",
    "hi": "लाल-कोशिका रक्त आधान के लिए किस रक्त-समूह को 'सर्वदाता' (universal donor) कहा जाता है?",
    "options": {
-    "A": "AB positive",
-    "B": "AB negative",
-    "C": "O positive",
-    "D": "O negative"
+    "A": "AB positive / AB धनात्मक",
+    "B": "AB negative / AB ऋणात्मक",
+    "C": "O positive / O धनात्मक",
+    "D": "O negative / O ऋणात्मक"
    },
    "answer": "D",
    "explanation": "O-negative blood lacks A, B and Rh antigens, so it can be given to anyone."
@@ -378,10 +378,10 @@
    "en": "The landing site of Chandrayaan-3's Vikram lander on the Moon (August 2023) was named:",
    "hi": "चंद्रयान-3 के विक्रम लैंडर की चाँद पर लैंडिंग स्थल (अगस्त 2023) का नाम रखा गया:",
    "options": {
-    "A": "Shiv Shakti Point",
-    "B": "Tiranga Point",
-    "C": "Vikram Sarabhai Point",
-    "D": "Jawahar Sthal"
+    "A": "Shiv Shakti Point / शिव शक्ति बिंदु",
+    "B": "Tiranga Point / तिरंगा बिंदु",
+    "C": "Vikram Sarabhai Point / विक्रम साराभाई बिंदु",
+    "D": "Jawahar Sthal / जवाहर स्थल"
    },
    "answer": "A",
    "explanation": "The site was named 'Shiv Shakti Point' (Statio Shiv Shakti)."
@@ -392,10 +392,10 @@
    "en": "'Dry ice' used for refrigeration is simply:",
    "hi": "प्रशीतन में प्रयुक्त 'शुष्क बर्फ' (dry ice) वस्तुतः है:",
    "options": {
-    "A": "Compressed ordinary ice",
-    "B": "Solid ammonia",
-    "C": "Frozen nitrogen",
-    "D": "Solid carbon dioxide"
+    "A": "Compressed ordinary ice / संपीड़ित साधारण बर्फ़",
+    "B": "Solid ammonia / ठोस अमोनिया",
+    "C": "Frozen nitrogen / जमी हुई नाइट्रोजन",
+    "D": "Solid carbon dioxide / ठोस कार्बन डाइऑक्साइड"
    },
    "answer": "D",
    "explanation": "Dry ice is solid carbon dioxide, which sublimes at −78.5 °C."
@@ -406,10 +406,10 @@
    "en": "In computing, 'phishing' refers to:",
    "hi": "कम्प्यूटिंग में 'फ़िशिंग' का अर्थ है:",
    "options": {
-    "A": "Catching viruses with antivirus software",
-    "B": "Sorting emails into folders automatically",
-    "C": "A technique for faster internet browsing",
-    "D": "Fraudulent attempts to steal sensitive information through fake emails or websites"
+    "A": "Catching viruses with antivirus software / एंटीवायरस सॉफ़्टवेयर से वायरस पकड़ना",
+    "B": "Sorting emails into folders automatically / ईमेल को स्वतः फ़ोल्डरों में क्रमबद्ध करना",
+    "C": "A technique for faster internet browsing / तेज़ इंटरनेट ब्राउज़िंग की तकनीक",
+    "D": "Fraudulent attempts to steal sensitive information through fake emails or websites / नकली ईमेल या वेबसाइटों से संवेदनशील जानकारी चुराने के धोखाधड़ी-युक्त प्रयास"
    },
    "answer": "D",
    "explanation": "Phishing is a fraudulent attempt to obtain passwords/card details via fake emails or websites."
@@ -420,10 +420,10 @@
    "en": "RAM (Random Access Memory) in a computer is 'volatile' because:",
    "hi": "कम्प्यूटर में RAM 'वाष्पशील' (volatile) इसलिए है क्योंकि:",
    "options": {
-    "A": "It loses its contents when the power is turned off",
-    "B": "It can be accessed in any order",
-    "C": "It is faster than a hard disk",
-    "D": "It stores data permanently"
+    "A": "It loses its contents when the power is turned off / बिजली बंद होने पर इसकी सामग्री मिट जाती है",
+    "B": "It can be accessed in any order / इसे किसी भी क्रम में एक्सेस किया जा सकता है",
+    "C": "It is faster than a hard disk / यह हार्ड डिस्क से तेज़ है",
+    "D": "It stores data permanently / यह डेटा स्थायी रूप से संग्रहीत करता है"
    },
    "answer": "A",
    "explanation": "RAM loses all stored data when power is switched off."
@@ -490,10 +490,10 @@
    "en": "The mean of ten observations is 20 and their standard deviation is 3. If each observation is increased by 5, which statement correctly gives the new mean and standard deviation?",
    "hi": "दस प्रेक्षणों का माध्य 20 तथा मानक विचलन 3 है। यदि प्रत्येक प्रेक्षण में 5 जोड़ा जाए, तो नया माध्य और मानक विचलन कौन सा कथन सही बताता है?",
    "options": {
-    "A": "Mean 20, standard deviation 3",
-    "B": "Mean 25, standard deviation 8",
-    "C": "Mean 25, standard deviation 3",
-    "D": "Mean 25, standard deviation 15"
+    "A": "Mean 20, standard deviation 3 / माध्य 20, मानक विचलन 3",
+    "B": "Mean 25, standard deviation 8 / माध्य 25, मानक विचलन 8",
+    "C": "Mean 25, standard deviation 3 / माध्य 25, मानक विचलन 3",
+    "D": "Mean 25, standard deviation 15 / माध्य 25, मानक विचलन 15"
    },
    "answer": "C",
    "explanation": "Adding a constant shifts the mean but not the spread ⇒ (25, 3)."
@@ -575,9 +575,9 @@
    "hi": "λ के किन मानों के लिए समीकरण λx² + 4x + λ = 0 के मूल समान (संपाती) हैं?",
    "options": {
     "A": "λ = ±2",
-    "B": "λ = −2 only",
+    "B": "λ = −2 only / केवल λ = −2",
     "C": "λ = ±4",
-    "D": "λ = 2 only"
+    "D": "λ = 2 only / केवल λ = 2"
    },
    "answer": "A",
    "explanation": "16 − 4λ² = 0 ⇒ λ = ±2."
@@ -770,10 +770,10 @@
    "en": "If aˣ = bʸ = cᶻ and a, b, c are in geometric progression, determine the progression in which x, y, z lie.",
    "hi": "यदि aˣ = bʸ = cᶻ तथा a, b, c गुणोत्तर श्रेणी में हैं, तो x, y, z किस श्रेणी में हैं, ज्ञात कीजिए।",
    "options": {
-    "A": "Arithmetic progression",
-    "B": "Geometric progression",
-    "C": "No definite progression",
-    "D": "Harmonic progression"
+    "A": "Arithmetic progression / समान्तर श्रेणी",
+    "B": "Geometric progression / गुणोत्तर श्रेणी",
+    "C": "No definite progression / कोई निश्चित श्रेणी नहीं",
+    "D": "Harmonic progression / हरात्मक श्रेणी"
    },
    "answer": "D",
    "explanation": "ln a, ln b, ln c in AP ⇒ reciprocals x, y, z in HP."
@@ -798,10 +798,10 @@
    "en": "For events A and B, P(A) = 1/3, P(B) = 1/4 and P(A ∩ B) = 1/12. Which statement correctly describes A and B?",
    "hi": "घटनाओं A तथा B के लिए P(A) = 1/3, P(B) = 1/4 तथा P(A ∩ B) = 1/12 है। A और B का कौन सा कथन सही है?",
    "options": {
-    "A": "They are exhaustive",
-    "B": "They are mutually exclusive",
-    "C": "They are independent",
-    "D": "Neither independent nor exclusive"
+    "A": "They are exhaustive / वे अपवर्जी (exhaustive) हैं",
+    "B": "They are mutually exclusive / वे परस्पर अपवर्जी हैं",
+    "C": "They are independent / वे स्वतंत्र हैं",
+    "D": "Neither independent nor exclusive / न स्वतंत्र न अपवर्जी"
    },
    "answer": "C",
    "explanation": "P(A)P(B) = 1/12 = P(A∩B) ⇒ independent."
@@ -840,10 +840,10 @@
    "en": "The relation R on ℝ defined by 'x R y iff x ≤ y' is best described as:",
    "hi": "ℝ पर 'x R y यदि और केवल यदि x ≤ y' द्वारा परिभाषित संबंध R की सबसे सही व्याख्या है:",
    "options": {
-    "A": "A partial order (reflexive, antisymmetric, transitive)",
-    "B": "An equivalence relation",
-    "C": "Neither reflexive nor transitive",
-    "D": "Symmetric but not transitive"
+    "A": "A partial order (reflexive, antisymmetric, transitive) / आंशिक क्रम (स्वतुल्य, प्रतिसममित, संक्रामक)",
+    "B": "An equivalence relation / तुल्यता संबंध",
+    "C": "Neither reflexive nor transitive / न स्वतुल्य न संक्रामक",
+    "D": "Symmetric but not transitive / सममित परंतु संक्रामक नहीं"
    },
    "answer": "A",
    "explanation": "Reflexive, antisymmetric, transitive ⇒ partial order, not equivalence."
@@ -854,10 +854,10 @@
    "en": "Let f(x) = 3x − 4 and g(x) = (x + 4)/3 on ℝ. Which statement about f and g is correct?",
    "hi": "माना ℝ पर f(x) = 3x − 4 तथा g(x) = (x + 4)/3 है। f तथा g के विषय में कौन सा कथन सही है?",
    "options": {
-    "A": "Both are odd functions",
-    "B": "Neither is one-one",
-    "C": "They are inverse functions of each other",
-    "D": "They are equal functions"
+    "A": "Both are odd functions / दोनों विषम फलन हैं",
+    "B": "Neither is one-one / कोई भी एकैकी नहीं",
+    "C": "They are inverse functions of each other / वे एक-दूसरे के व्युत्क्रम फलन हैं",
+    "D": "They are equal functions / वे समान फलन हैं"
    },
    "answer": "C",
    "explanation": "g∘f = f∘g = identity ⇒ they are mutual inverses."
@@ -868,10 +868,10 @@
    "en": "The map f: ℤ → ℤ given by f(n) = 2n is best described as:",
    "hi": "प्रतिचित्र f: ℤ → ℤ, f(n) = 2n की सबसे सही व्याख्या है:",
    "options": {
-    "A": "Bijective",
-    "B": "Neither injective nor surjective",
-    "C": "Surjective but not injective",
-    "D": "Injective but not surjective"
+    "A": "Bijective / एकैकी आच्छादकी",
+    "B": "Neither injective nor surjective / न एकैकी न आच्छादकी",
+    "C": "Surjective but not injective / आच्छादकी परंतु एकैकी नहीं",
+    "D": "Injective but not surjective / एकैकी परंतु आच्छादकी नहीं"
    },
    "answer": "D",
    "explanation": "Injective (2m = 2n ⇒ m = n) but not surjective (odds have no preimage)."
@@ -896,10 +896,10 @@
    "en": "A group G has order 9 and a ∈ G, a ≠ e. Determine all possible orders of a.",
    "hi": "समूह G की कोटि 9 है तथा a ∈ G, a ≠ e। a की सभी संभावित कोटियाँ ज्ञात कीजिए।",
    "options": {
-    "A": "Only 9",
-    "B": "3 or 9",
-    "C": "Only 3",
-    "D": "1, 3 or 9"
+    "A": "Only 9 / केवल 9",
+    "B": "3 or 9 / 3 या 9",
+    "C": "Only 3 / केवल 3",
+    "D": "1, 3 or 9 / 1, 3 या 9"
    },
    "answer": "B",
    "explanation": "|a| divides 9 and exceeds 1 ⇒ 3 or 9."
@@ -910,7 +910,7 @@
    "en": "Let H = {3n : n ∈ ℤ} ⊂ (ℤ, +). How many distinct cosets does H have in ℤ?",
    "hi": "माना H = {3n : n ∈ ℤ} ⊂ (ℤ, +)। ℤ में H के कितने भिन्न सहसमुच्चय हैं?",
    "options": {
-    "A": "Infinite",
+    "A": "Infinite / अनंत",
     "B": "9",
     "C": "3",
     "D": "0"
@@ -980,10 +980,10 @@
    "en": "Every Cauchy sequence of real numbers converges. This property of ℝ is called:",
    "hi": "वास्तविक संख्याओं का प्रत्येक कोशी अनुक्रम अभिसरित होता है। ℝ के इस गुण को कहा जाता है:",
    "options": {
-    "A": "Completeness",
-    "B": "Connectedness",
-    "C": "Compactness",
-    "D": "Boundedness"
+    "A": "Completeness / पूर्णता",
+    "B": "Connectedness / संबद्धता",
+    "C": "Compactness / संहतता",
+    "D": "Boundedness / परिबद्धता"
    },
    "answer": "A",
    "explanation": "Completeness of ℝ."
@@ -994,10 +994,10 @@
    "en": "The sequence aₙ = (−1)ⁿ n/(n + 1) is best described as:",
    "hi": "अनुक्रम aₙ = (−1)ⁿ n/(n + 1) की सबसे सही व्याख्या है:",
    "options": {
-    "A": "Convergent to 1",
-    "B": "Unbounded",
-    "C": "Divergent, with subsequences converging to −1 and to 1",
-    "D": "Convergent to −1"
+    "A": "Convergent to 1 / 1 पर अभिसरित",
+    "B": "Unbounded / अपरिबद्ध",
+    "C": "Divergent, with subsequences converging to −1 and to 1 / अपसरित, जिसके उप-अनुक्रम −1 और 1 पर अभिसरित होते हैं",
+    "D": "Convergent to −1 / −1 पर अभिसरित"
    },
    "answer": "C",
    "explanation": "Odd terms → −1, even terms → +1 ⇒ divergent with convergent subsequences."
@@ -1008,10 +1008,10 @@
    "en": "At x = 2, the function f(x) = |x − 2| is:",
    "hi": "x = 2 पर फलन f(x) = |x − 2| है:",
    "options": {
-    "A": "Undefined at x = 2",
-    "B": "Differentiable",
-    "C": "Discontinuous",
-    "D": "Continuous but not differentiable"
+    "A": "Undefined at x = 2 / x = 2 पर अपरिभाषित",
+    "B": "Differentiable / अवकलनीय",
+    "C": "Discontinuous / असतत",
+    "D": "Continuous but not differentiable / सतत परंतु अवकलनीय नहीं"
    },
    "answer": "D",
    "explanation": "Continuous; left derivative −1 ≠ right derivative 1."
@@ -1022,10 +1022,10 @@
    "en": "The function f(x) = 1 for x rational and f(x) = 0 for x irrational is:",
    "hi": "फलन f(x) = 1 यदि x परिमेय, f(x) = 0 यदि x अपरिमेय — यह फलन है:",
    "options": {
-    "A": "Discontinuous only at integers",
-    "B": "Discontinuous at every point of ℝ",
-    "C": "Continuous everywhere",
-    "D": "Continuous at all irrational points"
+    "A": "Discontinuous only at integers / केवल पूर्णांकों पर असतत",
+    "B": "Discontinuous at every point of ℝ / ℝ के प्रत्येक बिंदु पर असतत",
+    "C": "Continuous everywhere / सर्वत्र सतत",
+    "D": "Continuous at all irrational points / सभी अपरिमेय बिंदुओं पर सतत"
    },
    "answer": "B",
    "explanation": "No limit exists anywhere ⇒ discontinuous at every point."
@@ -1065,7 +1065,7 @@
    "hi": "वास्तविक संख्याओं a के किन मानों के लिए समीकरण sin x + cos x = a का कोई वास्तविक हल x है?",
    "options": {
     "A": "(−√2, √2)",
-    "B": "All real a",
+    "B": "All real a / सभी वास्तविक a",
     "C": "[−2, 2]",
     "D": "[−√2, √2]"
    },
@@ -1288,10 +1288,10 @@
    "en": "Find the slopes of the two lines represented by 2x² − 7xy + 3y² = 0.",
    "hi": "रेखा-युग्म 2x² − 7xy + 3y² = 0 द्वारा निरूपित दो रेखाओं की प्रवणताएँ ज्ञात कीजिए।",
    "options": {
-    "A": "−2 and −1/3",
-    "B": "2 and 1/3",
-    "C": "2 and 3",
-    "D": "1 and 1/3"
+    "A": "−2 and −1/3 / −2 और −1/3",
+    "B": "2 and 1/3 / 2 और 1/3",
+    "C": "2 and 3 / 2 और 3",
+    "D": "1 and 1/3 / 1 और 1/3"
    },
    "answer": "B",
    "explanation": "(2x − y)(x − 3y) = 0 ⇒ slopes 2 and 1/3."
@@ -1400,10 +1400,10 @@
    "en": "The section of the cylinder x² + y² = 9 by the plane y = 3 is best described as:",
    "hi": "बेलन x² + y² = 9 का समतल y = 3 द्वारा प्रतिच्छेद की सबसे सही व्याख्या है:",
    "options": {
-    "A": "An ellipse",
-    "B": "Two straight lines",
-    "C": "A single straight line",
-    "D": "A circle"
+    "A": "An ellipse / एक दीर्घवृत्त",
+    "B": "Two straight lines / दो सरल रेखाएँ",
+    "C": "A single straight line / एक सरल रेखा",
+    "D": "A circle / एक वृत्त"
    },
    "answer": "C",
    "explanation": "y = 3 forces x = 0 ⇒ a single generator line."
@@ -1498,10 +1498,10 @@
    "en": "Determine the order and degree of (1 + (dy/dx)²)³ = (d²y/dx²)².",
    "hi": "अवकल समीकरण (1 + (dy/dx)²)³ = (d²y/dx²)² की कोटि तथा घात ज्ञात कीजिए।",
    "options": {
-    "A": "Order 2, degree 3",
-    "B": "Order 3, degree 2",
-    "C": "Order 2, degree 2",
-    "D": "Order 2, degree 6"
+    "A": "Order 2, degree 3 / कोटि 2, घात 3",
+    "B": "Order 3, degree 2 / कोटि 3, घात 2",
+    "C": "Order 2, degree 2 / कोटि 2, घात 2",
+    "D": "Order 2, degree 6 / कोटि 2, घात 6"
    },
    "answer": "C",
    "explanation": "Highest derivative y″ appears squared ⇒ order 2, degree 2."
@@ -1512,7 +1512,7 @@
    "en": "The solution of dy/dx = −x/y (y > 0) with y(0) = 1 exists on the largest interval containing 0. Find it.",
    "hi": "y > 0 के साथ dy/dx = −x/y तथा y(0) = 1 का हल 0 को सम्मिलित करने वाले बड़े-से-बड़े अंतराल पर विद्यमान है। वह ज्ञात कीजिए।",
    "options": {
-    "A": "All of ℝ",
+    "A": "All of ℝ / सम्पूर्ण ℝ",
     "B": "(−1, 1)",
     "C": "(0, 1)",
     "D": "(−∞, 1)"
@@ -1526,7 +1526,7 @@
    "en": "The solution of dy/dx = x e^{−y} with y(0) = 0 is y = ln(x²/2 + 1). On which maximal interval does it exist?",
    "hi": "y(0) = 0 के साथ dy/dx = x e^{−y} का हल y = ln(x²/2 + 1) है। यह किस अधिकतम अंतराल पर विद्यमान है?",
    "options": {
-    "A": "All of ℝ",
+    "A": "All of ℝ / सम्पूर्ण ℝ",
     "B": "(0, ∞)",
     "C": "(−√2, √2)",
     "D": "(−1, 1)"
@@ -1680,10 +1680,10 @@
    "en": "Two stones are projected with the same speed at angles θ and 90° − θ. Which quantity must be the same for both?",
    "hi": "दो पत्थर समान चाल से θ तथा 90° − θ कोणों पर प्रक्षेपित होते हैं। कौन सी राशि दोनों के लिए अवश्य समान होगी?",
    "options": {
-    "A": "The horizontal range",
-    "B": "The time of flight",
-    "C": "The maximum height",
-    "D": "The trajectory"
+    "A": "The horizontal range / क्षैतिज परास",
+    "B": "The time of flight / उड़ान का समय",
+    "C": "The maximum height / महत्तम ऊँचाई",
+    "D": "The trajectory / प्रक्षेप्य-पथ"
    },
    "answer": "A",
    "explanation": "sin 2θ = sin(180° − 2θ) ⇒ equal ranges."
