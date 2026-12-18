@@ -25,6 +25,7 @@ $('btn-retry').onclick = () => state.catalogMeta && retakePaper(state.catalogMet
 $('btn-reset-result').onclick = () => state.catalogMeta && resetPaperData(state.catalogMeta);
 $('btn-home').onclick = loadHome;
 $('brand').onclick = loadHome;
+$('btn-back').onclick = loadHome;
 
 document.addEventListener('keydown', (e) => {
   if ($('view-quiz').classList.contains('hidden')) return;
